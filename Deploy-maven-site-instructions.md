@@ -4,3 +4,8 @@ To make the site deployment, I did the following:
 - Update the new site to "htdocs-new"
 - Rename "htdocs" to "htdocs-5.6" to keep the old site
 - Rename "htdocs-new" to "htdocs" to make the new site active
+
+Building all binaries:
+```
+mvn -Pdistro package
+```
