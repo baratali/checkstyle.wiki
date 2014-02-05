@@ -5,7 +5,7 @@ checkstyle
 Checkstyle
 
 ### Organization home page url
-https://github.com/checkstyle
+http://checkstyle.sourceforge.net/
 
 ### Describe your organization.
 !!!!!!!
