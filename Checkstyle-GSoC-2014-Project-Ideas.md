@@ -3,8 +3,8 @@ Mentor: ----
 Backup mentor: ----
 Skills required:
 
-    Java (good)
-    ANTLR library or just understanding of syntax analyse (good)
+Java (good)
+ANTLR library or just understanding of syntax analyse (good)
 
 Project type: add support for upcoming Java 8 release
 
@@ -12,17 +12,20 @@ Project goal:
 In Java 8 there were syntax changes that need to be supported
 
 Description:
-SOME SOME 
+SOME SOME link to Java8 syntax from openjdk, 
+Need exact list of Syntax changes !!!! 
+
+What about update to ANTLR 4 ? can we do in same task ?
 
 ====================================
 
-Name: ANTLR grammar for JavaDocs
+Name: ANTLR grammar for JavaDocs (optional: update all Checks to support new Tree elements appearance)
 Mentor: ----
 Backup mentor: ----
 Skills required:
 
-    Java (good)
-    ANTLR library or just understanding of syntax analyse (good)
+Java (good)
+ANTLR library or just understanding of syntax analyse (good)
 
 Project type: add support JavaDocs to static code validation
 
