@@ -40,7 +40,7 @@ If student finish this task quickly rest of the time we could spend to update [A
 **Project goal**: add reliable parsing support of JavaDocs to Checkstyle.
 
 **Description**:
-Right now it is done by RegExp that is buggy [link to bugs on SF](),[link to feature request on SF](),[link to bugs on github](),[link to feature request on github](), it is not in grammar only due to historical [reasons](https://groups.google.com/forum/#!topic/checkstyle-devel/vwaV8dc4pYw).
+Right now it is done by RegExp that is buggy [bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[link to feature request on SF](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[link to bugs on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open), it is not in grammar only due to historical [reasons](https://groups.google.com/forum/#!topic/checkstyle-devel/vwaV8dc4pYw).
 
 There is [official recommendation](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) from Oracle how to write JavaDoc. There is no tool that check comments and restrict/enforce its style, [Oracle's tools](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html#doccommentcheckingtool) that is deprecated.
 
