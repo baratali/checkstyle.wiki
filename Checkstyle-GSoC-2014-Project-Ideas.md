@@ -38,8 +38,8 @@ If student finish this task quickly rest of the time we could spend to update [A
 **Project goal**: add reliable parsing support of JavaDocs to Checkstyle.
 
 **Description**:
-Right now it is done by RegExp that is buggy[link1][link2][link3], it is not in grammar only due to historical reasons[link to Oliver reply!!!].
-There is no tool that check comments and restrict/enforce its style, Oracle's tools is deprecated <link!!!>.
+Right now it is done by RegExp that is buggy [link to bugs on SF](),[link to feature request on SF](),link to bugs on github](),[link to feature request on github](), it is not in grammar only due to historical [reasons](https://groups.google.com/forum/#!topic/checkstyle-devel/vwaV8dc4pYw).
+There is [official recommendation](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) from Oracle how to write JavaDoc. There is no tool that check comments and restrict/enforce its style, [Oracle's tools](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html#doccommentcheckingtool) that is deprecated.
 Current implementation base on RegExp will never work fine - we need grammar support for this.
 As tree structure will be changed we need to update all Checks to support new Tree elements appearance
 Implementing of this feature will force to update all Checks[link!!] to work fine with new elements in tree.
