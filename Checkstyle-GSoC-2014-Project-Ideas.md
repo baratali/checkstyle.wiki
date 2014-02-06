@@ -1,6 +1,6 @@
 ====================================
 
-### Project Name: ANTLR grammar for Java 8 feature
+### Project Name: ANTLR grammar for Java 8 features
 
 **Mentor**: [Daniil Yaroslavtsev](https://github.com/daniilyar)
 
