@@ -1,6 +1,6 @@
 ====================================
 
-### Project Name: Update Checkstyle ANTLR grammar to correspond Java 8 grammar
+### Project Name: ANTLR grammar for Java 8 feature
 
 **Mentor**: Daniil Yaroslavtsev
 
