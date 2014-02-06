@@ -16,7 +16,9 @@
 
 **Description**:
 Checkstyle is a project that enforce enforce software-developers to conform predefined style in Java code formatting and some techniques usage patters, as result it rely on correct parsing of java source file to build correct tree of lexemes that helps validate code.
-In Java8 we have [few features](https://www.jcp.org/en/jsr/detail?id=337#3) to syntax like: [Lambda](https://jcp.org/en/jsr/detail?id=335), [Annotations on Java Types](https://jcp.org/en/jsr/detail?id=308) 
+
+In Java8 we have [few features](https://www.jcp.org/en/jsr/detail?id=337#3) to syntax like: [Lambda](https://jcp.org/en/jsr/detail?id=335), [Annotations on Java Types](https://jcp.org/en/jsr/detail?id=308).
+
 If student finish this task quickly rest of the time we could spend to update [ANTLR](http://www.antlr.org/) library to version 4, there small attempts to create Java7 grammar in [ANTLR 4](https://github.com/antlr/grammars-v4/tree/master/java) it could be used as example of [ANTLR3](http://www.antlr3.org/) and [ANTLR4](http://www.antlr.org/download.html) difference.
 
 **Prove that this project is in demand**: {!!!link to issue or mail list!!!} 
@@ -39,7 +41,9 @@ If student finish this task quickly rest of the time we could spend to update [A
 
 **Description**:
 Right now it is done by RegExp that is buggy [link to bugs on SF](),[link to feature request on SF](),[link to bugs on github](),[link to feature request on github](), it is not in grammar only due to historical [reasons](https://groups.google.com/forum/#!topic/checkstyle-devel/vwaV8dc4pYw).
+
 There is [official recommendation](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) from Oracle how to write JavaDoc. There is no tool that check comments and restrict/enforce its style, [Oracle's tools](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html#doccommentcheckingtool) that is deprecated.
+
 Current implementation base on RegExp will never work fine - we need grammar support for this.
 As tree structure will be changed we need to update all Checks to support new Tree elements appearance
 Implementing of this feature will force to update [all 134 Checks](http://checkstyle.sourceforge.net/availablechecks.html) to work fine with new elements in tree.
