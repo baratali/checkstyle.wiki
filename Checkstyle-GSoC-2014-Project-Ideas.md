@@ -1,3 +1,5 @@
+
+
 ### Project Name: Update Checkstyle ANTLR grammar to correspond Java 8 grammar
 
 **Mentor**: Daniil Yaroslavtsev
@@ -17,23 +19,27 @@ Checkstyle is a project that enforce enforce software-developers to conform pred
 In Java8 we have [few features](https://www.jcp.org/en/jsr/detail?id=337#3) to syntax like: [Lambda](https://jcp.org/en/jsr/detail?id=335), [Annotations on Java Types](https://jcp.org/en/jsr/detail?id=308) 
 If student finish this task quickly rest of the time we could spend to update [ANTLR](http://www.antlr.org/) library to version 4, there small attempts to create Java7 grammar in [ANTLR 4](https://github.com/antlr/grammars-v4/tree/master/java) it could be used as example of [ANTLR3](http://www.antlr3.org/) and [ANTLR4](http://www.antlr.org/download.html) difference.
 
+**Prove that this project is in demand**: {!!!link to issue or mail list!!!} 
 
 ====================================
 
-Name: ANTLR grammar for JavaDocs (optional: update all Checks to support new Tree elements appearance)
-Mentor: ----
-Backup mentor: ----
-Skills required:
+###Project Name: ANTLR grammar for JavaDocs
 
-Java (good)
-ANTLR library or just understanding of syntax analyse (good)
+**Mentor**: Ivan Sopov
 
-Project type: add support JavaDocs to static code validation
+**Backup mentor**: Roman Ivanov
 
-Project goal:
-provide a tool that do validation for "//" and "/* */" and "/* * */" comments
+**Skills required**:
+- Java (good)
+- [ANTLR](http://en.wikipedia.org/wiki/ANTLR) library or understanding of [syntactic analysis](http://en.wikipedia.org/wiki/Parsing) (good)
 
-Description:
-Where is no tool that check comments and restrict its style, Oracle's tools is deprecated <link!!!>.
-Current realizartion base on RegExp will never work fine - we need grammar support for this.
+**Project type**: changes in Checkstyle's Java syntax grammar, update existing code base to support changes  
 
+**Project goal**: add reliable parsing support of JavaDocs to Checkstyle.
+
+**Description**:
+Right now it is done by RegExp that is buggy[link1][link2][link3], it is not in grammar only due to historical reasons[link to Oliver reply!!!].
+There is no tool that check comments and restrict/enforce its style, Oracle's tools is deprecated <link!!!>.
+Current implementation base on RegExp will never work fine - we need grammar support for this.
+As tree structure will be changed we need to update all Checks to support new Tree elements appearance
+Implementing of this feature will force to update all Checks[link!!] to work fine with new elements in tree.
