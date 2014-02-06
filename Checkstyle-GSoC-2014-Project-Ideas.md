@@ -1,10 +1,9 @@
-Name: Java8 grammar
-Mentor: ----
-Backup mentor: ----
+Name: Java 8 grammar
+Mentor: Daniil Yaroslavtsev
+Backup mentor: Roman Ivanov
 Skills required:
-
 Java (good)
-ANTLR library or just understanding of syntax analyse (good)
+ANTLR library or understanding of syntactic analysis (good)
 
 Project type: add support for upcoming Java 8 release
 
