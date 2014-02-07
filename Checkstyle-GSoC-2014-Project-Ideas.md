@@ -8,7 +8,7 @@
 
 **Skills required**:
 - Java (good)
-- [ANTLR](http://en.wikipedia.org/wiki/ANTLR) library or understanding of [syntactic analysis](http://en.wikipedia.org/wiki/Parsing) (good)
+- [ANTLR](http://en.wikipedia.org/wiki/ANTLR) library or understanding of [synthax analysis](http://en.wikipedia.org/wiki/Parsing) (good)
 
 **Project type**: changes in syntax grammar 
 
