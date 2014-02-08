@@ -19,7 +19,7 @@ Checkstyle is a project that enforce enforce software-developers to conform pred
 
 In Java8 we have [few features](https://www.jcp.org/en/jsr/detail?id=337#3) to syntax like: [Lambda](https://jcp.org/en/jsr/detail?id=335), [Annotations on Java Types](https://jcp.org/en/jsr/detail?id=308).
 
-If student finish this task quickly rest of the time we could spend to update [ANTLR](http://www.antlr.org/) library to version 4, there small attempts to create Java7 grammar in [ANTLR 4](https://github.com/antlr/grammars-v4/tree/master/java) it could be used as example of [ANTLR3](http://www.antlr3.org/) and [ANTLR4](http://www.antlr.org/download.html) difference.
+If student finish this task quickly rest of the time we could spend to update [ANTLR](http://www.antlr.org/) library to version 4, there are small attempts to create Java7 grammar in [ANTLR 4](https://github.com/antlr/grammars-v4/tree/master/java) it could be used as example of [ANTLR3](http://www.antlr3.org/) and [ANTLR4](http://www.antlr.org/download.html) difference.
 
 **Prove that this project is in demand**: [issue on github](https://github.com/checkstyle/checkstyle/issues/10), [mail-list thread](), {!!!link to any other resource that prove that it is in demand or mail list!!!} 
 
