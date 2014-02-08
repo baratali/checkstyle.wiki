@@ -2,7 +2,7 @@
 
 ### Project Name: ANTLR grammar for Java 8 features
 
-**Mentor**: [Daniil Yaroslavtsev](https://github.com/daniilyar)
+**Mentor**: [Ivan Sopov](https://github.com/isopov)
 
 **Backup mentor**: [Roman Ivanov](https://github.com/romani)
 
@@ -28,7 +28,7 @@ If student finish this task quickly rest of the time we could spend to update [A
 
 ###Project Name: ANTLR grammar for JavaDocs
 
-**Mentor**: [Ivan Sopov](https://github.com/isopov)
+**Mentor**: [Daniil Yaroslavtsev](https://github.com/daniilyar)
 
 **Backup mentor**: [Roman Ivanov](https://github.com/romani)
 
