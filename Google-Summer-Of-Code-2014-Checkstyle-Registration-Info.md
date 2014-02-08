@@ -45,7 +45,7 @@ http://webchat.freenode.net/?channels=#sevntu.checkstyle
 
 
 ### Who will be your backup organization administrator?
-!!!!!!!!!!!!AlexandrBerezovsky
+AlexandrBerezovsky
 
 
 ### What criteria did you use to select the mentors? Please be as specific as possible.
