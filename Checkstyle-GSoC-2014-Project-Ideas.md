@@ -46,7 +46,7 @@ Absence JavaDoc grammar in checkstyle have pure historical [reasons](https://gro
 
 There is [official recommendation](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) from Oracle how to write JavaDoc. There is no tool that check comments and restrict/enforce its style, [Oracle's tools](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html#doccommentcheckingtool) that is deprecated.
 
-Current implementation base on RegExp will never work fine - we need grammar support for this.
+Current implementation base on RegExp will never work fine, we need grammar support for this, to implement stable support for official recommendations. This will let other developers customize JavaDoc validation easily according to team requirements.
 As tree structure will be changed we need to update all Checks to support new Tree elements appearance
 Implementing of this feature will force to update [all 134 Checks](http://checkstyle.sourceforge.net/availablechecks.html) to work fine with new elements in tree.
 
