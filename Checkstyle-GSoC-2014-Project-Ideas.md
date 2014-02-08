@@ -15,6 +15,7 @@
 **Project goal**: add support syntax changes of upcoming [Java 8](https://jdk8.java.net/).
 
 **Description**:
+
 Checkstyle is a project that enforce enforce software-developers to conform predefined style in Java code formatting and some techniques usage patters, as result it rely on correct parsing of java source file to build correct tree of lexemes that helps validate code.
 
 In Java8 we have [few features](https://www.jcp.org/en/jsr/detail?id=337#3) to syntax like: [Lambda](https://jcp.org/en/jsr/detail?id=335), [Annotations on Java Types](https://jcp.org/en/jsr/detail?id=308).
@@ -40,7 +41,8 @@ If student finish this task quickly rest of the time we could spend to update [A
 **Project goal**: add reliable parsing support of JavaDocs to Checkstyle.
 
 **Description**:
-There is no grammar for JavaDoc only due to historical [reasons](https://groups.google.com/forum/#!topic/checkstyle-devel/vwaV8dc4pYw).
+
+Absence JavaDoc grammar in checkstyle have pure historical [reasons](https://groups.google.com/forum/#!topic/checkstyle-devel/vwaV8dc4pYw).
 
 There is [official recommendation](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) from Oracle how to write JavaDoc. There is no tool that check comments and restrict/enforce its style, [Oracle's tools](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html#doccommentcheckingtool) that is deprecated.
 
