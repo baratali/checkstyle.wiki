@@ -38,7 +38,7 @@ If student finish this task quickly rest of the time we could spend to update [A
 
 **Project type**: changes in Checkstyle's Java syntax grammar, update existing code base to support changes  
 
-**Project goal**: add reliable parsing support of JavaDocs to Checkstyle, let other developers write their custom validation base ready to use tree of tokens.
+**Project goal**: add reliable parsing support of JavaDocs to Checkstyle, let other developers write their custom validation base ready to use [parse tree](http://en.wikipedia.org/wiki/Parse_tree).
 
 **Description**:
 
