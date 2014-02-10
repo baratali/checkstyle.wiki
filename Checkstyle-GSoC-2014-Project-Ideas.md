@@ -22,7 +22,7 @@ Java8 introduces a [few features](https://www.jcp.org/en/jsr/detail?id=337#3) (p
 
 The goal of this project is to add support of [Java 8](https://jdk8.java.net/) syntax changes to Checkstyle and allow developers to keep on using it when switching to Java 8, as right now Checkstyle does not work on java files that use features introduced in Java8. 
 
-Updated grammar will be available for all other projects that are interested in parsing of Java files, as this grammar is common for all implementations and is not specific to Checkstyle only.
+Updated grammar will be available for all other projects that are interested in parsing of Java files, as ANTLR grammar is common for all implementations and is not specific to Checkstyle.
 
 If students finish this task before the dead line, the rest of the time will be spent on updating [ANTLR](http://www.antlr.org/) library to version 4. There are already some attempts to create Java 7 grammar in [ANTLR 4](https://github.com/antlr/grammars-v4/tree/master/java).
 
@@ -40,22 +40,22 @@ If students finish this task before the dead line, the rest of the time will be 
 - Java (good)
 - [ANTLR](http://en.wikipedia.org/wiki/ANTLR) library or understanding of [syntactic analysis](http://en.wikipedia.org/wiki/Parsing) (good)
 
-**Project type**: changes in Checkstyle's Java syntax grammar, update existing functionality to support changes  
+**Project type**: changes in Checkstyle's Java syntax grammar and update of existing functionality in order to support introduced changes. 
 
-**Project goal**: add reliable parsing support of comments and documentation comments(special format of comments that is used by tool [JavaDoc](http://en.wikipedia.org/wiki/Javadoc)) to Checkstyle's Java grammar, to let Checkstyle validate comments usage in code and let other developers write their custom validation rules base on ready to use [parse tree](http://en.wikipedia.org/wiki/Parse_tree), as it is done with java code now.
+**Project goal**: add reliable parsing support of comments and Documentation comments(special format of comments that is used by [JavaDoc](http://en.wikipedia.org/wiki/Javadoc) tool) to Checkstyle's Java grammar. Which will allow Checkstyle to validate comments usage in code and let other developers write their custom validation rules based on ready-to-use [parse tree](http://en.wikipedia.org/wiki/Parse_tree) (as it is done with java code now).
 
 **Description**:
 
-There is [official recommendation](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) from Oracle how to write JavaDoc comments. There is no tool that check comments usage and restrict/enforce their style/format, There was [Oracle's tools](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html#doccommentcheckingtool) but it is deprecated now.
+There is an [official recommendation](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) from Oracle on how to write JavaDoc comments, but there is no tool that checks comments usage and restricts/enforces comments style/format. [Oracle's tool DockCheck](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html#doccommentcheckingtool), that was used before is deprecated now.
 
-Checkstyle has [few validation rules](http://checkstyle.sourceforge.net/config_javadoc.html) for JavaDoc comments but implementation was done base on separate java file parsing with usage of [Regular expressions](http://en.wikipedia.org/wiki/Regular_expression) that is not reliable and error prone approach.
-Absence of comments and JavaDoc comments grammar in Checkstyle have pure historical [reasons](https://groups.google.com/forum/#!topic/checkstyle-devel/vwaV8dc4pYw). But JavaDoc comments is must have documentation technique for most libraries and frameworks. That fact put Javadoc format to position very close Java language itself. 
+Checkstyle has [few validation rules](http://checkstyle.sourceforge.net/config_javadoc.html) for JavaDoc comments those implementation were done based on separate java file parsing with usage of [Regular expressions](http://en.wikipedia.org/wiki/Regular_expression), that is not reliable and error prone approach.
+Absence of comments and JavaDoc comments grammar in Checkstyle have purely [issue](https://groups.google.com/forum/#!topic/checkstyle-devel/vwaV8dc4pYw) of time. Today JavaDoc comments is must have documentation technique for most libraries and frameworks. This fact puts Javadoc format to position which is very close Java language specification. 
 
-To implement reliable parsing we need add support of comments to grammar level, that would build parse tree. Moreover this would let other developers ensure best practices of comments usage and customize JavaDoc validation easily according to team requirements. Right now there a lot of written on paper recommendation in additon to Oracle's
-([Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml#Comments), [Doxygen documentation tool recommendations](http://www.doxygen.nl/docblocks.html), [Code Complete Second Edition, Steve McConnell, chapter #32](http://www.slideshare.net/pdforigin/code-complete-second-edition-pdf), [Javadoc coding standards, Stephen Colebourne](http://blog.joda.org/2012/11/javadoc-coding-standards.html)) but there are no tools that ensure compliance to these recommendations.
+To implement reliable parsing we need add support of comments to grammar level, that will build parse tree. Moreover this would let other developers ensure best practices of comments usage and easily customize JavaDoc validation in accordance with to team requirements. Right now there a lot of recommendation written on paper in additon to Oracle's
+([Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml#Comments), [Doxygen documentation tool recommendations](http://www.doxygen.nl/docblocks.html), [Code Complete Second Edition, Steve McConnell, chapter #32](http://www.slideshare.net/pdforigin/code-complete-second-edition-pdf), [Javadoc coding standards, Stephen Colebourne](http://blog.joda.org/2012/11/javadoc-coding-standards.html)), but there are no tools that ensure compliance with these recommendations.
 
 If parse tree structure is changed we need to update [all existing Checks](http://checkstyle.sourceforge.net/availablechecks.html) to support new tree elements appearance.
 
-Created grammar will be available for all other projects that could be interested in Java files parsing, as that grammar is general for all usages and does not specific to Checkstyle only.
+Updated grammar will be available for all other projects that are be interested in Java files parsing, as ANTRL grammar is common for all usages and is not specific to Checkstyle.
 
 **Prove of necessity**: [bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open), [results of open survey](https://www.surveymonkey.com/s_thankyou.aspx?sm=4tWGSNdh9b3q374X2%252f40nTpjFwikUIyM%252beE%252f6ngLYSY%253d).
