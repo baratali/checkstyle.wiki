@@ -24,7 +24,7 @@ The goal of this project is to add support of [Java 8](https://jdk8.java.net/) s
 
 Created grammar will be available for all other projects that could be interested in parsing of Java files, as this grammar is common for all implementations and is not specific to Checkstyle only.
 
-If students finish this task before dead line, the rest of the time will be spent on updating [ANTLR](http://www.antlr.org/) library to version 4. There are already some attempts to create Java 7 grammar in [ANTLR 4](https://github.com/antlr/grammars-v4/tree/master/java). That work could be used as example of [ANTLR3](http://www.antlr3.org/) and [ANTLR4](http://www.antlr.org/download.html) difference.
+If students finish this task before dead line, the rest of the time will be spent on updating [ANTLR](http://www.antlr.org/) library to version 4. There are already some attempts to create Java 7 grammar in [ANTLR 4](https://github.com/antlr/grammars-v4/tree/master/java).
 
 **Prove of necessity**: [issue on github](https://github.com/checkstyle/checkstyle/issues/10), [mail-list thread](), [results of open survey](https://www.surveymonkey.com/s_thankyou.aspx?sm=4tWGSNdh9b3q374X2%252f40nTpjFwikUIyM%252beE%252f6ngLYSY%253d)
 
