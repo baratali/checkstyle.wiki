@@ -52,7 +52,7 @@ Checkstyle has [few validation rules](http://checkstyle.sourceforge.net/config_j
 Absence of comments and JavaDoc comments grammar in Checkstyle have pure historical [reasons](https://groups.google.com/forum/#!topic/checkstyle-devel/vwaV8dc4pYw). But JavaDoc comments become must have feature for most libraries and frameworks that put that format to position very close language itself. 
 
 We need support of comments from grammar, to implement stable parsing and parse tree build. This will let other developers ensure best practices of comments usage and customize JavaDoc validation easily according to team requirements. Right now there a lot of written on paper recommendation in additon to Oracle's
-([Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml#Comments), [Doxygen documentation tool recommendations](http://www.doxygen.nl/docblocks.html), [Code Complete Second Edition, Steve McConnell, chapter #32](http://www.slideshare.net/pdforigin/code-complete-second-edition-pdf)) but now tool that ensure that developers follow them all.
+([Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml#Comments), [Doxygen documentation tool recommendations](http://www.doxygen.nl/docblocks.html), [Code Complete Second Edition, Steve McConnell, chapter #32](http://www.slideshare.net/pdforigin/code-complete-second-edition-pdf), [Javadoc coding standards, Stephen Colebourne](http://blog.joda.org/2012/11/javadoc-coding-standards.html)) but now tool that ensure that developers follow them all.
 
 As parse tree structure will be changed we need to update [all existing Checks](http://checkstyle.sourceforge.net/availablechecks.html) to support new tree elements appearance.
 
