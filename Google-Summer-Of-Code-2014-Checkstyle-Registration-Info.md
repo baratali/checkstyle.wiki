@@ -14,7 +14,7 @@ Administrator and main mentor - Roman Ivanov (romanivanovjr@......com, ivanov-jr
 
 
 
-### Why is your organization applying to participate in Google Summer of Code 2013? What do you hope to gain by participating?
+### Why is your organization applying to participate in Google Summer of Code 2014? What do you hope to gain by participating?
 Our main goal is to give students one more prove that tasks that they struggle with(static code analysis) are of demand to the community, give them encouragement to participate in one of the most known students practice all over the world. By the end of this summer they will be able to share positive experiences of Software development practising with their friends and colleagues, thus, contribute to open-source projects by spreading awareness and increasing the number of students involved in open-source.
 Previously we had difficulty keeping constant interest of prominent students in our organization, as students always tend to find a paid job during their summer break instead of volunteering. But even without competitive financial encouragement, we still have a lot to offer, which is mainly: experience in real-life practical tasks and knowledge transition. That is why students stay with us, and their number is constantly growing.
 
@@ -33,15 +33,14 @@ We have never participated before.
 GNU LESSER GENERAL PUBLIC LICENSE Version 2.1
 
 ### What is the URL for your Ideas list?
-!!!!!http://sevntu-checkstyle.github.com/sevntu.checkstyle/gsoc-2013-ideas.html 
+https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2014-Project-Ideas
 
 ### What is the main development mailing list for your organization?
 https://groups.google.com/forum/#!forum/checkstyle-devel
 
 
 ### What is the main IRC channel for your organization?
-We did not have IRC for communication, all was in mail-list, Freenode blocked new groups registration from 06/2013 - so we could reuse our child project IRC channel:
-http://webchat.freenode.net/?channels=#sevntu.checkstyle
+We have never used IRC for communication, all communication and discussion happens in mail-list. Freenode blocked new groups registration from 06/2013 - so we could not create specific to checkstyle channel. We will reuse our child project IRC channel: http://webchat.freenode.net/?channels=#sevntu.checkstyle
 
 
 ### Who will be your backup organization administrator?
@@ -63,8 +62,8 @@ Our view:
 
 
 ### What is your plan for dealing with disappearing mentors? Please be as specific as possible.
-!!!!!!!!!
-I will be a mentor for these projects, as I did it before for almost 3 years. If anything unexpected happens - backup administrator will help and supervise students.
+
+All mentors that are specified in proposal, are active developers of the project. If anything unexpected happens - I and backup administrator will help and supervise students.
 
 
 ### What steps will you take to encourage students to interact with your project's community before, during and after the program?
