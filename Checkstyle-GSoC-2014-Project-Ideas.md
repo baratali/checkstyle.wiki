@@ -46,7 +46,7 @@ If students finish this task before the dead line, the rest of the time will be 
 
 **Description**:
 
-There is an [official recommendation](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) from Oracle on how to write JavaDoc comments, but there is no tool that checks comments usage and restricts/enforces comments style/format. [Oracle's tool DockCheck](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html#doccommentcheckingtool), that was used before is deprecated now.
+There is an [official recommendation](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) from Oracle on how to write JavaDoc comments, but there is no tool that checks comments usage and restricts/enforces comments style/format. [Oracle's tool DocCheck](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html#doccommentcheckingtool), that was used before is deprecated now.
 
 Checkstyle has [few validation rules](http://checkstyle.sourceforge.net/config_javadoc.html) for JavaDoc comments those implementation were done based on separate java file parsing with usage of [Regular expressions](http://en.wikipedia.org/wiki/Regular_expression), that is not reliable and error prone approach.
 Absence of comments and JavaDoc comments grammar in Checkstyle have purely [issue](https://groups.google.com/forum/#!topic/checkstyle-devel/vwaV8dc4pYw) of time. Today JavaDoc comments is must have documentation technique for most libraries and frameworks. This fact puts Javadoc format to position which is very close Java language specification. 
