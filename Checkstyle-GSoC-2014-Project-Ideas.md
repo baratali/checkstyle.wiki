@@ -26,7 +26,7 @@ Updated grammar will be available for all other projects that are interested in 
 
 If students finish this task before the dead line, the rest of the time will be spent on updating [ANTLR](http://www.antlr.org/) library to version 4. There are already some attempts to create Java 7 grammar in [ANTLR 4](https://github.com/antlr/grammars-v4/tree/master/java).
 
-**Prove of necessity**: [issue on github](https://github.com/checkstyle/checkstyle/issues/10), [mail-list thread](), [results of open survey](https://www.surveymonkey.com/s_thankyou.aspx?sm=4tWGSNdh9b3q374X2%252f40nTpjFwikUIyM%252beE%252f6ngLYSY%253d)
+**Prove of necessity**: [issue on github](https://github.com/checkstyle/checkstyle/issues/10), [results of open survey](https://www.surveymonkey.com/s_thankyou.aspx?sm=4tWGSNdh9b3q374X2%252f40nTpjFwikUIyM%252beE%252f6ngLYSY%253d)
 
 ====================================
 
