@@ -8,8 +8,12 @@ Checkstyle
 http://checkstyle.sourceforge.net/
 
 ### Describe your organization.
-!!!!!!!
-“SevNTU Checkstyle” is an open-source non-profitable organization established in summer 2010 as an initiative of developers from Revere Data LLC,main office located in San Francisco and affiliated office - in Sevastopol (Ukraine). The main idea of the organization is to help students during their Summer break at Sevastopol National Technical University (SevNTU) to gain knowledge in Java and create useful tool for Java community. Students who have successfully completed their summer practice with us, continue their advancement in Java development at this organization with flexible schedule. List of our contributors is here. All our student are from the same university only because we have close personal relationships with lecturers and students, so they help us to find new students that are interested in open-source development. But this is just historical fact, we are open for help to any other contributors/students. We do not have organization site yet, but all our work is presented in projects wiki pages and project description pages.
+Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. It automates the process of checking Java code to spare humans of this boring (but important) task. This makes it ideal for projects that want to enforce a coding standard.
+
+Checkstyle is highly configurable and can be made to support almost any coding standard, for example "Sun Code Conventions".
+
+Checkstyle can check many aspects of your source code. Historically its main functionality has been to check code layout issues, but since the internal architecture was changed, more and more checks for other purposes have been added. Now Checkstyle provides checks that find class design problems or straying from best practices. 
+
 Administrator - Roman Ivanov (romanivanovjr@......com, ivanov-jr@.....ru ). 
 
 
