@@ -42,7 +42,7 @@ If students finish this task before the dead line, the rest of the time will be 
 
 **Project type**: changes in Checkstyle's Java syntax grammar and update of existing functionality in order to support introduced changes. 
 
-**Project goal**: add reliable parsing support of comments and Documentation comments(special format of comments that is used by [JavaDoc](http://en.wikipedia.org/wiki/Javadoc) tool) to Checkstyle's Java grammar. Which will allow Checkstyle to validate comments usage in code and let other developers write their custom validation rules based on ready-to-use [parse tree](http://en.wikipedia.org/wiki/Parse_tree) (as it is done with java code now).
+**Project goal**: add reliable parsing support of comments and Documentation comments (special format of comments that is used by [JavaDoc](http://en.wikipedia.org/wiki/Javadoc) tool) to Checkstyle's Java grammar. Which will allow Checkstyle to validate comments usage in code and let other developers write their custom validation rules based on ready-to-use [parse tree](http://en.wikipedia.org/wiki/Parse_tree) (as it is done with java code now).
 
 **Description**:
 
@@ -56,6 +56,6 @@ To implement reliable parsing we need add support of comments to grammar level, 
 
 If parse tree structure is changed we need to update [all existing Checks](http://checkstyle.sourceforge.net/availablechecks.html) to support new tree elements appearance.
 
-Updated grammar will be available for all other projects that are be interested in Java files parsing, as ANTRL grammar is common for all usages and is not specific to Checkstyle.
+Updated grammar will be available for all other projects that are interested in Java files parsing, as ANTRL grammar is common for all usages and is not specific to Checkstyle.
 
 **Prove of necessity**: [bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open), [results of open survey](https://www.surveymonkey.com/s_thankyou.aspx?sm=4tWGSNdh9b3q374X2%252f40nTpjFwikUIyM%252beE%252f6ngLYSY%253d).
