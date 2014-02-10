@@ -22,13 +22,15 @@ Java8 introduce [few features](https://www.jcp.org/en/jsr/detail?id=337#3)(parag
 
 This project goal is to add support of [Java 8](https://jdk8.java.net/) syntax changes, to let developers continue to use Checkstyle after switching their sources to Java 8. Right now Checkstyle is crashing on java files that use featured introduced in Java8. 
 
+Resulted grammar will be available for all other projects that could be interested in Java files parsing, as that grammar is general for all usages and not only for Checkstyle.
+
 If student finish this task quickly rest of the time we could spend to update [ANTLR](http://www.antlr.org/) library to version 4, there are small attempts to create Java 7 grammar in [ANTLR 4](https://github.com/antlr/grammars-v4/tree/master/java) it could be used as example of [ANTLR3](http://www.antlr3.org/) and [ANTLR4](http://www.antlr.org/download.html) difference.
 
 **Prove of necessity**: [issue on github](https://github.com/checkstyle/checkstyle/issues/10), [mail-list thread](), [results of open survey](https://www.surveymonkey.com/s_thankyou.aspx?sm=4tWGSNdh9b3q374X2%252f40nTpjFwikUIyM%252beE%252f6ngLYSY%253d)
 
 ====================================
 
-###Project Name: ANTLR grammar for JavaDocs
+###Project Name: ANTLR grammar for Documentation comments (JavaDocs)
 
 **Mentor**: [Daniil Yaroslavtsev](https://github.com/daniilyar)
 
@@ -40,18 +42,19 @@ If student finish this task quickly rest of the time we could spend to update [A
 
 **Project type**: changes in Checkstyle's Java syntax grammar, update existing functionality to support changes  
 
-**Project goal**: add reliable parsing support of JavaDocs to Checkstyle, let other developers write their custom validation base ready to use [parse tree](http://en.wikipedia.org/wiki/Parse_tree).
+**Project goal**: add reliable parsing support of comments and documentation comments(special format of comments that is used by tool [JavaDoc](http://en.wikipedia.org/wiki/Javadoc)) to Checkstyle's Java grammar, to let Checkstyle validate comments usage in code and let other developers write their custom validation rules base on ready to use [parse tree](http://en.wikipedia.org/wiki/Parse_tree), as it done with java code.
 
 **Description**:
 
-Absence JavaDoc grammar in checkstyle have pure historical [reasons](https://groups.google.com/forum/#!topic/checkstyle-devel/vwaV8dc4pYw).
+There is [official recommendation](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) from Oracle how to write JavaDoc comments. There is no tool that check comments usage and restrict/enforce their style/format, There was [Oracle's tools](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html#doccommentcheckingtool) but it is deprecated now.
 
-There is [official recommendation](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) from Oracle how to write JavaDoc. There is no tool that check comments and restrict/enforce its style, [Oracle's tools](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html#doccommentcheckingtool) that is deprecated.
+Checkstyle has [few validation rules](http://checkstyle.sourceforge.net/config_javadoc.html) for JavaDoc comments but implantation was done base on separate java file parsing with usage of [Regular expressions](http://en.wikipedia.org/wiki/Regular_expression) that is not reliable and error prone approach.
+Absence of comments and JavaDoc comments grammar in Checkstyle have pure historical [reasons](https://groups.google.com/forum/#!topic/checkstyle-devel/vwaV8dc4pYw). But JavaDoc comments become must have feature for most libraries and frameworks that put that format to position very close language itself. 
 
-Current implementation base on RegExp will never work fine, we need grammar support for this, to implement stable support for official recommendations. This will let other developers customize JavaDoc validation easily according to team requirements, and not be stick to official Java recommendations.
+We need support of comments from grammar, to implement stable parsing and parse tree build. This will let other developers ensure best practices of comments usage and customize JavaDoc validation easily according to team requirements.
 
-As parse tree structure will be changed we need to update all Checks to support new Tree elements appearance
-Implementing of this feature will force to update [all 134 Checks](http://checkstyle.sourceforge.net/availablechecks.html) to work fine with new elements in tree.
+As parse tree structure will be changed we need to update [all existing Checks](http://checkstyle.sourceforge.net/availablechecks.html) to support new tree elements appearance.
 
+Resulted grammar will be available for all other projects that could be interested in Java files parsing, as that grammar is general for all usages and not only for Checkstyle.
 
-**Prove that this project is in demand**: right now it is done by [Regular expressions](http://en.wikipedia.org/wiki/Regular_expression) and that approach was quick in development but buggy by design: [bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open), [results of open survey](https://www.surveymonkey.com/s_thankyou.aspx?sm=4tWGSNdh9b3q374X2%252f40nTpjFwikUIyM%252beE%252f6ngLYSY%253d).
+**Prove of necessity**: [bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open), [results of open survey](https://www.surveymonkey.com/s_thankyou.aspx?sm=4tWGSNdh9b3q374X2%252f40nTpjFwikUIyM%252beE%252f6ngLYSY%253d).
