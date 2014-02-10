@@ -51,12 +51,11 @@ There is [official recommendation](http://www.oracle.com/technetwork/java/javase
 Checkstyle has [few validation rules](http://checkstyle.sourceforge.net/config_javadoc.html) for JavaDoc comments but implantation was done base on separate java file parsing with usage of [Regular expressions](http://en.wikipedia.org/wiki/Regular_expression) that is not reliable and error prone approach.
 Absence of comments and JavaDoc comments grammar in Checkstyle have pure historical [reasons](https://groups.google.com/forum/#!topic/checkstyle-devel/vwaV8dc4pYw). But JavaDoc comments become must have feature for most libraries and frameworks that put that format to position very close language itself. 
 
-We need support of comments from grammar, to implement stable parsing and parse tree build. This will let other developers ensure best practices of comments usage and customize JavaDoc validation easily according to team requirements.
+We need support of comments from grammar, to implement stable parsing and parse tree build. This will let other developers ensure best practices of comments usage and customize JavaDoc validation easily according to team requirements. Right now there a lot of written on paper recommendation 
+([Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml#Comments), [Doxygen documentation tool recommendations](http://www.doxygen.nl/docblocks.html), [Code Complete Second Edition, Steve McConnell, chapter #32](http://www.slideshare.net/pdforigin/code-complete-second-edition-pdf)) but now tool that ensure that developers follow them all.
 
 As parse tree structure will be changed we need to update [all existing Checks](http://checkstyle.sourceforge.net/availablechecks.html) to support new tree elements appearance.
 
 Resulted grammar will be available for all other projects that could be interested in Java files parsing, as that grammar is general for all usages and not only for Checkstyle.
 
 **Prove of necessity**: [bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open), [results of open survey](https://www.surveymonkey.com/s_thankyou.aspx?sm=4tWGSNdh9b3q374X2%252f40nTpjFwikUIyM%252beE%252f6ngLYSY%253d).
-
-**List of best practices for comments usage**: [Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml#Comments), [Doxygen documentation tool recommendations](http://www.doxygen.nl/docblocks.html), [Code Complete Second Edition, Steve McConnell, chapter #32](http://www.slideshare.net/pdforigin/code-complete-second-edition-pdf)
