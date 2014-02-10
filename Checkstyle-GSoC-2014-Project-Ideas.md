@@ -30,7 +30,7 @@ If student finish this task quickly rest of the time we could spend to update [A
 
 ====================================
 
-###Project Name: ANTLR grammar for Documentation comments (JavaDocs)
+###Project Name: ANTLR grammar for comments and Documentation comments (JavaDocs)
 
 **Mentor**: [Daniil Yaroslavtsev](https://github.com/daniilyar)
 
