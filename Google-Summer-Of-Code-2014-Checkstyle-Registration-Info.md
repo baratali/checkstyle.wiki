@@ -44,7 +44,7 @@ https://groups.google.com/forum/#!forum/checkstyle-devel
 
 
 ### What is the main IRC channel for your organization?
-We have never used IRC for communication, all communication and discussion happens in mail-list. Freenode blocked new groups registration from 06/2013 - so we could not create specific to checkstyle channel. We will reuse our child project IRC channel: http://webchat.freenode.net/?channels=#sevntu.checkstyle
+http://webchat.freenode.net/?channels=#sevntu.checkstyle
 
 
 ### Who will be your backup organization administrator?
