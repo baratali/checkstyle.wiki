@@ -10,21 +10,21 @@
 - Java (good)
 - [ANTLR](http://en.wikipedia.org/wiki/ANTLR) library or understanding of [syntactic analysis](http://en.wikipedia.org/wiki/Parsing) (good)
 
-**Project type**: changes in Checkstyle's Java syntax grammar; update of existing functionality to support changes
+**Project type**: changes in Checkstyle's Java syntax grammar and update of existing functionality in order to support introduced changes.
 
-**Project goal**: Update Java ANTLR grammar in Checkstyle to support [Java 8](https://jdk8.java.net/) syntax changes.
+**Project goal**: update Java ANTLR grammar in Checkstyle to support [Java 8](https://jdk8.java.net/) syntax changes.
 
 **Description**:
 
-Checkstyle is a project that help software developers to conform with the predefined style in Java code formatting and some best practices. Validation process in Checkstyle rely on correct parsing of Java source file which helps to build of correct [parse tree](http://en.wikipedia.org/wiki/Parse_tree).
+Checkstyle is a project that helps software developers to conform with the predefined style in Java code formatting and some best practices. Validation process in Checkstyle relies on correct parsing of Java source file which helps to build an accurate [parse tree](http://en.wikipedia.org/wiki/Parse_tree).
 
-Java8 introduces a [few features](https://www.jcp.org/en/jsr/detail?id=337#3)(paragraph "Section 3: Contributions") that causes Java language syntax changes: [Lambda](https://jcp.org/en/jsr/detail?id=335), [Annotations on Java Types](https://jcp.org/en/jsr/detail?id=308).
+Java8 introduces a [few features](https://www.jcp.org/en/jsr/detail?id=337#3) (paragraph "Section 3: Contributions") that cause Java language syntax changes: [Lambda](https://jcp.org/en/jsr/detail?id=335), [Annotations on Java Types](https://jcp.org/en/jsr/detail?id=308).
 
-The goal of this project is to add support of [Java 8](https://jdk8.java.net/) syntax changes and allow developers keep using Checkstyle after switching to Java 8. Right now Checkstyle does not work on java files that use features introduced in Java8. 
+The goal of this project is to add support of [Java 8](https://jdk8.java.net/) syntax changes to Checkstyle and allow developers to keep on using it when switching to Java 8, as right now Checkstyle does not work on java files that use features introduced in Java8. 
 
-Created grammar will be available for all other projects that could be interested in parsing of Java files, as this grammar is common for all implementations and is not specific to Checkstyle only.
+Updated grammar will be available for all other projects that are interested in parsing of Java files, as this grammar is common for all implementations and is not specific to Checkstyle only.
 
-If students finish this task before dead line, the rest of the time will be spent on updating [ANTLR](http://www.antlr.org/) library to version 4. There are already some attempts to create Java 7 grammar in [ANTLR 4](https://github.com/antlr/grammars-v4/tree/master/java).
+If students finish this task before the dead line, the rest of the time will be spent on updating [ANTLR](http://www.antlr.org/) library to version 4. There are already some attempts to create Java 7 grammar in [ANTLR 4](https://github.com/antlr/grammars-v4/tree/master/java).
 
 **Prove of necessity**: [issue on github](https://github.com/checkstyle/checkstyle/issues/10), [mail-list thread](), [results of open survey](https://www.surveymonkey.com/s_thankyou.aspx?sm=4tWGSNdh9b3q374X2%252f40nTpjFwikUIyM%252beE%252f6ngLYSY%253d)
 
