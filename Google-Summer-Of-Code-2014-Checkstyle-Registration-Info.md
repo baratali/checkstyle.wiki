@@ -57,11 +57,11 @@ AlexandrBerezovsky
 Current developers of Checkstyle will be mentors for students. They are mentioned in proposal page and already agreed to work with students. I, as administrator, will help all students too. Back-up administrator could play a backup mentor role as well.
 
 ### What is your plan for dealing with disappearing students? Please be as specific as possible.
-Now our students have a flexible schedule, as they are not payed. We thank them for any contribution and keep in contact by exchanging e-mails ones in two weeks or by receiving notification that a student has put on hold his participation for some period of time. But in GSoC there is payed encouragement from Google, so schedule will not be that free.
+Now our students have a flexible schedule, as they are not paid. We thank them for any contribution and keep in contact by exchanging e-mails ones in two weeks or by receiving notification that a student has put on hold his participation for some period of time. But in GSoC there is paid encouragement from Google, so schedule will not be that free.
 Our view:
-- we will transfer all our current private e-mail communication to open platform (in our mail list), enabling each student to discuss problems separately and transparently to all mentors. Student will report twice a week about his status/achievements, they will have to do each day of “push” to repository to avoid loss of sources. Their remote repositories will be published in mailing list.
+- we will transfer all our current private e-mail communication to open platform (in our mail list), enabling each student to discuss problems separately and transparently to all mentors. Students will report to mentors twice a week about their status/achievements, they will have to do each day of “push” to repository to avoid loss of sources. Their remote repositories will be published in mailing list.
 - we will exchange cell phone numbers with students and additional emails to have more options to be in touch.
-- if student does not respond to mail-list(or private e-mail) and does not write a state-report once in a week, he receives public warning on mail-list. After a week of silence we will use alternative ways of communications(phone, private e-mails), if none of them work, he gets a second warning in mail-list. If he does not appear at Milestone, he is disqualified and I report to Google about this (prove is in mail-list, push history is in github).
+- if student does not respond to mail-list (or private e-mail) and does not write a state-report once in a week, he receives public warning on mail-list. After a week of silence we will use alternative ways of communications (phone, private e-mails). If none of them works, student gets a second warning in mail-list. If he does not appear at Milestone, he is disqualified and I report to Google about this (prove is in mail-list, push history is in github).
 
 
 
