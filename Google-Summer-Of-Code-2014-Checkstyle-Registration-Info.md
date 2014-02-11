@@ -54,7 +54,7 @@ AlexandrBerezovsky
 
 
 ### What criteria did you use to select the mentors? Please be as specific as possible.
-Current developers of Checkstyle will be mentors for students, they are specified in proposal page and they already agree to work with students. I as administrator will helps all students too. Back-up administrator could play a backup mentor role also.
+Current developers of Checkstyle will be mentors for students. They are mentioned in proposal page and already agreed to work with students. I, as administrator, will help all students too. Back-up administrator could play a backup mentor role as well.
 
 ### What is your plan for dealing with disappearing students? Please be as specific as possible.
 Now our students have a flexible schedule, as they are not payed. We thank them for any contribution and keep in contact by exchanging e-mails ones in two weeks or by receiving notification that a student has put on hold his participation for some period of time. But in GSoC there is payed encouragement from Google, so schedule will not be that free.
