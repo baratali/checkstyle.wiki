@@ -8,21 +8,21 @@ Checkstyle
 http://checkstyle.sourceforge.net/
 
 ### Describe your organization.
-Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. It automates the process of checking Java code to spare humans of this boring (but important) task. This makes it ideal for projects that want to enforce a coding standard.
+Checkstyle is a development tool that help programmers to write coherent Java code that adheres to a coding standard. It automates the process of checking Java code to spare humans of this boring (but important) task. This makes it ideal for projects that want to enforce a coding standard.
 
 Checkstyle is highly configurable and can be made to support almost any coding standard, for example "Sun Code Conventions".
 
-Checkstyle can check many aspects of your source code. Historically its main functionality has been to check code layout issues, but since the internal architecture was changed, more and more checks for other purposes have been added. Now Checkstyle provides checks that find class design problems or straying from best practices. 
+Checkstyle can check many aspects of your source code. Historically its main functionality has been to check code layout issues, but since the internal architecture was changed, more and more checks for other purposes have been added. Now Checkstyle provides checks that find class design problems or stray from best practices. 
 
 Administrator - Roman Ivanov (romanivanovjr@......com, ivanov-jr@.....ru ). 
 
 
 
 ### Why is your organization applying to participate in Google Summer of Code 2014? What do you hope to gain by participating?
-Our main goal is to involve students in development of Open Source, show them that the best approach to gain deep knowledge of programming language by participating in development of static code analysis. Share with them knowledge of best practices in software development by investigating Checkstyle's set validations and extending Checkstyle with new modules that catch bad practices - instil habit to write ease-to-read code. 
-Previously we had difficulty keeping constant interest of prominent students in our organization, as students always tend to find a paid job during their summer break instead of volunteering. But even without competitive financial encouragement, we still have a lot to offer, which is mainly: experience in real-life practical tasks and knowledge transition. That is why students stay with us.
-We want give them encouragement to participate in one of the most known students practice all over the world and tackle real tasks with strict dead lines.
-With Google's financial encouragement we could let student to focus whole summer of task that are in hight demand by Java community and finish them on time.
+Our main goal is to involve students in development of Open Source, show them that the best approach to gain deep knowledge of programming language is by participating in development of static code analysis. We aim to share knowledge of best practices in software development by investigating Checkstyle's set validations and extending Checkstyle with new modules that catch bad practices - instil habit to write ease-to-read code. 
+Previously our team has had difficulty keeping constant interest within diligent students in our organization, as students always tend to find a paid job during their summer break instead of volunteering. But even without competitive financial encouragement, we still have a lot to offer, which is mainly: experience in real-life practical tasks and knowledge transition, and that is why students stay with us.
+We want to give them encouragement to participate in one of the most known students practice all over the world and tackle real tasks with strict dead lines.
+With Google's financial encouragement we could let students to spend whole summer focusing on tasks that are in high demand for Java community.
 
 ### Has your organization participated in past Google Summer of Codes? (yes/no)
 
