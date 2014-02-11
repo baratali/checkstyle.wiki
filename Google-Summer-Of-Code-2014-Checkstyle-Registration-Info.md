@@ -19,8 +19,10 @@ Administrator - Roman Ivanov (romanivanovjr@......com, ivanov-jr@.....ru ).
 
 
 ### Why is your organization applying to participate in Google Summer of Code 2014? What do you hope to gain by participating?
-Our main goal is to involve students in development of Open Source, show them that the best approach to study language in detail and become clearly understand all aspects of language they need to start working in development of static code analysis. Share knowledge that ease-to-read code is of demand to the community, give them encouragement to participate in one of the most known students practice all over the world and tackle with real tasks and exact dead lines. By the end of this summer they will be able to share positive experiences of Software development practising with their friends and colleagues, thus, contribute to open-source projects by spreading awareness and increasing the number of students involved in open-source.
-Previously we had difficulty keeping constant interest of prominent students in our organization, as students always tend to find a paid job during their summer break instead of volunteering. But even without competitive financial encouragement, we still have a lot to offer, which is mainly: experience in real-life practical tasks and knowledge transition. That is why students stay with us, and their number is constantly growing.
+Our main goal is to involve students in development of Open Source, show them that the best approach to gain deep knowledge of programming language by participating in development of static code analysis. Share with them knowledge of best practices in software development by investigating Checkstyle's set validations and extending Checkstyle with new modules that catch bad practices - instil habit to write ease-to-read code. 
+Previously we had difficulty keeping constant interest of prominent students in our organization, as students always tend to find a paid job during their summer break instead of volunteering. But even without competitive financial encouragement, we still have a lot to offer, which is mainly: experience in real-life practical tasks and knowledge transition. That is why students stay with us.
+We want give them encouragement to participate in one of the most known students practice all over the world and tackle real tasks with strict dead lines.
+With Google's financial encouragement we could let student to focus whole summer of task that are in hight demand by Java community and finish them on time.
 
 ### Has your organization participated in past Google Summer of Codes? (yes/no)
 
@@ -52,15 +54,14 @@ AlexandrBerezovsky
 
 
 ### What criteria did you use to select the mentors? Please be as specific as possible.
-Current developers of Checkstyle will be mentors for students, they are specified in proposal page and already agree to work with students. Not sure that such small organization as we are, could need more mentors. I as administrator will helps all students too. Back-up administrator could play a backup mentor role.
+Current developers of Checkstyle will be mentors for students, they are specified in proposal page and they already agree to work with students. I as administrator will helps all students too. Back-up administrator could play a backup mentor role also.
 
 ### What is your plan for dealing with disappearing students? Please be as specific as possible.
 Now our students have a flexible schedule, as they are not payed. We thank them for any contribution and keep in contact by exchanging e-mails ones in two weeks or by receiving notification that a student has put on hold his participation for some period of time. But in GSoC there is payed encouragement from Google, so schedule will not be that free.
 Our view:
 - we will transfer all our current private e-mail communication to open platform (in our mail list), enabling each student to discuss problems separately and transparently to all mentors. Student will report twice a week about his status/achievements, they will have to do each day of “push” to repository to avoid loss of sources. Their remote repositories will be published in mailing list.
-- we will exchange cell phone numbers with students and additional emails to keep more in touch.
-- all tasks are described in detail and have their deadlines of 5 days for each task.
-- if student does not respond to mail-list(or private e-mail) and does not write a state-report once in a week, he receives public warning on mail-list. After a week of silence we will use alternative ways of communications(phone, private e-mails), if none of them work, he gets a second warning in mail-list. If he does not appear at Milestone, he is disqualified and I report to Google about this (prove is in mail-list, push history in github).
+- we will exchange cell phone numbers with students and additional emails to have more options to be in touch.
+- if student does not respond to mail-list(or private e-mail) and does not write a state-report once in a week, he receives public warning on mail-list. After a week of silence we will use alternative ways of communications(phone, private e-mails), if none of them work, he gets a second warning in mail-list. If he does not appear at Milestone, he is disqualified and I report to Google about this (prove is in mail-list, push history is in github).
 
 
 
@@ -85,3 +86,6 @@ No.
 
 ### What will you do to encourage that your accepted students stick with the project after Google Summer of Code concludes?
 We will explain why our projects matter and how they can be used in development process at any company. Regardless of the workplace they can apply those knowledge they gained during CSoC. It is important to emphasize, that firstly students create helping tool for themselves, and only then - for all others in community. We involve student in the world of coding with quality and show them how to catch bad practices and how to code validation to prevent their appearance in future. We do not focus on just coding to make it work no matter what, but we teach them to create easy to support and easy to read code. By participating in later projects after GSoC students will have an opportunity to polish their knowledge in coding and design more. Upon graduation from GSoC they will have place to share their ideas and probably become a mentors/maintainer. It is beneficial to mention in students CV that their are contributors of tools that use most of Java companies in day to day development.
+
+
+By the end of this summer they will be able to share positive experiences of Software development practising with their friends and colleagues, thus, contribute to open-source projects by spreading awareness and increasing the number of students involved in open-source.
