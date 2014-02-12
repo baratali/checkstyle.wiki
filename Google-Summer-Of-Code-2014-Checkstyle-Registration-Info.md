@@ -59,7 +59,7 @@ Current developers of Checkstyle will be mentors for students. They are mentione
 Now our students have a flexible schedule, as they are not paid. We thank them for any contribution and keep in contact by exchanging e-mails ones in two weeks or by receiving notification that a student has put on hold his participation for some period of time. But in GSoC there will be additional financial encouragement from Google, so schedule will not be that free.
 Our view:
 - we will transfer all our current private e-mail communication to open platform (in our mail list), enabling each student to discuss problems separately and transparently to all mentors. 
-- Students will report to mentors twice a week about their status/achievements, they will have to do each day of “push” to repository to avoid loss of sources. Their remote repositories will be published in mailing list.
+- students will report to mentors twice a week about their status/achievements, they will have to do each day of “push” to repository to avoid loss of sources. Their remote repositories will be published in mailing list.
 - we will exchange cell phone numbers with students and additional emails to have more options to be in touch.
 - if student does not respond to mail-list (or private e-mail) and does not write a state-report once in a week, he receives public warning on mail-list. After a week of silence we will use alternative ways of communications (phone, private e-mails). If none of them works, student gets a second warning in mail-list. If he does not appear at Milestone, he is disqualified and I report to Google about this (prove is in mail-list, push history is in github).
 
