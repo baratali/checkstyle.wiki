@@ -8,21 +8,20 @@ Checkstyle
 http://checkstyle.sourceforge.net/
 
 ### Describe your organization.
-Checkstyle is a development tool that help programmers to write coherent Java code that adheres to a coding standard. It automates the process of checking Java code to spare humans of this boring (but important) task. This makes it ideal for projects that want to enforce a coding standard.
+Checkstyle is a development tool that help programmers to write coherent Java code that adheres to a coding standard. It automates the process of checking Java code to spare humans of this boring (but important) task. This makes Checkstyle ideal for projects that want to enforce a coding standard.
 
 Checkstyle is highly configurable and can be made to support almost any coding standard, for example "Sun Code Conventions".
 
-Checkstyle can check many aspects of your source code. Historically its main functionality has been to check code layout issues, but since the internal architecture was changed, more and more checks for other purposes have been added. Now Checkstyle provides checks that find class design problems or stray from best practices. 
+Checkstyle can check many aspects of your source code. Historically its main functionality was to check code layout issues, but since the internal architecture was changed, more and more checks for other purposes have been added. Now Checkstyle provides checks that find class design problems or detect negligence of engineering best practices. 
 
 Administrator - Roman Ivanov (romanivanovjr@......com, ivanov-jr@.....ru ). 
 
 
 
 ### Why is your organization applying to participate in Google Summer of Code 2014? What do you hope to gain by participating?
-Our main goal is to involve students in development of Open Source, show them that the best approach to gain deep knowledge of programming language is by participating in development of static code analysis. We aim to share knowledge of best practices in software development by investigating Checkstyle's set validations and extending Checkstyle with new modules that catch bad practices - instil habit to write ease-to-read code. 
-Previously our team has had difficulty keeping constant interest within diligent students in our organization, as students always tend to find a paid job during their summer break instead of volunteering. But even without competitive financial encouragement, we still have a lot to offer, which is mainly: experience in real-life practical tasks and knowledge transition, and that is why students stay with us.
-We want to give them encouragement to participate in one of the most known students practice all over the world and tackle real tasks with strict dead lines.
-With Google's financial encouragement we could let students to spend whole summer focusing on tasks that are in high demand for Java community.
+Our main goal is to involve students in development of Open Source, show them that the best approach to gain deep knowledge of programming language is by participating in development of static code analysis. We aim to instil habit to write ease-to-read code by sharing knowledge of best practices in software development while investigating Checkstyle's validations and extending Checkstyle with new modules that catch bad practices.
+
+Previously our team has had difficulty keeping constant interest within diligent students in our organization, as students always tend to find a paid job during their summer break instead of volunteering. But even without competitive financial encouragement, we manage to keep students working with us mainly by offering real-life practical experience and knowledge. We would like to increase speed of task implementation. With Google's financial encouragement we could let students spend the whole summer focusing on tasks that are in high demand for Java community.
 
 ### Has your organization participated in past Google Summer of Codes? (yes/no)
 
@@ -71,11 +70,14 @@ All mentors that are specified in proposal, are active developers of the project
 
 
 ### What steps will you take to encourage students to interact with your project's community before, during and after the program?
-Our community is always open to new contributors no matter how much experience they have. We require only two things - a will to study and an interest to solve tasks. We have a number of wiki-like pages that are helpful to start development even student does not have Java experience at all. We also help to setup even Operating System for development (Linux) and share knowledge how to work in it efficiently. All our developers have experience of working with student for several years.
+Our community is always open to new contributors no matter how much experience they have. We require only two things - a will to study and an interest to solve tasks. We have a number of wiki-like pages that are helpful to start development even student does not have Java experience at all. We also help to setup Operating System for development (Linux) and share knowledge how to efficiently work in it. All our developers have experience of working with student for several years.
 
-During practising in our project students get experience in cooperating with mentors by discussing tasks what they need to resolve, think beyond the task description and initiate discussion if non clear aspect of implementation happens. We focus their attention on automation of testing and reporting about results and writing documentation. That gives students the same experience as if they would work at software company. During development all aspects are discussed in detail with students to let them understand the reasons for best practices rather than cramming them up. Quality of design or algorithm is in high demand during development process. We are never satisfied if the module just works. We always discuss nuances of Java language and demand deep understanding from students of what they are writing about, and the quality of code is always an issue and a primary concern for us. We do detailed code review each time students are ready for review and we show them ways of how to improve code.
-After the program, student will come to understand the main rules of easy-to-read code; all results gained during practice will be of use for them at future work places and will also help whole Java Community. 
-The idea of creating a program that can be used by all Java developers should sound very encouraging for students. Moreover, we see that a lot of students tend to return to Checkstyle when they run into bad practice that could be automatically detected by code analysis.
+During practising in our project students will get experience in cooperating with mentors by discussing tasks what they need to resolve, think beyond the task description and initiate discussion if non clear aspect of implementation happens. We will focus their attention on automation of testing, writing documentation and reporting results to mentors. That give students the same experience as if they would work at software company. 
+
+During development all aspects are discussed in detail with students to let them understand the reasons for best practices rather than cramming them up. Quality of design or algorithm is in high demand during development process. We are never satisfied if the module just works. We always discuss nuances of Java language and demand deep understanding from students of what they are writing about, and the quality of code is always an issue and a primary concern for us. We will do detailed code review each time students are ready for review and show them ways of how to improve code.
+
+After the program, students will come to understand the main rules of easy-to-read code. All results gained during practice will be of use for them at future work places and will benefit the whole Java Community. 
+The idea of creating a module that can be used by all Java developers should sound very encouraging for students.
 
 
 ### Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
