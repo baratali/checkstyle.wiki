@@ -3,7 +3,7 @@ Hi student!
 Thanks for interest in your project. We appreciate that you connected with us to help us resolve us our GSoC ideas.
 
 I want to make it clear for all participated students that 
-- our organization have close connection with one of the university(SevNTU) so we already have few active students and to active development during few years and even right now.
+- our organization have close connection with one of the university(SevNTU) so we already have few active students and to active development during few years and even right now. It is recommendation from Google [2].
 - we will choose only that students that already had experience in our project. It is even Google recommendation to work with students that we know.
 - Google will not give us more then 3 positions for students as this is our first year organization in GSoC
 - we already have 2 students that participated in our project for long time, 1 slot is our wish but only Google decided how much it will fund. 
@@ -21,3 +21,8 @@ I wish you luck.
 > Use code tests and personal conversation to help select students. The student with the best proposal might not be the student who can produce the best code.
 
 from http://en.flossmanuals.net/GSoCMentoring/notes-for-first-year-organizations/
+
+[2]
+> The best students interact with your organization's community during or even well before the application period.
+
+from http://en.flossmanuals.net/GSoCMentoring/selecting-a-student/
