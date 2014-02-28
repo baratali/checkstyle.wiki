@@ -1,17 +1,19 @@
 ================================ Organization Profile =======================
 
-### Organization ID
+\* fields required
+
+### Organization ID *
 checkstyle
 
-_*Organization ID is used as part of various URL links throughout the site. You may reuse the same id for different years of the program. ASCII alphanumeric characters, digits, and underscores only._
+_Organization ID is used as part of various URL links throughout the site. You may reuse the same id for different years of the program. ASCII alphanumeric characters, digits, and underscores only._
 
-### Organization name
+### Organization name *
 
 Checkstyle
 
-_*Complete, formal name of the organization._
+_Complete, formal name of the organization._
 
-### Description
+### Description *
 
 Checkstyle is a development tool that help programmers to write coherent Java code that adheres to a coding standard. It automates the process of checking Java code to spare humans of this boring (but important) task. This makes Checkstyle ideal for projects that want to enforce a coding standard.
 
@@ -19,7 +21,7 @@ Checkstyle is highly configurable and can be made to support almost any coding s
 
 Checkstyle can check many aspects of your source code. Historically its main functionality was to check code layout issues, but since the internal architecture was changed, more and more checks for other purposes have been added. Now Checkstyle provides checks that find class design problems or detect negligence of engineering best practices.
 
-_*Description of the organization to be displayed on a public profile page._
+_Description of the organization to be displayed on a public profile page._
 
 ### Tags
 
@@ -30,7 +32,7 @@ _Comma separated list of organization tags. Each tag must be shorter than 30 cha
 ### Main license*
 GNU Library or "Lesser" General Public License version 2.0 (LGPLv2) 
 
-_*The main license which is used by this organization._
+_The main license which is used by this organization._
 
 
 ### Logo URL
@@ -38,20 +40,20 @@ https://0.gravatar.com/avatar/b9230a2c439de7ab51223bd2e6ccffcd?d=https%3A%2F%2Fi
 
 _URL to the logo of the organization. Please ensure that the provided image is smaller than 65px65px._
 
-### Ideas list
+### Ideas list *
 https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2014-Project-Ideas 
 
-_*The URL to a page with list of ideas for projects for this organization.This is the most important part of your application. You can read about ideas lists on the FAQs_
+_The URL to a page with list of ideas for projects for this organization.This is the most important part of your application. You can read about ideas lists on the FAQs_
 
 ### Mailing list
 https://groups.google.com/forum/#!forum/checkstyle-devel 
 
 _Mailing list email address, URL to sign-up page, etc._
 
-### Organization website
+### Organization website *
 http://checkstyle.sourceforge.net/ 
 
-_*Main website of the organization._
+_Main website of the organization._
 
 ### IRC Channel
 http://webchat.freenode.net/?channels=#sevntu.checkstyle 
