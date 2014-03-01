@@ -86,7 +86,7 @@ _URL to the Facebook page of the organization._
 _Check this field if the organization has participated in a previous instance of the program._
 
 ### Backup administrator*
-AlexandrBerezovsky
+alezandr
 
 _*Username of the user who will also serve as administrator for this organization. Please note that the user must have created a profile for the current program in order to be eligible. The organization will be allowed to assign more administrators upon acceptance into the program._
 
