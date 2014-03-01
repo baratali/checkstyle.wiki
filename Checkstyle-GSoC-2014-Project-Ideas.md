@@ -34,7 +34,7 @@ If students finish this task before the dead line, the rest of the time will be 
 
 **Mentor**: [Daniil Yaroslavtsev](https://github.com/daniilyar)
 
-**Backup mentor**: [Terence Parr](https://github.com/parrt)
+**Backup mentor**: [Terence Parr](https://github.com/parrt) (author of ANTLR)
 
 **Skills required**:
 - Java (good)
