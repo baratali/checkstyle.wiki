@@ -34,7 +34,7 @@ If students finish this task before the dead line, the rest of the time will be 
 
 **Mentor**: [Daniil Yaroslavtsev](https://github.com/daniilyar)
 
-**Backup mentor**: [Roman Ivanov](https://github.com/romani)
+**Backup mentor**: [Terence Parr](https://github.com/parrt)
 
 **Skills required**:
 - Java (good)
@@ -59,3 +59,30 @@ If parse tree structure is changed we need to update [all existing Checks](http:
 Updated grammar will be available for all other projects that are interested in Java files parsing, as ANTRL grammar is common for all usages and is not specific to Checkstyle.
 
 **Prove of necessity**: [bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open), [results of open survey](https://www.surveymonkey.com/s_thankyou.aspx?sm=4tWGSNdh9b3q374X2%252f40nTpjFwikUIyM%252beE%252f6ngLYSY%253d).
+
+====================================
+
+### Project Name: Checkstyle configuration for Google's Java Style guide 
+
+**Mentor**: [Ruslan Diachenko](https://github.com/rdiachenko)
+
+**Backup mentor**: [Roman Ivanov](https://github.com/romani)
+
+**Skills required**:
+- Java (good)
+- Experience in writing Checks for Checkstyle, awareness of existing functionality (good)
+
+**Project type**: analyse of existing Checkstyle functionality, development of new validation rules. 
+
+**Project goal**: review requirements for code style from Google, create Checkstyle configuration for it, update existing or creation of new Checks to cover requirements. 
+
+**Description**:
+
+Checkstyle project could easily automatically check almost all rules of Google's Java Style guide - http://google-styleguide.googlecode.com/svn/trunk/javaguide.html. 
+
+Create a report of what Google rules could be automated already, what rules could be automated by new Checks (Checkstyle validations rules), what rules could not be automated.
+
+After completion of proposal for JavaDoc support even chapters "4.8.6 Comments", "7 Javadoc" .
+
+**Prove of necessity**: Google's  style guide is second open guide that is popular or open for all in interner. Checkstyle already cover Sun notation.
+
