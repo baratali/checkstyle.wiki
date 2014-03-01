@@ -84,5 +84,7 @@ Create a report of what Google rules could be automated already, what rules coul
 
 After completion of proposal for JavaDoc support even chapters "4.8.6 Comments", "7 Javadoc" .
 
-**Prove of necessity**: Google's  style guide is second open guide that is popular or open for all in interner. Checkstyle already cover Sun notation.
+Rest of the time student could spend on creation a report of coverage for Sun/Oracle Java code style. LINK!!1.
+
+**Prove of necessity**: Google's  style guide is second open guide that is popular or open for all in interner. Checkstyle already cover Sun notation LINK!!!. LINK!!! to github issue there it is requested.
 
