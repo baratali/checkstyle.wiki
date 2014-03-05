@@ -70,21 +70,27 @@ Updated grammar will be available for all other projects that are interested in 
 
 **Skills required**:
 - Java (good)
-- Experience in writing Checks for Checkstyle, awareness of existing functionality (good)
+- Experience in writing validation rules (Checks) for Checkstyle, awareness of existing Checkstyle functionality (good)
 
-**Project type**: analyse of existing Checkstyle functionality, development of new validation rules. 
+**Project type**: analysis of existing Checkstyle functionality, development of new validation rules (Checks). 
 
-**Project goal**: review requirements for code style from Google, create Checkstyle configuration for it, update existing or creation of new Checks to cover requirements. 
+**Project goal**: review requirements for code style from Google, create Checkstyle configuration for it, extend existing Checks or create new Checks to cover Google's requirements. 
 
 **Description**:
 
+[Google's style guide for Java](http://google-styleguide.googlecode.com/svn/trunk/javaguide.html) is second most popular guide that is open for all in internet. Checkstyle already cover [Sun/Oracle notation](http://www.oracle.com/technetwork/java/codeconv-138413.html).
+
 Checkstyle project could easily automatically check almost all rules of Google's Java Style guide - http://google-styleguide.googlecode.com/svn/trunk/javaguide.html. 
 
-Create a report of what Google rules could be automated already, what rules could be automated by new Checks (Checkstyle validations rules), what rules could not be automated.
+During this project we need to create a wiki page that show:
+- what rules are covered already;
+- what rules could be covered by new Checks;
+- what rules could be covered by extending existing Checks;
+- what rules could not be covered due to limitations of Checkstyle design.
 
-After completion of proposal for JavaDoc support even chapters "4.8.6 Comments", "7 Javadoc" .
+After completion of GSoC 2014 proposal for JavaDoc support for our project (see above), Checkstyle could cover requirements from chapters "4.8.6 Comments" and "7 Javadoc".
 
-Rest of the time student could spend on creation a report of coverage for Sun/Oracle Java code style. LINK!!1.
+Additionally we need to create wiki page that show coverage of Oracle style guide, that will help user evaluate Checkstyle coverage in transparent view, to let them decide on using Chckstyle for their needs.  
 
-**Prove of necessity**: Google's  style guide is second open guide that is popular or open for all in interner. Checkstyle already cover Sun notation LINK!!!. LINK!!! to github issue there it is requested.
+**Prove of necessity**: [github issue](https://github.com/checkstyle/checkstyle/issues/14), [mail-list](https://groups.google.com/d/msg/checkstyle/lezIJl-jqGg/DFZ-U_xPTHkJ).
 
