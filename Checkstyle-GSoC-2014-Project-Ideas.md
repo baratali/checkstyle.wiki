@@ -90,9 +90,9 @@ During this project we need to create a wiki page that show:
 
 After completion of GSoC 2014 proposal for JavaDoc support for our project (see above), Checkstyle could cover requirements from chapters "4.8.6 Comments" and "7 Javadoc".
 
-Additionally we need to create wiki page that show coverage of Oracle style guide, that will help user evaluate Checkstyle coverage in transparent view, to let them decide on using Chckstyle for their needs.
+Additionally we need to create wiki page that show coverage of Oracle style guide, that will help user evaluate Checkstyle coverage in transparent view, to let them decide on using Checkstyle for their needs.
 
-After completion of wiki pages it is required to create configuration that could be used by Java community, existing Checks have to be extended and new Checks have to be created to cover Google Styles guide requirements to the maximum. 
+After completion of wiki pages it is required to create configuration that could be used by Java community, existing Checks have to be extended and new Checks have to be created to cover Google Style Guide requirements to the maximum. 
 
 **Prove of necessity**: [github issue](https://github.com/checkstyle/checkstyle/issues/14), [mail-list](https://groups.google.com/d/msg/checkstyle/lezIJl-jqGg/DFZ-U_xPTHkJ).
 
