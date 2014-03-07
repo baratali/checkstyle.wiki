@@ -5,7 +5,7 @@ Thanks for interest in your project. We appreciate that you connected with us to
 I want to make it clear for all participated students that 
 - our organization have close connection with one of the university(SevNTU) so we already have few active students and to active development during few years and even right now. It is recommendation from Google [2].
 - we will choose only that students that already had experience in our project. It is even Google recommendation to work with students that we know.
-- Google will not give us more then 3 positions for students as this is our first year organization in GSoC
+- Google will not give us more then 3 positions for students as this is our first year organization in GSoC [3].
 - we already have 2 students that participated in our project for long time, 1 slot is our wish but only Google decided how much it will fund. 
 - if you persistent to participate please ask for test task to do for project (some issue from issue tracking system). It is recommendation from Google [1].
 - you are welcome to become familiar with our project and start participating/practising even out of GSoC program, we will not pay you, but we will share with you a descent knowledge of Java programming.
@@ -26,3 +26,9 @@ from http://en.flossmanuals.net/GSoCMentoring/notes-for-first-year-organizations
 > The best students interact with your organization's community during or even well before the application period.
 
 from http://en.flossmanuals.net/GSoCMentoring/selecting-a-student/
+
+[3]
+> Request 1 student slot for every 2 mentors you have. As a first year organization you will probably receive fewer than 4 students. THIS IS A GOOD THING. Use your first year to get used to the process. Expand in your second year.
+from 
+
+from http://en.flossmanuals.net/GSoCMentoring/notes-for-first-year-organizations/
