@@ -15,7 +15,7 @@ I recommend you to send proposal us and to other organization (it is possible).
 I wish you luck.
 
 
-*PS*: If you are unlucky in GSoC to be chosen, We are ready to join you in development of Checkstyle, during any period, with completely free schedule, no payments :(, but bunch of experience. Find us in mail lists https://groups.google.com/forum/#!forum/sevntu-checkstyle or https://groups.google.com/forum/#!forum/checkstyle-devel
+***ATTENTION***: If you are unlucky in GSoC to be chosen, We are ready to join you in development of Checkstyle, during any period, with completely free schedule, no payments :(, but bunch of experience. Find us in mail lists https://groups.google.com/forum/#!forum/sevntu-checkstyle or https://groups.google.com/forum/#!forum/checkstyle-devel
 
 [1]
 > Use code tests and personal conversation to help select students. The student with the best proposal might not be the student who can produce the best code.
