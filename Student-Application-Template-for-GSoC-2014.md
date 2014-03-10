@@ -28,7 +28,7 @@
 
  * Please include a link to the committed code/documentation (example: https://git.some-sime.org/browse/[MODULE]/log/?qt=author&q=[YOUR NAME] or any other direct links to you commits) or to any issue tracking system (Bugzilla, JIRA, ....) for the bugs you fixed for the FLOSS projects. 
 
- * Please include a link to the committed code for project Checkstyle or Sevntu.Checkstyle or any other checkstyle related projects.
+ * Please include a link to the committed code for project Checkstyle or Sevntu.Checkstyle or any other checkstyle related projects(http://checkstyle.sourceforge.net/index.html#Related_Tools).
 
  * What other relevant projects have you worked on previously and what knowledge you gained from working on them?
 
