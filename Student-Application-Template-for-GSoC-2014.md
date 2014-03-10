@@ -6,7 +6,7 @@
 
  
 
- * What is your e-mail address and IRC nick? (be prepared to share private phone numbers, facebook, gmail, jabber IM, skype, ..... as a backup way to communicate after approval for GSoC 2014)
+ * What is your e-mail address and IRC nick? (be prepared to share private phone numbers, facebook (or any other social network), gmail, jabber IM, skype, ..... as a backup way to communicate after approval for GSoC 2014)
 
  * What is your web page, blog, or microblog?
 
