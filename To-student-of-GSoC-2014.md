@@ -11,7 +11,7 @@ I want to make it clear for all participated students that
 - you are welcome to become familiar with our project and start participating/practising even out of GSoC program, we will not pay you, but we will share with you a descent knowledge of Java programming.
 
 So I can not guaranty you anything, and even more we did decision on students already, 1 slot is unclear and .... .
-I recommend you to send proposal us and to other organization (it is possible).
+I recommend you to send proposal to us and to other organization in the same time (it is possible!!!).
 I wish you luck.
 
 
