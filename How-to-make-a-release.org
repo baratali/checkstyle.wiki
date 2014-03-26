@@ -63,6 +63,28 @@ Follow Sonatype setup, this includes:
   : git checkout release5_3
 - Build the site from scratch
   : mvn clean site
+- Check your credentials for FTP access.
+password for FTP could be setup at [[https://sourceforge.net/p/checkstyle/admin/ext/smtp/][here]], if still a problem please contact Sourceforge support.
+Success of FTP login should looks like:
+```
+22:20 ~ $ sftp romanivanov,checkstyle@frs.sourceforge.net
+Password: 
+Connected to frs.sourceforge.net.
+sftp> ls -la
+drwxr-x--x    9 dummy    apache       4096 Feb  3 11:34 .
+drwxr-xr-x    2 root     root         4096 Oct 25  2012 ..
+drwxr-xr-x    2 dummy    apache       4096 Aug 11  2008 cgi-bin
+-rw-r--r--    1 oburn    apache   21858941 Dec 10  2007 cssvndump.zip
+drwxr-x--x    5 oburn    apache       4096 Feb  3 11:33 htdocs
+drwxr-xr-x    6 oburn    apache       4096 Mar 22  2009 htdocs-4.4
+drwxr-x--x    5 oburn    apache       4096 Nov  5  2011 htdocs-5.5
+drwxr-xr-x    5 oburn    apache       4096 Sep 18  2012 htdocs-5.6
+drwxr-x--x    5 oburn    apache       4096 Sep 23  2013 htdocs-OLD
+-rwxr-x--x    1 oburn    apache    2081850 Sep 18  2012 site.zip
+-r--r-----    1 dummy    apache      14965 Jan 27  2010 taskmanager-dump.xml
+-r--r-----    1 dummy    apache      11908 Oct 21  2009 taskmanager-dump.xml~
+drwxr-xr-x    7 oburn    apache       4096 Aug 11  2008 twiki
+```
 - Setup a SourceForge shell for deployment
   : ssh -t oburn,checkstyle@shell.sourceforge.net create
 - Deploy the site to the snapshot site and verify it is OK.
