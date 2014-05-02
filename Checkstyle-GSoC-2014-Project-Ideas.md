@@ -74,7 +74,7 @@ Updated grammar will be available for all other projects that are interested in 
 
 **Project type**: analysis of existing Checkstyle functionality, development of new validation rules (Checks). 
 
-**Project goal**: review requirements for code style from Google, create Checkstyle configuration for it, extend existing Checks or create new Checks to cover Google's requirements. 
+**Project goal**: review requirements for Java Code Style from Google, create Checkstyle configuration for it, extend existing Checks or create new Checks to cover Google's requirements. 
 
 **Description**:
 
