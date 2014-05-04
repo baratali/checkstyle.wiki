@@ -2,6 +2,8 @@
 
 ### Project Name: ANTLR grammar for Java 8 features
 
+**Accepted student**: [Ilja Dubinin](https://github.com/sabaka)
+
 **Mentor**: [Ivan Sopov](https://github.com/isopov)
 
 **Backup mentor**: [Roman Ivanov](https://github.com/romani)
@@ -31,6 +33,8 @@ If students finish this task before the dead line, the rest of the time will be 
 ====================================
 
 ###Project Name: ANTLR grammar for comments and Documentation comments (JavaDocs)
+
+**Accepted student**: [Baratali Izmailov](https://github.com/baratali)
 
 **Mentor**: [Daniil Yaroslavtsev](https://github.com/daniilyar)
 
@@ -63,6 +67,8 @@ Updated grammar will be available for all other projects that are interested in 
 ====================================
 
 ### Project Name: Checkstyle configuration for Google's Java Style guide 
+
+**Accepted student**: [Max Vetrenko](https://github.com/maxvetrenko)
 
 **Mentor**: [Ruslan Diachenko](https://github.com/rdiachenko)
 
