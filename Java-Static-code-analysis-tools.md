@@ -14,6 +14,10 @@ JEP 190: Pluggable Static Analyzers: http://openjdk.java.net/jeps/190
 
 Mail list thread for JEP 190: http://mail.openjdk.java.net/pipermail/compiler-dev/2014-January/008455.html
 
+===================
+
 All static code analysis tools integrators:
+
 http://www.sonarqube.org/
+
 http://qulice.com
