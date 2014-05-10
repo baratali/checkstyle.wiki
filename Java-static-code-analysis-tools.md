@@ -10,6 +10,8 @@ Extension to Checkstyle: https://github.com/sevntu-checkstyle/sevntu.checkstyle
 
 Design Wizzard: https://sites.google.com/site/designwizardhomepage/description
 
+Open JavaDoc Check: https://github.com/egonw/ojdcheck
+
 =========================
 
 JEP 190: Pluggable Static Analyzers: http://openjdk.java.net/jeps/190
