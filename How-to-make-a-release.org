@@ -2,7 +2,7 @@
 These instructions were derived from Oliver Burn's personal check-list that he used to create releases. Feel free to update them (this is a Wiki after all:-).
 
 * Pre-reqs
-Follow Sonatype setup, this includes http://central.sonatype.org/pages/ossrh-guide.html :
+[Follow Sonatype setup](http://central.sonatype.org/pages/ossrh-guide.html), this includes :
 - Setup JIRA account
 - Create a GPG key set and upload
 - Setup ~/.m2/settings.xml to include the servers. Follow Maven guide on
