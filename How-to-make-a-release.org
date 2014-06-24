@@ -125,5 +125,5 @@ drwxr-xr-x    7 oburn    apache       4096 Aug 11  2008 twiki
 * Final Checks
 
 - Verify that the artefacts are automatically synchronised to the
-  Maven Central Repository
-  (http://repo1.maven.org/maven2/com/puppycrawl/)
+  [[http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/][Maven Central Repository]], [[http://search.maven.org/#search|gav|1|g%3A%22com.puppycrawl.tools%22%20AND%20a%3A%22checkstyle%22][Maven Search Engine]].
+
