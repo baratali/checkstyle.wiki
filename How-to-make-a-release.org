@@ -115,7 +115,7 @@ drwxr-xr-x    7 oburn    apache       4096 Aug 11  2008 twiki
 - Have a look at http://checkstyle.markmail.org for the recent
   announcements.
 
-- Send email announcement to the Checkstyle Announce, User and Dev
+- Send email announcement to the Checkstyle [[https://groups.google.com/forum/#!forum/checkstyle-announce][Announce]], [[https://groups.google.com/forum/#!forum/checkstyle][User]] and [[https://groups.google.com/forum/#!forum/checkstyle-devel][Dev]]
   mailing lists.
 
 - Submit SourceForge news
