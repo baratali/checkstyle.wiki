@@ -3,7 +3,7 @@ These instructions were derived from Oliver Burn's personal check-list that he u
 
 * Pre-reqs
 [[http://central.sonatype.org/pages/ossrh-guide.html][Follow Sonatype setup]], this includes :
-- Setup JIRA account
+- Setup JIRA account, [[https://issues.sonatype.org/secure/Signup!default.jspa][link]].
 - Create a GPG key set and upload ([[https://github.com/sevntu-checkstyle/dsm-maven-plugin/wiki/How-to-config-GPG-and-sign-artifact-with-it][example]])
 - Setup ~/.m2/settings.xml to include the servers ([[http://central.sonatype.org/pages/apache-maven.html][instructions]]). Follow Maven guide on
   how to encrypt passwords
