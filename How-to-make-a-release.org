@@ -121,7 +121,7 @@ drwxr-xr-x    7 oburn    apache       4096 Aug 11  2008 twiki
 - Submit SourceForge news
   https://sourceforge.net/news/?group_id=29721.
 
-- put news in twitter: [[@checkstyle_java][https://twitter.com/checkstyle_java]], or from any other account with tag [[https://twitter.com/search?q=%23checkstyle&src=typd][#checkstyle]] .
+- put news in twitter: [[https://twitter.com/checkstyle_java][@checkstyle_java]], or from any other account with tag [[https://twitter.com/search?q=%23checkstyle&src=typd][#checkstyle]] .
 
 * Final Checks
 
