@@ -102,7 +102,7 @@ drwxr-xr-x    7 oburn    apache       4096 Aug 11  2008 twiki
 
 * Update artefacts
 
-- SourceForge: Upload the distribution files (new binaries), and then hide files for the older (superseded) releases. Be sure to remove visibility of superseded releases. Also choose to announce the files are uploaded to those monitoring.
+- SourceForge: Upload the distribution files (new binaries), Also choose to files are uploaded to be  monitored (statistics calculation).
 
 - Maven Central: Promote the artefacts in the Sonatype Repository to be
   synchronised with the Maven Central. [[https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt][Follow instructions]] or [[http://central.sonatype.org/pages/manual-staging-bundle-creation-and-deployment.html][these instructions]].
