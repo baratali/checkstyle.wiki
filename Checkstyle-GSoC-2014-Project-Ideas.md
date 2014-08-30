@@ -84,7 +84,7 @@ Updated grammar will be available for all other projects that are interested in 
 
 **Description**:
 
-[Google's style guide for Java](http://google-styleguide.googlecode.com/svn/trunk/javaguide.html) is second most popular guide that is open for all in internet. Checkstyle already cover [Sun/Oracle notation](http://www.oracle.com/technetwork/java/codeconv-138413.html) that is present as [config file](https://github.com/checkstyle/checkstyle/blob/master/sun_checks.xml).
+[Google's style guide for Java](http://google-styleguide.googlecode.com/svn/trunk/javaguide.html) is second most popular guide that is open for all in internet. Checkstyle already cover [Sun/Oracle notation](http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html) that is present as [config file](https://github.com/checkstyle/checkstyle/blob/master/sun_checks.xml).
 
 Checkstyle project could easily automatically check almost all rules of Google's Java Style guide - http://google-styleguide.googlecode.com/svn/trunk/javaguide.html. 
 
