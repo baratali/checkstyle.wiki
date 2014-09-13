@@ -9,9 +9,9 @@ These instructions were derived from Oliver Burn's personal check-list that he u
   how to encrypt passwords
 
 * Before starting
-- Email the Dev mailing list to confirm all OK to release.
+- Email the Dev mailing list to confirm all OK to release (3 day notice).
 - Ensure your work space is in sync with Git.
-- Ensure the copyright year in the =java.header= is up to date.
+- Ensure the copyright year in the =java.header= is up to date. (TODO: make a script to do massive update)
 - Ensure the system can be packaged.
   : mvn clean verify
 - Ensure the system can generate the distributions
@@ -19,6 +19,7 @@ These instructions were derived from Oliver Burn's personal check-list that he u
 - (Optional) Test against a large code base to verify that nothing
   is broken. E.g. the JDK source code. I used the following =build.xml=
   file that assumes a couple of things (exercise left to reader).
+TODO: make a shell command for that !!!! we need to think how to automate that with scripted cloning of repositories and run with suppress all Checks to see Exceptions, as we did for open JDK 8.
 
 #+BEGIN_SRC nXML
 <project name="test" default="test">
@@ -54,7 +55,7 @@ These instructions were derived from Oliver Burn's personal check-list that he u
 - Do a release and verify all Okay.
   : mvn release:prepare
 - Push the artefacts to the SonaType repository. Note need to
-  specify the SVN username.
+  specify the GIT username.
   : mvn release:perform
 - Check nothing is modified
   : git status
@@ -98,7 +99,7 @@ drwxr-xr-x    7 oburn    apache       4096 Aug 11  2008 twiki
   : git checkout master
 
 * Build from a tag
-  : mvn release:perform -Dtag=release5_5 -DconnectionUrl=scm:hg:ssh://oburn@checkstyle.hg.sourceforge.net/hgroot/checkstyle/checkstyle
+  : mvn release:perform -Dtag=release5_5 -DconnectionUrl=scm:git:git@github.com:checkstyle/checkstyle.git
 
 * Update artefacts
 
@@ -107,10 +108,13 @@ drwxr-xr-x    7 oburn    apache       4096 Aug 11  2008 twiki
 - Maven Central: Promote the artefacts in the Sonatype Repository to be
   synchronised with the Maven Central. [[https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt][Follow instructions]] or [[http://central.sonatype.org/pages/manual-staging-bundle-creation-and-deployment.html][these instructions]].
 
-* Announcements
 
-- Have a look at http://checkstyle.markmail.org for the recent
-  announcements.
+* Final Checks
+
+- Verify that the artefacts are automatically synchronised to the
+  [[http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/][Maven Central Repository]], [[http://search.maven.org/#search|gav|1|g%3A%22com.puppycrawl.tools%22%20AND%20a%3A%22checkstyle%22][Maven Search Engine]].
+
+* Announcements
 
 - Send email announcement to the Checkstyle [[https://groups.google.com/forum/#!forum/checkstyle-announce][Announce]], [[https://groups.google.com/forum/#!forum/checkstyle][User]] and [[https://groups.google.com/forum/#!forum/checkstyle-devel][Dev]]
   mailing lists.
@@ -119,8 +123,4 @@ drwxr-xr-x    7 oburn    apache       4096 Aug 11  2008 twiki
 
 - put news in twitter: [[https://twitter.com/checkstyle_java][@checkstyle_java]], or from any other account with tag [[https://twitter.com/search?q=%23checkstyle&src=typd][#checkstyle]] .
 
-* Final Checks
-
-- Verify that the artefacts are automatically synchronised to the
-  [[http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/][Maven Central Repository]], [[http://search.maven.org/#search|gav|1|g%3A%22com.puppycrawl.tools%22%20AND%20a%3A%22checkstyle%22][Maven Search Engine]].
-
+- put news in private social networks accounts to spread the news.
