@@ -12,7 +12,7 @@ Design Wizzard: https://sites.google.com/site/designwizardhomepage/description
 
 Open JavaDoc Check: https://github.com/egonw/ojdcheck
 
-Deprecated Sun dockcheck tool
+Deprecated Sun dockcheck tool(no official sources, only some fork)
 http://dev.project.net/trac/pnet-community/browser/trunk/tools/doccheck?rev=6613&order=name
 
 =========================
