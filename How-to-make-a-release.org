@@ -17,27 +17,13 @@ These instructions were derived from Oliver Burn's personal check-list that he u
 - Ensure the system can generate the distributions
   : mvn -Pdistro clean package
 - (Optional) Test against a large code base to verify that nothing
-  is broken. E.g. the JDK source code. I used the following =build.xml=
-  file that assumes a couple of things (exercise left to reader).
-TODO: make a shell command for that !!!! we need to think how to automate that with scripted cloning of repositories and run with suppress all Checks to see Exceptions, as we did for open JDK 8.
-
-#+BEGIN_SRC nXML
-<project name="test" default="test">
-  <target name="test">
-    <taskdef name="checkstyle"
-             classname="com.puppycrawl.tools.checkstyle.CheckStyleTask"
-             classpath="checkstyle-5.0/checkstyle-all-5.0.jar"
-             />
-    <checkstyle config="checkstyle-5.0/sun_checks.xml">
-      <fileset dir="src"
-               includes="**/*.java"
-               />
-      <formatter type="plain"/>
-    </checkstyle>
-  </target>
-</project>
-#+END_SRC
-
+  is broken. E.g. the JDK source code. 
+```
+cd /var/tmp/
+hg clone http://hg.openjdk.java.net/jdk7/jdk7/jdk/
+java -jar /home/rivanov/java/git-others/checkstyle/checkstyle/checkstyle-5.7-all.jar -c /home/rivanov/java/git-others/checkstyle/checkstyle/sun_checks.xml  -o checkstyle-report.txt -r jdk/src/share/classes
+grep "Error auditing" checkstyle-report.txt
+```
 * Perform build
 - Start from scratch
   : mvn clean
