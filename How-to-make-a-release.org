@@ -21,7 +21,9 @@ These instructions were derived from Oliver Burn's personal check-list that he u
 ```
 cd /var/tmp/
 hg clone http://hg.openjdk.java.net/jdk7/jdk7/jdk/
-java -jar /home/rivanov/java/git-others/checkstyle/checkstyle/checkstyle-5.7-all.jar -c /home/rivanov/java/git-others/checkstyle/checkstyle/sun_checks.xml  -o checkstyle-report.txt -r jdk/src/share/classes
+java -jar /home/rivanov/java/git-others/checkstyle/checkstyle/checkstyle-5.7-all.jar \
+    -c /home/rivanov/java/git-others/checkstyle/checkstyle/sun_checks.xml  \
+    -o checkstyle-report.txt -r jdk/src/share/classes
 grep "Error auditing" checkstyle-report.txt
 ```
 * Perform build
