@@ -21,7 +21,7 @@ These instructions were derived from Oliver Burn's personal check-list that he u
 ```
 cd /var/tmp/
 hg clone http://hg.openjdk.java.net/jdk7/jdk7/jdk/
-CHECKSTYLE_REPO=~/java/git-others/checkstyle/checkstyle
+export CHECKSTYLE_REPO=~/java/git-others/checkstyle/checkstyle
 java -jar $CHECKSTYLE_REPO/target/checkstyle-5.8-SNAPSHOT-all.jar \
     -c $CHECKSTYLE_REPO/sun_checks.xml  \
     -o checkstyle-report.txt -r jdk/src/share/classes
