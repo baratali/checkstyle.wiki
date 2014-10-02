@@ -16,7 +16,7 @@ These instructions were derived from Oliver Burn's personal check-list that he u
   : mvn clean verify
 - Ensure the system can generate the distributions
   : mvn -Pdistro clean package
-- (Optional) Test against a large code base to verify that nothing
+- Test against a large code base to verify that nothing
   is broken. E.g. the JDK source code. 
 ```
 cd /var/tmp/
@@ -27,6 +27,8 @@ java -jar $CHECKSTYLE_REPO/target/checkstyle-5.8-SNAPSHOT-all.jar \
     -o checkstyle-report.txt -r jdk/src/share/classes
 grep "Error auditing" checkstyle-report.txt
 ```
+- please do backup on HTTP hosting for whole web site (TODO: need details). 
+
 * Perform build
 - Start from scratch
   : mvn clean
