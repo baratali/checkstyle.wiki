@@ -76,7 +76,7 @@ drwxr-x--x    5 oburn    apache       4096 Sep 23  2013 htdocs-OLD
 drwxr-xr-x    7 oburn    apache       4096 Aug 11  2008 twiki
 ```
 - Setup a SourceForge shell for deployment
-  : ssh -t oburn,checkstyle@shell.sourceforge.net create
+  : ssh -t romanivanov,checkstyle@shell.sourceforge.net create
 - Deploy the site to the snapshot site and verify it is OK.
   : mvn site:deploy
 - Deploy the site to the main Checkstyle site. The =release= profile
