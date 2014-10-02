@@ -84,6 +84,15 @@ drwxr-xr-x    7 oburn    apache       4096 Aug 11  2008 twiki
 - Deploy the site to the main Checkstyle site. The =release= profile
   overrides the =<site>= property.
   : mvn site:deploy -Prelease
+- Make sure that "reports" folder inside htdocs is is linked shown below:
+```
+[romanivanov@shell-23005 htdocs]$ pwd
+/home/project-web/checkstyle/htdocs
+[romanivanov@shell-23005 htdocs]$ ls -la |grep reports
+-rw-r-----  1       56300 48  10096 May 16 05:03 project-reports.html
+lrwxrwxr-x  1 romanivanov 48     36 Oct  2 18:30 reports -> /home/project-web/checkstyle/reports
+
+```
 - Generate the distribution files.
   mvn -Pdistro package
 - Update work space to master:
