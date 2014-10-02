@@ -88,8 +88,10 @@ drwxr-xr-x    7 oburn    apache       4096 Aug 11  2008 twiki
   : git checkout master
 
 * Build from a tag
-  : mvn release:perform -Dtag=release5_5 -DconnectionUrl=scm:git:git@github.com:checkstyle/checkstyle.git
-
+``` 
+       mvn release:perform -Dtag=release5_5 \
+          -DconnectionUrl=scm:git:git@github.com:checkstyle/checkstyle.git
+```
 * Update artefacts
 
 - SourceForge: Upload the distribution files (new binaries), Also choose to files are uploaded to be  monitored (statistics calculation).
