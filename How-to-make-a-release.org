@@ -56,6 +56,7 @@ grep "Error auditing" checkstyle-report.txt
 - Build the site from scratch
   : mvn clean site
 - Make a backup of previous website in ssh shell on hosting, "htdocs" is current version:
+
 ```
 [romanivanov@shell-23005 checkstyle]$ pwd
 /home/project-web/checkstyle
@@ -70,7 +71,8 @@ drwxr-xr-x  5       56300   48     4096 Sep 18  2012 htdocs-5.6
 drwxr-x--x  8 romanivanov   48     4096 Oct  2 05:39 htdocs-5.7
 drwxr-x--x  5       56300   48     4096 Sep 23  2013 htdocs-OLD
 drwxr-x--x  5 romanivanov   48     4096 Sep  9 02:58 reports
-``` 
+
+```
 - Check your credentials for FTP access.
 password for FTP could be setup at [[https://sourceforge.net/p/checkstyle/admin/ext/smtp/][here]], if still a problem please contact Sourceforge support.
 Success of FTP login should looks like:
@@ -93,6 +95,7 @@ drwxr-x--x    5 oburn    apache       4096 Sep 23  2013 htdocs-OLD
 -r--r-----    1 dummy    apache      11908 Oct 21  2009 taskmanager-dump.xml~
 drwxr-xr-x    7 oburn    apache       4096 Aug 11  2008 twiki
 ```
+
 - Setup a SourceForge shell for deployment
   : ssh -t romanivanov,checkstyle@shell.sourceforge.net create
 - Deploy the site to the snapshot site and verify it is OK.
