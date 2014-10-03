@@ -138,8 +138,12 @@ lrwxrwxr-x  1 romanivanov 48     36 Oct  2 18:30 reports -> /home/project-web/ch
 
 * Final Checks
 
-- Verify that the artefacts are automatically synchronised to the
-  [[http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/][Maven Central Repository]], [[http://search.maven.org/#search|gav|1|g%3A%22com.puppycrawl.tools%22%20AND%20a%3A%22checkstyle%22][Maven Search Engine]].
+- Verify that the artifacts are automatically synchronized to the
+  [[http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/][Maven Central Repository]], [[http://search.maven.org/#search|gav|1|g%3A%22com.puppycrawl.tools%22%20AND%20a%3A%22checkstyle%22][Maven Search Engine]]. Attention: syncing to Maven Central could take some time.
+```
+curl http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/
+curl "http://search.maven.org/solrsearch/select/?q=com.puppycrawl.tools&a=checkstyle&wt=json"
+```
 
 * Announcements
 
