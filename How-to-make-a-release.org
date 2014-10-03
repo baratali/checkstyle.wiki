@@ -1,5 +1,5 @@
-* Overview
-These instructions were derived from Oliver Burn's personal check-list that he used to create releases. Feel free to update them (this is a Wiki after all:-).
+* Content
+- [[#Pre-reqs][Pre-reqs]]
 
 * Pre-reqs
 [[http://central.sonatype.org/pages/ossrh-guide.html][Follow Sonatype setup]], this includes :
