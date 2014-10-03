@@ -11,6 +11,7 @@ These instructions were derived from Oliver Burn's personal check-list that he u
 * Before starting
 - Email the Dev mailing list to confirm all OK to release (3 day notice).
 - Ensure your work space is in sync with Git.
+- Complete code freeze should be announced and admin need to prepare Release notes at [[https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/releasenotes.xml][web site template]]
 - Ensure the copyright year in the =java.header= is up to date. (TODO: make a script to do massive update)
 - Ensure the system can be packaged.
   : mvn clean verify
