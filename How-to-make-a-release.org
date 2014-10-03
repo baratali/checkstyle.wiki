@@ -1,5 +1,12 @@
 * Content
-- [[#Pre-reqs][Pre-reqs]]
+- [[#pre-reqs][Pre-reqs]]
+- [[#before-starting][Before starting]]
+- [[#perform-build][Perform build]]
+- [[#build-from-a-tag][Build from a tag]]
+- [[#update-artifacts][Update artifacts]]
+- [[#final-checks][Final Checks]]
+- [[#announcements][Announcements]]
+
 
 * Pre-reqs
 [[http://central.sonatype.org/pages/ossrh-guide.html][Follow Sonatype setup]], this includes :
@@ -121,7 +128,7 @@ lrwxrwxr-x  1 romanivanov 48     36 Oct  2 18:30 reports -> /home/project-web/ch
        mvn release:perform -Dtag=release5_5 \
           -DconnectionUrl=scm:git:git@github.com:checkstyle/checkstyle.git
 ```
-* Update artefacts
+* Update artifacts
 
 - SourceForge: Upload the distribution files (new binaries), Also choose to files are uploaded to be  monitored (statistics calculation).
 
