@@ -13,7 +13,7 @@ These instructions were derived from Oliver Burn's personal check-list that he u
 - Ensure your work space is in sync with Git.
 - Complete code freeze should be announced and admin need to prepare Release notes at [[https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/releasenotes.xml][web site template]]
 ```
-git log --pretty=format:"%s . Author: %an" release5_7..HEAD | grep -Ev "(Roman Ivanov)|(\[maven-release-plugin\])"
+git log --pretty=format:"%s . Author: %an" release5_7..HEAD | grep -Ev "(Roman Ivanov)|(\[maven-release-plugin\])" | sort | uniq
 ```
 - Ensure the copyright year in the =java.header= is up to date. (TODO: make a script to do massive update)
 - Ensure the system can be packaged.
