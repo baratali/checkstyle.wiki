@@ -148,7 +148,7 @@ lrwxrwxr-x  1 romanivanov 48     36 Oct  2 18:30 reports -> /home/project-web/ch
 
 * Build from a tag
 ``` 
-       mvn release:perform -Dtag=release5_5 \
+       mvn release:perform -Dtag=release5_8 \
           -DconnectionUrl=scm:git:git@github.com:checkstyle/checkstyle.git
 ```
 * Update artifacts
@@ -156,7 +156,7 @@ lrwxrwxr-x  1 romanivanov 48     36 Oct  2 18:30 reports -> /home/project-web/ch
 - SourceForge: Upload the distribution files (new binaries), Also choose to files are uploaded to be  monitored (statistics calculation).
 
 - Maven Central: Promote the artefacts in the Sonatype Repository to be
-  synchronised with the Maven Central. [[https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt][Follow instructions]] or [[http://central.sonatype.org/pages/manual-staging-bundle-creation-and-deployment.html][these instructions]].
+  synchronised with the Maven Central. [[http://central.sonatype.org/pages/releasing-the-deployment.html][Follow instructions]].
 
 
 * Final Checks
