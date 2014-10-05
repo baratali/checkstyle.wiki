@@ -95,8 +95,7 @@ drwxr-xr-x    5 oburn    apache       4096 Sep 18  2012 htdocs-5.6
 - Do a release version change/bump in git repository.
   : mvn release:prepare
 - Verify all is Okay in web - https://github.com/checkstyle/checkstyle/commits/master .
-- Push the artefacts to the SonaType repository. Note need to
-  specify the GIT username.
+- Push the artefacts to the SonaType repository (https://oss.sonatype.org/service/local/staging/deploy/maven2/).
   : mvn release:perform
 - Check nothing is modified
   : git status
