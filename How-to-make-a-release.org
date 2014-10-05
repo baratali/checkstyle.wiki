@@ -107,7 +107,7 @@ drwxr-xr-x    5 oburn    apache       4096 Sep 18  2012 htdocs-5.6
 - Check have the latest
   : git pull
 - Do a test release and verify it all passes OK. Note, release tag
-  should be something like =release5_3=.
+  should be something like =release5_8=.
   : mvn release:prepare -DdryRun=true
 - Reset the workspace
   : mvn release:clean
@@ -122,7 +122,7 @@ drwxr-xr-x    5 oburn    apache       4096 Sep 18  2012 htdocs-5.6
   : git status
 - Update the work space is on the freshly created tag (use
   appropriate tag).
-  : git checkout release5_3
+  : git checkout release5_8
 - Build the site from scratch
   : mvn clean site
 
