@@ -14,6 +14,27 @@
 - Create a GPG key set and upload ([[https://github.com/sevntu-checkstyle/dsm-maven-plugin/wiki/How-to-config-GPG-and-sign-artifact-with-it][example]])
 - Setup ~/.m2/settings.xml to include the servers ([[http://central.sonatype.org/pages/apache-maven.html][instructions]]). Follow Maven guide on
   how to encrypt passwords
+```
+<settings>
+..... 
+    <servers>
+        <server>
+            <id>sonatype-nexus-staging</id>
+            <username>romanivanov</username>
+            <password>password</password>
+        </server>
+        <server>
+            <id>sonatype-nexus-snapshots</id>
+            <username>romanivanov</username>
+            <password>password</password>
+        </server>
+
+    </servers>
+.....
+ <settings>
+```
+Note how the id element in the server element in settings.xml is identical to the id elements in the snapshotRepository and repository element as well as the serverId configuration of the Nexus Staging Maven plugin (Server id is taken from our project parent pom file - http://repo2.maven.org/maven2/org/sonatype/oss/oss-parent/5/oss-parent-5.pom ).
+
 
 * Before starting
 - Email the Dev mailing list to confirm all OK to release (3 day notice).
