@@ -28,6 +28,12 @@
             <username>romanivanov</username>
             <password>password</password>
         </server>
+        <server>
+            <!-- this is credentials from sourceforge.net -->
+            <id>checkstyle-snapshot-site</id>
+	    <username>romanivanov</username>
+            <password>password</password>
+        </server>
 
     </servers>
 .....
@@ -127,7 +133,7 @@ drwxr-xr-x    5 oburn    apache       4096 Sep 18  2012 htdocs-5.6
   : mvn clean install site
 
 
-- Deploy the site to the snapshot site and verify it is OK.
+- Deploy the site to the snapshot site and verify it is OK (Attention: make sure that you have active ssh session on sourceforge.net).
   : mvn site:deploy
 - Deploy the site to the main Checkstyle site. The =release= profile
   overrides the =<site>= property.
