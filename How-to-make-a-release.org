@@ -124,7 +124,7 @@ drwxr-xr-x    5 oburn    apache       4096 Sep 18  2012 htdocs-5.6
   appropriate tag).
   : git checkout checkstyle-5.8
 - Build the site from scratch
-  : mvn clean site
+  : mvn clean install site
 
 
 - Deploy the site to the snapshot site and verify it is OK.
