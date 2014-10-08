@@ -29,12 +29,15 @@
             <password>password</password>
         </server>
         <server>
-            <!-- this is credentials from sourceforge.net -->
-            <id>checkstyle-snapshot-site</id>
-	    <username>romanivanov</username>
+            <id>sourceforge-snapshot-site</id>
+            <username>romanivanov</username>
             <password>password</password>
         </server>
-
+        <server>
+            <id>sourceforge-site</id>
+            <username>romanivanov</username>
+            <password>password</password>
+        </server>
     </servers>
 .....
  <settings>
