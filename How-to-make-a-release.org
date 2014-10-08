@@ -136,7 +136,7 @@ drwxr-xr-x    5 oburn    apache       4096 Sep 18  2012 htdocs-5.6
   : mvn clean install site
 
 
-- Deploy the site to the snapshot site and verify it is OK (Attention: make sure that you have active ssh session on sourceforge.net).
+- Deploy the site to the snapshot site and verify it is OK (Attention: make sure that you have active ssh session on sourceforge.net). results will be available at http://checkstyle.sourceforge.net/snapshot/
   : mvn site:deploy
 - Deploy the site to the main Checkstyle site. The =release= profile
   overrides the =<site>= property.
@@ -150,6 +150,9 @@ drwxr-xr-x    5 oburn    apache       4096 Sep 18  2012 htdocs-5.6
 lrwxrwxr-x  1 romanivanov 48     36 Oct  2 18:30 reports -> /home/project-web/checkstyle/reports
 
 ```
+- remove snapshot folder from web site on sourceforge server
+   : rm -rf /home/project-web/checkstyle/htdocs/snapshot/
+
 - Generate the distribution files.
   : mvn -Pdistro package
 - Update work space to master:
