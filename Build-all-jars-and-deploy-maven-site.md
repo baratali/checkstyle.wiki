@@ -1,6 +1,6 @@
 Building all binaries:
 ```
-mvn -Pdistro package
+mvn clean -Pdistro package
 ```
 
 To make the site deployment, I did the following:
