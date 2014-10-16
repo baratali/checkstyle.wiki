@@ -60,7 +60,7 @@ git log --pretty=format:"%s . Author: %an" checkstyle-5.8..HEAD \
 - Ensure the system can generate the distributions
   : mvn -Pdistro clean package
 - Test against a large code base to verify that nothing
-  is broken. E.g. the JDK source code. 
+  is broken. E.g. the JDK source code and Guava. 
 ```
 cd /var/tmp/
 hg clone http://hg.openjdk.java.net/jdk7/jdk7/jdk/
@@ -68,6 +68,15 @@ export CHECKSTYLE_REPO=~/java/git-others/checkstyle/checkstyle
 java -jar $CHECKSTYLE_REPO/target/checkstyle-5.8-SNAPSHOT-all.jar \
     -c $CHECKSTYLE_REPO/sun_checks.xml  \
     -o checkstyle-report.txt -r jdk/src/share/classes
+grep "Error auditing" checkstyle-report.txt
+```
+```
+cd /var/tmp/
+git clone https://code.google.com/p/guava-libraries/
+export CHECKSTYLE_REPO=~/java/git-others/checkstyle/checkstyle
+java -jar $CHECKSTYLE_REPO/target/checkstyle-5.8-SNAPSHOT-all.jar \
+    -c $CHECKSTYLE_REPO/google_checks.xml  \
+    -o checkstyle-report.txt -r guava-libraries
 grep "Error auditing" checkstyle-report.txt
 ```
 - Setup a SourceForge shell for deployment
