@@ -12,5 +12,5 @@ It will located is in the directory "target/site/index.html"
 
 To quickly generate all binaries:
 ```
-mvn -Pdistro package -Dmaven.site.skip=true
+mvn clean -Pdistro package -Dmaven.site.skip=true
 ```
