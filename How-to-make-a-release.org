@@ -181,7 +181,7 @@ lrwxrwxr-x  1 romanivanov 48     36 Oct  2 18:30 reports -> /home/project-web/ch
 - SourceForge: Upload the distribution files (new binaries), Also choose to files are uploaded to be  monitored (statistics calculation).
 
 - Maven Central: Promote the artefacts in the Sonatype Repository to be
-  synchronised with the Maven Central. [[Login][https://oss.sonatype.org/#welcome]] and [[http://central.sonatype.org/pages/releasing-the-deployment.html][follow instructions]].
+  synchronised with the Maven Central. [[https://oss.sonatype.org/#welcome][Login]] and [[http://central.sonatype.org/pages/releasing-the-deployment.html][follow instructions]].
 
 
 * Final Checks
