@@ -83,6 +83,7 @@ grep "Error auditing" checkstyle-report.txt
 ```
 No output is expected, any output mean a problems/exceptions.
 
+
 - Setup a SourceForge shell for deployment
   : ssh -t romanivanov,checkstyle@shell.sourceforge.net create
 - Make a backup of previous website in ssh shell on hosting, "htdocs" is current version:
