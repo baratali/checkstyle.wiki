@@ -159,13 +159,12 @@ drwxr-xr-x    5 oburn    apache       4096 Sep 18  2012 htdocs-5.6
 - Make sure that "reports" folder inside htdocs is is linked shown below:
 ```
 ssh romanivanov,checkstyle@shell.sourceforge.net
+[romanivanov@shell-23005 htdocs]$ rm -rf /home/project-web/checkstyle/htdocs/snapshot/
 [romanivanov@shell-23005 htdocs]$ ls -la /home/project-web/checkstyle/htdocs | grep reports
 -rw-r-----  1       56300 48  10096 May 16 05:03 project-reports.html
 lrwxrwxr-x  1 romanivanov 48     36 Oct  2 18:30 reports -> /home/project-web/checkstyle/reports
 
 ```
-- remove snapshot folder from web site on sourceforge server
-   : rm -rf /home/project-web/checkstyle/htdocs/snapshot/
 
 - Generate the distribution files.
   : mvn -Pdistro package
