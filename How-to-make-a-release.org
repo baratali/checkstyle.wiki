@@ -104,7 +104,7 @@ drwxr-x--x  5       56300   48     4096 Sep 23  2013 htdocs-OLD
 drwxr-x--x  5 romanivanov   48     4096 Sep  9 02:58 reports
 
 ```
-- Check your credentials for FTP access.
+- Check your credentials for FTP access (TODO: I think that is not required).
 password for FTP could be setup at [[https://sourceforge.net/p/checkstyle/admin/ext/smtp/][here]], if still a problem please contact Sourceforge support.
 Success of FTP login should looks like:
 ```
