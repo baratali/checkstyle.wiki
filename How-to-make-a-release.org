@@ -89,8 +89,8 @@ No output is expected, any output mean a problems/exceptions.
 - Make a backup of previous website in ssh shell on hosting, "htdocs" is current version:
 
 ```
-[romanivanov@shell-23005 checkstyle]$ pwd
-/home/project-web/checkstyle
+[romanivanov@shell-23005 checkstyle]$ cd /home/project-web/checkstyle
+[romanivanov@shell-23005 checkstyle]$ cp -r htdocs htdocs-5.7
 [romanivanov@shell-23005 checkstyle]$ ls -la 
 total 30452
 drwxr-x--x 11 dummy         48     4096 Oct  2 18:26 .
