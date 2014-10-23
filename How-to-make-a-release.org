@@ -169,7 +169,7 @@ lrwxrwxr-x  1 romanivanov 48     36 Oct  2 18:30 reports -> /home/project-web/ch
 ```
 
 - Generate the distribution files ( it is too much for zip genereation :( , TODO: need to improve).
-  : mvn clean -Pdistro package
+  : mvn clean -Pdistro package -Dlinkcheck.skip=true
 - Update work space to master:
   : git checkout master
 
