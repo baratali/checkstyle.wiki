@@ -55,6 +55,8 @@ git log --pretty=format:"%s . Author: %an" checkstyle-5.8..HEAD \
      | grep -Ev "(Roman Ivanov)|(\[maven-release-plugin\])" | sort | uniq
 ```
 - Ensure the copyright year in the =java.header= is up to date. (TODO: make a script to do massive update)
+- Ensure that after all changes are done, nothing is left un-pushed.
+  : git status
 - Ensure the system can be packaged.
   : mvn clean verify
 - Ensure the system can generate the distributions
