@@ -71,7 +71,7 @@ export CHECKSTYLE_REPO=~/java/git-others/checkstyle/checkstyle
 java -jar $CHECKSTYLE_REPO/target/checkstyle-5.8-SNAPSHOT-all.jar \
     -c $CHECKSTYLE_REPO/sun_checks.xml  \
     -o checkstyle-report.txt -r jdk/src/share/classes
-grep "Error auditing" checkstyle-report.txt
+grep "Got an exception" checkstyle-report.txt
 ```
 No output is expected, any output mean a problems/exceptions.
 
@@ -82,7 +82,7 @@ export CHECKSTYLE_REPO=~/java/git-others/checkstyle/checkstyle
 java -jar $CHECKSTYLE_REPO/target/checkstyle-5.8-SNAPSHOT-all.jar \
     -c $CHECKSTYLE_REPO/google_checks.xml  \
     -o checkstyle-report.txt -r guava-libraries
-grep "Error auditing" checkstyle-report.txt
+grep "Got an exception" checkstyle-report.txt
 ```
 No output is expected, any output mean a problems/exceptions.
 
