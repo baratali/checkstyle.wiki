@@ -61,7 +61,7 @@ git log --pretty=format:"%s . Author: %an" checkstyle-5.8..HEAD \
 - Ensure the system can be packaged.
   : mvn clean verify
 - Ensure the system can generate the distributions
-  : mvn -Pdistro clean package
+  : mvn -Pdistro clean package [-Dlinkcheck.skip=true]
 - Test against a large code base to verify that nothing
   is broken. E.g. the JDK source code and Guava. 
 ```
