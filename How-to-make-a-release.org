@@ -147,7 +147,7 @@ drwxr-xr-x    5 oburn    apache       4096 Sep 18  2012 htdocs-5.6
 - Do a release version change/bump in git repository.
   : mvn release:prepare
 - Verify all is Okay in web - [[https://github.com/checkstyle/checkstyle/commits/master][https://github.com/checkstyle/checkstyle/commits/master]] .
-- Push the artefacts to the SonaType *staging* repository (https://oss.sonatype.org/service/local/staging/deploy/maven2/) *TODO*: all further steps till "mvn site:deploy" is not required as site is on [[http://checkstyle.sourceforge.net/snapshot/][http://checkstyle.sourceforge.net/snapshot/]] . It will ask passphrase from your gpg key.
+- Push the artefacts to the SonaType *staging* repository (https://oss.sonatype.org/service/local/staging/deploy/maven2/) Site will be on [[http://checkstyle.sourceforge.net/snapshot/][http://checkstyle.sourceforge.net/snapshot/]] . It will ask passphrase from your gpg key.
   : mvn release:perform
 - Check nothing is modified
   : git status
@@ -158,8 +158,6 @@ drwxr-xr-x    5 oburn    apache       4096 Sep 18  2012 htdocs-5.6
   : mvn clean install site
 
 
-- Deploy the site to the snapshot site and verify it is OK (Attention: make sure that you have active ssh session on sourceforge.net). results will be available at http://checkstyle.sourceforge.net/snapshot/ , TODO: why it is required again ?
-  : mvn site:deploy
 - Deploy the site to the main Checkstyle site. The =release= profile
   overrides the =<site>= property.
   : mvn site:deploy -Prelease
@@ -183,6 +181,9 @@ lrwxrwxr-x  1 romanivanov 48     36 Oct  2 18:30 reports -> /home/project-web/ch
        mvn release:perform -Dtag=checkstyle-5.8 \
           -DconnectionUrl=scm:git:git@github.com:checkstyle/checkstyle.git
 ```
+- Following could be used to share web site at http://checkstyle.sourceforge.net/snapshot/
+  : mvn site:deploy
+
 * Update artifacts
 
 - SourceForge: Upload the distribution files (new binaries), Also choose to files are uploaded to be  monitored (statistics calculation).
