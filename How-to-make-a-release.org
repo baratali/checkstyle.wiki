@@ -70,8 +70,8 @@ hg clone http://hg.openjdk.java.net/jdk7/jdk7/jdk/
 export CHECKSTYLE_REPO=~/java/git-others/checkstyle/checkstyle
 java -jar $CHECKSTYLE_REPO/target/checkstyle-5.8-SNAPSHOT-all.jar \
     -c $CHECKSTYLE_REPO/sun_checks.xml  \
-    -o checkstyle-report.txt -r jdk/src/share/classes
-grep "Got an exception" checkstyle-report.txt
+    -o checkstyle-report-jdk.txt -r jdk/src/share/classes
+grep "Got an exception" checkstyle-report-jdk.txt
 ```
 No output is expected, any output mean a problems/exceptions.
 
@@ -81,8 +81,8 @@ git clone https://code.google.com/p/guava-libraries/
 export CHECKSTYLE_REPO=~/java/git-others/checkstyle/checkstyle
 java -jar $CHECKSTYLE_REPO/target/checkstyle-5.8-SNAPSHOT-all.jar \
     -c $CHECKSTYLE_REPO/google_checks.xml  \
-    -o checkstyle-report.txt -r guava-libraries
-grep "Got an exception" checkstyle-report.txt
+    -o checkstyle-report-guava.txt -r guava-libraries
+grep "Got an exception" checkstyle-report-guava.txt
 ```
 No output is expected, any output mean a problems/exceptions.
 
