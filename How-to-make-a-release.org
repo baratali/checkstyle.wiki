@@ -161,7 +161,7 @@ drwxr-xr-x    5 oburn    apache       4096 Sep 18  2012 htdocs-5.6
 - Deploy the site to the main Checkstyle site. The =release= profile
   overrides the =<site>= property.
   : mvn site:deploy -Prelease
-- Make sure that "reports" folder inside htdocs is is linked shown below:
+- Remove snapshot site area. Make sure that "reports" folder inside htdocs is is linked shown below:
 ```
 ssh romanivanov,checkstyle@shell.sourceforge.net
 [romanivanov@shell-23005 htdocs]$ rm -rf /home/project-web/checkstyle/htdocs/snapshot/
