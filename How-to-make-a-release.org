@@ -1,7 +1,7 @@
 * Content
 - [[#pre-reqs][Pre-reqs]]
 - [[#before-starting][Before starting]]
-- [[test-against-a-large-code][Test against a large code]]
+- [[#test-against-a-large-code-base][Test against a large code]]
 - [[#next-version][Next version]]
 - [[#perform-build][Perform build]]
 - [[#build-from-a-tag][Build from a tag]]
