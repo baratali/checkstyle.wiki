@@ -101,6 +101,7 @@ grep "Got an exception" checkstyle-report-jdk.txt
 ```
 No output is expected, any output mean a problems/exceptions.
 Execution time about 3 minutes on Latitude 6550.
+
 Attention: google_checks.xml for jdk is running 2h30min on Latitude 6550.
 
 - Setup a SourceForge shell for deployment
