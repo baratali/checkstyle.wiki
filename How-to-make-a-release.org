@@ -76,7 +76,8 @@ java -jar $CHECKSTYLE_REPO/target/checkstyle-5.8-SNAPSHOT-all.jar \
      -o checkstyle-report-checkstyle.txt -r checkstyle
 grep "Got an exception" checkstyle-report-checkstyle.txt
 ```
-
+No output is expected, any output mean a problems/exceptions.
+Execution time about 3 minutes on Latitude 6550.
 ```
 cd /var/tmp/
 git clone https://code.google.com/p/guava-libraries/
@@ -87,6 +88,7 @@ java -jar $CHECKSTYLE_REPO/target/checkstyle-5.8-SNAPSHOT-all.jar \
 grep "Got an exception" checkstyle-report-guava.txt
 ```
 No output is expected, any output mean a problems/exceptions.
+Execution time about 3 minutes on Latitude 6550.
 
 ```
 cd /var/tmp/
@@ -98,7 +100,7 @@ java -jar $CHECKSTYLE_REPO/target/checkstyle-5.8-SNAPSHOT-all.jar \
 grep "Got an exception" checkstyle-report-jdk.txt
 ```
 No output is expected, any output mean a problems/exceptions.
-
+Execution time about 13 minutes on Latitude 6550.
 
 - Setup a SourceForge shell for deployment
   : ssh -t romanivanov,checkstyle@shell.sourceforge.net create
