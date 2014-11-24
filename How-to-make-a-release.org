@@ -1,6 +1,7 @@
 * Content
 - [[#pre-reqs][Pre-reqs]]
 - [[#before-starting][Before starting]]
+- [[Test-against-a-large-code][Test against a large code]]
 - [[#next-version][Next version]]
 - [[#perform-build][Perform build]]
 - [[#build-from-a-tag][Build from a tag]]
@@ -62,8 +63,10 @@ git log --pretty=format:"%s . Author: %an" checkstyle-5.8..HEAD \
   : mvn clean verify
 - Ensure the system can generate the distributions
   : mvn -Pdistro clean package [-Dlinkcheck.skip=true]
-- Test against a large code base to verify that nothing
-  is broken. E.g. the Checkstyle, JDK source code and Guava. 
+
+
+* Test against a large code base
+ To verify that nothing is broken. E.g. the Checkstyle, JDK source code and Guava. 
 ```
 cd /var/tmp/
 git clone https://github.com/checkstyle/checkstyle.git
