@@ -164,10 +164,10 @@ drwxr-xr-x    5 oburn    apache       4096 Sep 18  2012 htdocs-5.6
 - Do a release version change/bump in git repository. It will ask for passphrase.
   : mvn release:prepare
 - Verify all is Okay in web - [[https://github.com/checkstyle/checkstyle/commits/master][https://github.com/checkstyle/checkstyle/commits/master]] .
-- Push the artefacts to the SonaType *staging* repository (https://oss.sonatype.org/service/local/staging/deploy/maven2/) Site will be on [[http://checkstyle.sourceforge.net/snapshot/][http://checkstyle.sourceforge.net/snapshot/]] . It will ask passphrase from your gpg key.
+- Push the artefacts to the SonaType *staging* repository, site will be on [[http://checkstyle.sourceforge.net/snapshot/][http://checkstyle.sourceforge.net/snapshot/]] . It will ask passphrase from your gpg key.
   : mvn release:perform
-- Login https://oss.sonatype.org/#stagingRepositories and select our package and press "Close" and then after a while "Release".
-- Move snapshot site area to live area. Make sure that "reports" folder inside htdocs is is linked shown below:
+- Login [[https://oss.sonatype.org/#stagingRepositories][https://oss.sonatype.org/#stagingRepositories]] and select our package and press "Close" and then after a while "Release".
+- Move [[http://checkstyle.sourceforge.net/snapshot/][http://checkstyle.sourceforge.net/snapshot/]] site area to live area. Make sure that "reports" folder inside htdocs is is linked shown below:
 ```
 ssh romanivanov,checkstyle@shell.sourceforge.net
 [romanivanov@sh ~]$ cd /home/project-web/checkstyle
