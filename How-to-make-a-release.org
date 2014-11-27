@@ -184,14 +184,6 @@ ssh romanivanov,checkstyle@shell.sourceforge.net
 - Update work space to master:
   : git checkout master
 
-* Build from a tag
-``` 
-       mvn release:perform -Dtag=checkstyle-5.8 \
-          -DconnectionUrl=scm:git:git@github.com:checkstyle/checkstyle.git
-```
-- Following could be used to share web site at http://checkstyle.sourceforge.net/snapshot/
-  : mvn site:deploy
-
 * Update artifacts
 
 - SourceForge: Upload the distribution files (new binaries), Also choose to files are uploaded to be  monitored (statistics calculation).
@@ -234,3 +226,11 @@ curl "http://search.maven.org/solrsearch/select/?q=com.puppycrawl.tools&a=checks
 - Deploy the site to the main Checkstyle site. The =release= profile
   overrides the =<site>= property.
   : mvn site:deploy -Prelease
+
+* Build from a tag
+``` 
+       mvn release:perform -Dtag=checkstyle-5.8 \
+          -DconnectionUrl=scm:git:git@github.com:checkstyle/checkstyle.git
+```
+- Following could be used to share web site at http://checkstyle.sourceforge.net/snapshot/
+  : mvn site:deploy
