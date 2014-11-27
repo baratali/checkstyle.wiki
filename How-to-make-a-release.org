@@ -59,9 +59,9 @@ git log --pretty=format:"%s . Author: %an" checkstyle-5.8..HEAD \
 - Ensure the copyright year in the =java.header= is up to date. (TODO: make a script to do massive update)
 - Ensure that after all changes are done, nothing is left un-pushed.
   : git status
-- Ensure the system can be packaged.
+- Ensure the system can be packaged (that is tested by Travis CI).
   : mvn clean verify
-- Ensure the system can generate the distributions
+- Ensure the system can generate the distributions and web site (that is not tested by Travis CI)
   : mvn -Pdistro clean package [-Dlinkcheck.skip=true]
 
 
