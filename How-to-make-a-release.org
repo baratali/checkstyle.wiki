@@ -166,26 +166,14 @@ drwxr-xr-x    5 oburn    apache       4096 Sep 18  2012 htdocs-5.6
 - Verify all is Okay in web - [[https://github.com/checkstyle/checkstyle/commits/master][https://github.com/checkstyle/checkstyle/commits/master]] .
 - Push the artefacts to the SonaType *staging* repository (https://oss.sonatype.org/service/local/staging/deploy/maven2/) Site will be on [[http://checkstyle.sourceforge.net/snapshot/][http://checkstyle.sourceforge.net/snapshot/]] . It will ask passphrase from your gpg key.
   : mvn release:perform
-- Check nothing is modified
-  : git status
-- Update the work space is on the freshly created tag (use
-  appropriate tag).
-  : git checkout checkstyle-5.8
-- Build the site from scratch
-  : mvn clean install site
-
-
-- Deploy the site to the main Checkstyle site. The =release= profile
-  overrides the =<site>= property.
-  : mvn site:deploy -Prelease
-- Remove snapshot site area. Make sure that "reports" folder inside htdocs is is linked shown below:
+- Move snapshot site area to release. Make sure that "reports" folder inside htdocs is is linked shown below:
 ```
 ssh romanivanov,checkstyle@shell.sourceforge.net
-[romanivanov@sh ~]$ rm -rf /home/project-web/checkstyle/htdocs/snapshot/
-[romanivanov@sh ~]$ ls -la /home/project-web/checkstyle/htdocs | grep reports
--rw-r-----  1       56300 48  10096 May 16 05:03 project-reports.html
-lrwxrwxr-x  1 romanivanov 48     36 Oct  2 18:30 reports -> /home/project-web/checkstyle/reports
-
+[romanivanov@sh ~]$ mv htdocs/snapshot/ .
+[romanivanov@sh ~]$ rm htdocs
+[romanivanov@sh ~]$ mv snapshot htdocs
+[romanivanov@sh ~]$ cd htdocs
+[romanivanov@sh ~]$ ln -s /home/project-web/checkstyle/reports reports
 ```
 
 - Generate the distribution files ( it is too much for zip genereation :( , TODO: need to improve).
@@ -228,3 +216,18 @@ curl "http://search.maven.org/solrsearch/select/?q=com.puppycrawl.tools&a=checks
 - put news in twitter: [[https://twitter.com/checkstyle_java][@checkstyle_java]], or from any other account with tag [[https://twitter.com/search?q=%23checkstyle&src=typd][#checkstyle]] .
 
 - put news in private social networks accounts to spread the news.
+
+* Old steps to do deploy of the site (not used right now)
+
+- Check nothing is modified
+  : git status
+- Update the work space is on the freshly created tag (use
+  appropriate tag).
+  : git checkout checkstyle-5.8
+- Build the site from scratch
+  : mvn clean install site
+
+
+- Deploy the site to the main Checkstyle site. The =release= profile
+  overrides the =<site>= property.
+  : mvn site:deploy -Prelease
