@@ -169,11 +169,12 @@ drwxr-xr-x    5 oburn    apache       4096 Sep 18  2012 htdocs-5.6
 - Move snapshot site area to release. Make sure that "reports" folder inside htdocs is is linked shown below:
 ```
 ssh romanivanov,checkstyle@shell.sourceforge.net
-[romanivanov@sh ~]$ mv htdocs/snapshot/ .
-[romanivanov@sh ~]$ rm htdocs
-[romanivanov@sh ~]$ mv snapshot htdocs
-[romanivanov@sh ~]$ cd htdocs
-[romanivanov@sh ~]$ ln -s /home/project-web/checkstyle/reports reports
+[romanivanov@sh ~]$ cd /home/project-web/checkstyle
+[romanivanov@sh checkstyle]$ mv htdocs/snapshot/ .
+[romanivanov@sh checkstyle]$ rm htdocs
+[romanivanov@sh checkstyle]$ mv snapshot htdocs
+[romanivanov@sh checkstyle]$ cd htdocs
+[romanivanov@sh checkstyle]$ ln -s /home/project-web/checkstyle/reports reports
 ```
 
 - Generate the distribution files ( it is too much for zip genereation :( , TODO: need to improve).
