@@ -62,6 +62,7 @@ git log --pretty=format:"%s . Author: %an" checkstyle-5.8..HEAD \
 - Ensure the system can be packaged (that is tested by Travis CI).
   : mvn clean verify
 - Ensure the system can generate the distributions and web site (that is not tested by Travis CI)
+  : git checkout checkstyle-5.8
   : mvn -Pdistro clean package [-Dlinkcheck.skip=true]
 
 
