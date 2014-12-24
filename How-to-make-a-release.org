@@ -185,7 +185,7 @@ ssh romanivanov,checkstyle@shell.sourceforge.net
 
 - Generate the distribution files ( it is too much for zip genereation :( , TODO: need to improve).
   : git checkout checkstyle-5.8
-  : mvn -Pdistro clean package -Dmaven.site.skip=true -DskipTests
+  : mvn -Passembly clean install
 - Update work space to master:
   : git checkout master
 
