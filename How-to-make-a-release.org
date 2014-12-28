@@ -177,13 +177,13 @@ drwxr-xr-x    5 oburn    apache       4096 Sep 18  2012 htdocs-5.6
 ssh romanivanov,checkstyle@shell.sourceforge.net
 [romanivanov@sh ~]$ cd /home/project-web/checkstyle
 [romanivanov@sh checkstyle]$ mv htdocs/snapshot/ .
-[romanivanov@sh checkstyle]$ rm htdocs
+[romanivanov@sh checkstyle]$ mv htdocs htdocs-5.8
 [romanivanov@sh checkstyle]$ mv snapshot htdocs
 [romanivanov@sh checkstyle]$ cd htdocs
 [romanivanov@sh checkstyle]$ ln -s /home/project-web/checkstyle/reports reports
 ```
 
-- Generate the distribution files ( it is too much for zip genereation :( , TODO: need to improve).
+- Generate the distribution files.
   : git checkout checkstyle-5.8
   : mvn -Passembly clean install
 - Update work space to master:
