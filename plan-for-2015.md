@@ -14,7 +14,7 @@
 - we need tool that will do regression testing over existing Checks, ensure that after bug fixing new problems 
   are not introduced. That will help us to be sure in quality of Checks that belong to Google and old Sun convension
 
-### Eat You Own Food:
+### Eat Your Own Food:
 - that is the main priciple of quality. 
 - resolve all valitation problems that other tools found - Findbug, PMD, Sonar.
 - Apply all available cheks over Checkstyle code, enforoce build failure if Rule is present in code and 
