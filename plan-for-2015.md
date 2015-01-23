@@ -37,3 +37,5 @@
   critical for us as ANTLR2 is not supported and far less effective)
 
 
+### Update coverage for Sun code convention:
+  Update http://checkstyle.sourceforge.net/sun_style.html to make it looks like http://checkstyle.sourceforge.net/google_style.html
