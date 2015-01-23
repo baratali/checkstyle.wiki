@@ -1,0 +1,39 @@
+### Multithreading
+- validation for big projects could take a long time (example: openjdk - 40min), LINK TO issue that requested MT
+- analyse the whole set of rules and find candidates that are stateless
+- Use Java threads or use lightweight threads threads (parallel university)
+- do masive testing on byunch of opensource projects
+- update CI with MT mode option
+
+### Testing tool:
+- due to simple API, and easy way to write validation Rules, checkstyle become more and more popular
+- There are already several projects that are extensions to Checkstyle, so a lot of Rules are waiting for 
+  being intergated to main project and be used by whole Java community
+- we need a tool that help us to test new Rules on seeral big projects to ensure that most of cases are 
+  covered and there no crashes
+- we need tool that will do regression testing over existing Checks, ensure that after bug fixing new problems 
+  are not introduced. That will help us to be sure in quality of Checks that belong to Google and old Sun convension
+
+### Eat You Own Food:
+- that is the main priciple of quality. 
+- resolve all valitation problems that other tools found - Findbug, PMD, Sonar.
+- Apply all available cheks over Checkstyle code, enforoce build failure if Rule is present in code and 
+  missed in configuration. before intorducing Rule to others Checkstyle need to proove on his own code 
+  that such validation make sense and works fine.
+- Fail build on any FindBug, PMD, Sonar violation (that will speedup process of patch acceptance as 
+  most part of code review will be done by that tools) LINKS to PRs na Mail-list
+- On the rest of the time redo all current JavaDoc Rules from RegExp algorith to 
+  newly created API created guring GSOC 2014
+
+
+### Suppression model:
+- start to use CS is a big chalenge for big projects: code cleanup usually is out of general 
+  development plan so all fixes have to be applied partly and without blocking releases.
+  Fixed code should stay in clean state even development is on going in it, non fixed code shoul wait its time.
+
+
+### ANTLR4:
+- Try to switch to ANTLR4 version of grammar for Java (very difficult, but it is kind of 
+  critical for us as ANTLR2 is not supported and far less effective)
+
+
