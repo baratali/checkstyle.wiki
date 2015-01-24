@@ -1,9 +1,26 @@
-### Multithreading
+### Project Name: Multi-thread Java file processing 
+
+
+**Skills required**:
+- intermediate Java
+- Experience with Checkstyle development, knowledge of Checkstyle code base.
+
+**Project type**: changes in Checkstyle's Java files processing.
+
+**Project goal**: propose special multi-threading mode for java file processing.
+
+**Description**:
+
 - validation for big projects could take a long time (example: openjdk - 40min), LINK TO issue that requested MT
 - analyse the whole set of rules and find candidates that are stateless
 - Use Java threads or use lightweight threads threads (parallel university)
 - do masive testing on byunch of opensource projects
 - update CI with MT mode option
+
+**Prove of necessity**: [issue on github as request for multi threadiong](https://github.com/checkstyle/checkstyle/issues/--), [results of open survey](http://google.com)
+
+====================================
+
 
 ### Testing tool:
 - due to simple API, and easy way to write validation Rules, checkstyle become more and more popular
