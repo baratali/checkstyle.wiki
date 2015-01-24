@@ -112,6 +112,8 @@
 
 **Prove of necessity**: [issue on github as request for ..... ](https://github.com/checkstyle/checkstyle/issues/--), [results of open survey](http://google.com)
 
+====================================
+
 ### Project Name: Update coverage for Sun code convention:
 
 **Skills required**:
