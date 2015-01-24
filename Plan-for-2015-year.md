@@ -94,7 +94,7 @@
 
 ====================================
 
-### Project Name: ANTLR4:
+### Project Name: Upgrade Java Grammar from ANTLR2 to ANTLR4
 
 
 **Skills required**:
@@ -114,7 +114,7 @@
 
 ====================================
 
-### Project Name: Update coverage for Sun code convention:
+### Project Name: Update coverage for Sun code convention
 
 **Skills required**:
 - basic Java
