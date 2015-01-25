@@ -17,7 +17,7 @@
 - do masive testing on byunch of opensource projects
 - update CI with MT mode option
 
-**Prove of necessity**: [issue on github as request for multi threadiong](https://github.com/checkstyle/checkstyle/issues/--), [results of open survey](http://google.com)
+**Prove of necessity**: [issue on github as request for multi threadiong](https://github.com/checkstyle/checkstyle/issues/--)
 
 ====================================
 
@@ -42,7 +42,7 @@
   are not introduced. That will help us to be sure in quality of Checks that belong to Google and old Sun convension
 
 
-**Prove of necessity**: [issue on github as request for ..... ](https://github.com/checkstyle/checkstyle/issues/--), [results of open survey](http://google.com)
+**Prove of necessity**: [issue on github as request for ..... ](https://github.com/checkstyle/checkstyle/issues/--)
 
 ====================================
 
@@ -69,7 +69,7 @@
 
 
 
-**Prove of necessity**: [issue on github as request for ..... ](https://github.com/checkstyle/checkstyle/issues/--), [results of open survey](http://google.com)
+**Prove of necessity**: [issue on github as request for ..... ](https://github.com/checkstyle/checkstyle/issues/--)
 
 ====================================
 
@@ -88,7 +88,7 @@
   development plan so all fixes have to be applied partly and without blocking releases.
   Fixed code should stay in clean state even development is on going in it, non fixed code shoul wait its time.
 
-**Prove of necessity**: [issue on github as request for ..... ](https://github.com/checkstyle/checkstyle/issues/--), [results of open survey](http://google.com)
+**Prove of necessity**: [issue on github as request for ..... ](https://github.com/checkstyle/checkstyle/issues/--)
 
 
 
@@ -110,7 +110,7 @@
   critical for us as ANTLR2 is not supported and far less effective)
 
 
-**Prove of necessity**: [issue on github as request for ..... ](https://github.com/checkstyle/checkstyle/issues/--), [results of open survey](http://google.com)
+**Prove of necessity**: [issue on github as request for ..... ](https://github.com/checkstyle/checkstyle/issues/--)
 
 ====================================
 
@@ -128,5 +128,5 @@
   Update http://checkstyle.sourceforge.net/sun_style.html to make it looks like http://checkstyle.sourceforge.net/google_style.html
 
 
-**Prove of necessity**: [issue on github as request for ..... ](https://github.com/checkstyle/checkstyle/issues/--), [results of open survey](http://google.com)
+**Prove of necessity**: [issue on github as request for ..... ](https://github.com/checkstyle/checkstyle/issues/--)
  
