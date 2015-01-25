@@ -338,21 +338,21 @@ UnnecessaryInstanceOfCheck	|High|
 <div style="word-wrap: break-word">UnnecessaryLongInstantiation</div>	|High|
 UnnecessaryModOne|Not planned|Is it needed?
 UnnecessaryNullCheck|N/A|	Groovy specific	
-<div style="word-wrap: break-word">UnnecessaryNullCheckBeforeInstanceOf</div>	|High|
-<div style="word-wrap: break-word">UnnecessaryObjectReferences</div>|N/A|	Groovy specific	
-<div style="word-wrap: break-word">UnnecessaryOverridingMethod</div>	|High|
-<div style="word-wrap: break-word">UnnecessaryPackageReference</div>	|High|
-<div style="word-wrap: break-word">UnnecessaryParenthesesForMethodCallWithClosure</div>|N/A|	Groovy specific	
-<div style="word-wrap: break-word">UnnecessaryPublicModifier</div>|N/A|	Groovy specific	
-<div style="word-wrap: break-word">UnnecessaryReturnKeyword</div>|N/A|	Groovy specific	
-<div style="word-wrap: break-word">UnnecessarySafeNavigationOperator</div>|N/A|	Groovy specific	
+UnnecessaryNullCheck BeforeInstanceOf	|High|
+UnnecessaryObjectReferences|N/A|	Groovy specific	
+UnnecessaryOverridingMethod	|High|
+UnnecessaryPackageReference	|High|
+UnnecessaryParenthesesFor MethodCallWithClosure</div>|N/A|	Groovy specific	
+UnnecessaryPublicModifier|N/A|	Groovy specific	
+UnnecessaryReturnKeyword|N/A|	Groovy specific	
+UnnecessarySafeNavigationOperator|N/A|	Groovy specific	
 UnnecessarySelfAssignment	|High|
 UnnecessarySemicolon|N/A|	Groovy specific	
-<div style="word-wrap: break-word">UnnecessaryStringInstantiation</div>	|High|
+UnnecessaryStringInstantiation	|High|
 Unnecessary Substring|N/A|	Groovy specific	
-<div style="word-wrap: break-word">UnnecessaryTernaryExpression</div>	|High|
+UnnecessaryTernaryExpression	|High|
 UnnecessaryToString	|High|
-<div style="word-wrap: break-word">UnnecessaryTransientModifier</div>	|High|
+UnnecessaryTransientModifier	|High|
 
 CodeNark **Unused**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
 ---|---|---
