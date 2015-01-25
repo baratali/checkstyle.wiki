@@ -155,7 +155,7 @@ BracesFor IfElse|LeftCurly,<br> RightCurly|
 BracesFor Method|LeftCurly,<br> RightCurly|
 BracesFor TryCatchFinally|LeftCurly,<br> RightCurly|
 ClassJavadoc|JavaDoc\*|
-<div style="word-wrap: break-word">ClosureStatementOnOpeningLine OfMultipleLineClosure</div>|All indentation checks?|
+ClosureStatementOnOpeningLine&#8203;OfMultipleLineClosure|All indentation checks?|
 ConsecutiveBlankLines|Medium|[EmptyLineSeparator](http://checkstyle.sourceforge.net/config_whitespace.html#EmptyLineSeparator)
 FileEndsWithoutNewline|NewlineAtEndOfFile|
 LineLength|LineLength|
