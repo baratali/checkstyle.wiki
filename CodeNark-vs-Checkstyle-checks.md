@@ -231,7 +231,7 @@ LoggingSwallowsStacktrace	|High|consider sevntu issue 286
 MultipleLoggers	|High|
 PrintStackTrace	|High|
 Println	|N/A|Groovy specific	
-SystemErrPrint	|High|http://roman-ivanov.blogspot.com/ 2013/10/checkstyle-check-to-detect.html
+SystemErrPrint	|High|[check to detect](http://roman-ivanov.blogspot.com/ 2013/10/checkstyle-check-to-detect.html)
 SystemOutPrint	|High|
 **Naming**| |
 AbstractClassName|AbstractClassName?|
