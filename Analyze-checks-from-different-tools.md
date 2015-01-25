@@ -7,8 +7,7 @@ Feel fre to modify it or create document that compares Checkstyle checks with ot
 CodeNark rules http://codenarc.sourceforge.net/codenarc-rule-index.html <br>
 Checkstyle rules http://checkstyle.sourceforge.net/checks.html
 
-
-CodeNark|CheckStyle check <br> or implementation <br> priotiry|Comments
+CodeNark|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
 ---|---|---
 **Basic** |  | |
 AssertWithinFinallyBlock  | Low |Is it needed? Do we use assert in PROD code?  
@@ -87,20 +86,20 @@ VolatileArrayField	|High|
 VolatileLongOrDoubleField	|High|
 WaitOutsideOfWhileLoop	|High|
 **Convention** | |		
-ConfusingTernary	|High|
+ConfusingTernary	|High|Exists in sevntu
 CouldBeElvis	|N/A|Groovy specific
-HashtableIsObsolete	|High|
+HashtableIsObsolete	|High|I think IllegalType could do that
 IfStatementCouldBeTernary	|High|
-InvertedIfElse	|High|
+InvertedIfElse	|High|Exists in sevntu
 LongLiteralWithLowerCaseL|UpperEll|
 NoDef	|N/A|Groovy specific
-ParameterReassignment	|High|
+ParameterReassignment	|High|I do believe we have it, need to recheck
 TernaryCouldBeElvis|N/A|Groovy specific
-VectorIsObsolete	|High|
+VectorIsObsolete	|High|that could be done by IllegalImport , but I think we needto have checkthat forbid usage of type at all
 **Design** | |
 AbstractClassWithPublicConstructor	|High| 	Oposit to MissingCtor
 AbstractClassWithoutAbstractMethod	|High|
-BooleanMethodReturnsNull	|High|
+BooleanMethodReturnsNull	|High|Exists in sevntu
 BuilderMethodWithSideEffects	|High|
 CloneableWithoutClone	|High|
 CloseWithoutCloseable	|High|
@@ -113,11 +112,11 @@ Instanceof	|High|
 LocaleSetDefault	|High|
 PrivateFieldCouldBeFinal	|FinalLocalVariable|
 PublicInstanceField	|VisibilityModifier|
-ReturnsNullInsteadOfEmptyArray	|High|
-ReturnsNullInsteadOfEmptyCollection	|High|
+ReturnsNullInsteadOfEmptyArray	|High|Exists in sevntu
+ReturnsNullInsteadOfEmptyCollection	|High|Exists in sevntu
 SimpleDateFormatMissingLocale	|High|
 StatelessSingleton	|High|
-ToStringReturnsNull	|High|
+ToStringReturnsNull	|High|:), that is weird, wecan not predict all stupitity of human
 **Dry**| |
 DuplicateListLiteral	|N/A|Groovy specific	
 DuplicateMapLiteral	|N/A|Groovy specific	
@@ -141,7 +140,7 @@ ExceptionExtendsError	|High|
 ExceptionExtendsThrowable	|High|
 ExceptionNotThrown	|High|
 MissingNewInThrowStatement|N/A|	Groovy specific	
-ReturnNullFromCatchBlock	|High|
+ReturnNullFromCatchBlock	|High|that is questionalble , as it shouldbe covered by OneReturn check
 SwallowThreadDeath|Not planned|	Strange rule	
 ThrowError|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
 ThrowException|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
@@ -157,7 +156,7 @@ BracesForMethod|LeftCurly, RightCurly|
 BracesForTryCatchFinally|LeftCurly, RightCurly|
 ClassJavadoc|JavaDoc\*|
 ClosureStatementOnOpeningLineOfMultipleLineClosure|All indentation checks?|
-ConsecutiveBlankLines|Medium|
+ConsecutiveBlankLines|Medium|http://checkstyle.sourceforge.net/config_whitespace.html#EmptyLineSeparator
 FileEndsWithoutNewline|NewlineAtEndOfFile|
 LineLength|LineLength|
 MissingBlankLineAfterImports|EmptyLineSeparator|
@@ -182,7 +181,7 @@ IllegalClassMember| Medium|
 IllegalClassReference|High|
 IllegalPackageReference|High|
 IllegalRegex	|Low|
-IllegalString|Low|
+IllegalString|Low|We have regExp Checks
 IllegalSubclass|Low|
 RequiredRegex|Low|
 RequiredString|Low|
@@ -196,12 +195,12 @@ NoWildcardImports|AvoidStarImport|
 UnnecessaryGroovyImport|N/A|Groovy specific	
 UnusedImport|UnusedImports|
 **Jdbc**| |
-DirectConnectionManagement|Medium|
+DirectConnectionManagement|Medium|I am not in favor of specific rules, but we could think about illegalMethodCall, and it will skip alot of cases where type is created in one file and getConneciton is called from another file
 JdbcConnectionReference|N/A|Groovy specific	
 JdbcResultSetReference|N/A|	Groovy specific	
 JdbcStatementReference|N/A|	Groovy specific	
 **Junit**| |
-ChainedTest	|High|
+ChainedTest	|High|I have never though abuot that group, as I mostly suppress Checks in Test area, as Tests are hacks and most Checks doe snot work in test classes. But we could think about some useful
 CoupledTestCase	|High|
 JUnitAssertAlwaysFails	|High|
 JUnitAssertAlwaysSucceeds	|High|
@@ -225,14 +224,14 @@ UseAssertNullInsteadOfAssertEquals	|High|
 UseAssertSameInsteadOfAssertTrue	|High|
 UseAssertTrueInsteadOfAssertEquals	|High|
 UseAssertTrueInsteadOfNegation	|High|
-**Logging**| |
+**Logging**| |that is good group of checks 
 LoggerForDifferentClass	|High|
 LoggerWithWrongModifiers	|High|
-LoggingSwallowsStacktrace	|High|
+LoggingSwallowsStacktrace	|High|consider  - https://github.com/sevntu-checkstyle/sevntu.checkstyle/issues/286
 MultipleLoggers	|High|
 PrintStackTrace	|High|
 Println	|N/A|Groovy specific	
-SystemErrPrint	|High|
+SystemErrPrint	|High|http://roman-ivanov.blogspot.com/2013/10/checkstyle-check-to-detect.html
 SystemOutPrint	|High|
 **Naming**| |
 AbstractClassName|AbstractClassName?|
@@ -286,13 +285,13 @@ UnnecessaryCast	|High|
 UnnecessaryCatchBlock|Not planned|Is it really needed?
 UnnecessaryCollectCall|N/A|Groovy specific	
 UnnecessaryCollectionCall|Not planned|	Is it really needed?
-UnnecessaryConstructor	|High|
+UnnecessaryConstructor	|High|Sevntu
 UnnecessaryDefInFieldDeclaration|N/A|	Groovy specific	
 UnnecessaryDefInMethodDeclaration|N/A|	Groovy specific	
 UnnecessaryDefInVariableDeclaration|N/A| Groovy specific	
 UnnecessaryDotClass|N/A|Groovy specific	
 UnnecessaryDoubleInstantiation	|High|
-UnnecessaryElseStatement	|High|
+UnnecessaryElseStatement	|High|that refacrtoring is weird, as it should keep and return as last statement and keep IF-ELSE
 UnnecessaryFinalOnPrivateMethod	|High|
 UnnecessaryFloatInstantiation	|High|
 UnnecessaryGString|N/A|	Groovy specific	
@@ -327,4 +326,3 @@ UnusedPrivateField	|High|
 UnusedPrivateMethod	|High|
 UnusedPrivateMethodParameter	|High|
 UnusedVariable	|High|
-
