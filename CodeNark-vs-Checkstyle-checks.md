@@ -164,11 +164,11 @@ ThrowThrowable|IllegalCatch|Can be defined by IllegalCatch. Need to describe con
 CodeNark **Formatting**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
 ---|---|---
 BlankLineBeforePackage	|EmptyLineSeparator|
-BracesForClass	|LeftCurly,<br> RightCurly|
-BracesFor ForLoop|LeftCurly,<br> RightCurly|
-BracesFor IfElse|LeftCurly,<br> RightCurly|
-BracesFor Method|LeftCurly,<br> RightCurly|
-BracesFor TryCatchFinally|LeftCurly,<br> RightCurly|
+BracesForClass	|LeftCurly, RightCurly|
+BracesFor ForLoop|LeftCurly, RightCurly|
+BracesFor IfElse|LeftCurly, RightCurly|
+BracesFor Method|LeftCurly,RightCurly|
+BracesFor TryCatchFinally|LeftCurly, RightCurly|
 ClassJavadoc|JavaDoc\*|
 ClosureStatementOnOpeningLine&#8203;OfMultipleLineClosure|All indentation checks?|
 ConsecutiveBlankLines|Medium|[EmptyLineSeparator](http://checkstyle.sourceforge.net/config_whitespace.html#EmptyLineSeparator)
@@ -310,10 +310,10 @@ CodeNark **Unnecessary**|CheckStyle <br> check or <br> implementation <br> priot
 AddEmptyString	|N/A|It's OK in Java
 ConsecutiveLiteralAppends|N/A|It's OK in Java
 ConsecutiveStringConcatenation|N/A|It's OK in Java
-UnnecessaryBigDecimalInstantiation>|N/A|	Groovy specific	
+UnnecessaryBigDecimalInstantiation|N/A|	Groovy specific	
 UnnecessaryBigIntegerInstantiation|N/A|	Groovy specific	
 UnnecessaryBooleanExpression|Medium|Need to extend SimplifyBooleanExpression
-UnnecessaryBooleanInstantiation>	|High|
+UnnecessaryBooleanInstantiation	|High|
 UnnecessaryCallForLastElement|N/A|	Groovy specific	
 UnnecessaryCallToSubstring	|Medium|
 UnnecessaryCast	|High|
