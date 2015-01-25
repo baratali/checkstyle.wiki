@@ -28,7 +28,7 @@ DoubleNegative	|Not planned|
 DuplicateCaseStatement	|N/A| Controlled by compiler
 DuplicateMapKey	|N/A| Controlled by compiler
 DuplicateSetValue|N/A|Groovy specific
-EmptyCatchBlock	|High|We have issue on that in Checkstyle project, will be done soon for cover Google;s style
+EmptyCatchBlock	|High|We have issue on that in Checkstyle project, will be done soon for cover Google's style
 EmptyClass	|Not planned|Strange rule
 EmptyElseBlock	|High|Basing on EmptyStatement?
 EmptyFinallyBlock|High|Basing on EmptyStatement?
@@ -43,16 +43,16 @@ EmptyTryBlock|High|Basing on EmptyStatement?
 EmptyWhileStatement|High|Basing on EmptyStatement?
 EqualsAndHashCode|EqualsHashCode|
 EqualsOverloaded	|High|
-ExplicitGarbage Collection	|High|
-ForLoopShouldBe WhileLoop	|High|
-HardCodedWindows FileSeparator	|High|
-HardCodedWindows RootDirectory	|Medium|
+ExplicitGarbageCollection	|High|
+ForLoopShouldBeWhileLoop	|High|
+HardCodedWindowsFileSeparator	|High|
+HardCodedWindowsRootDirectory	|Medium|
 IntegerGetInteger	|High|
-MultipleUnary Operators	|Not planned|Is it needed?
-RandomDouble CoercedToZero	|High|
+MultipleUnaryOperators	|Not planned|Is it needed?
+RandomDoubleCoercedToZero	|High|
 RemoveAllOnSelf	|High|
-ReturnFrom FinallyBlock	|High|Exists in sevntu
-ThrowException FromFinallyBlock	|High|
+ReturnFromFinallyBlock	|High|Exists in sevntu
+ThrowExceptionFromFinallyBlock	|High|
 **Braces**| |
 ElseBlockBraces	|LeftCurly	|
 ForStatementBraces	|LeftCurly	|
@@ -60,126 +60,126 @@ IfStatementBraces	|LeftCurly	|
 WhileStatementBraces	|LeftCurly	|
 **Concurrency**| |
 BusyWait	|High|
-DoubleChecked Locking	|High|
-Inconsistent PropertyLocking	|High|
-Inconsistent PropertySynchronization	|High|
+DoubleCheckedLocking	|High|
+InconsistentPropertyLocking	|High|
+<div style="word-wrap: break-word">InconsistentPropertySynchronization</div>	|High|
 NestedSynchronization	|High|
-StaticCalendar Field	|High|
+StaticCalendarField	|High|
 StaticConnection	|High|
-StaticDate FormatField	|High|
+StaticDateFormatField	|High|
 StaticMatcherField	|High|
-StaticSimple DateFormatField	|High|
+<div style="word-wrap: break-word">StaticSimpleDateFormatField</div>	|High|
 SynchronizedMethod	|High|
-SynchronizedOn BoxedPrimitive	|High|
-SynchronizedOn GetClass	|High|
-SynchronizedOn ReentrantLock	|High|
-SynchronizedOn String	|High|
-SynchronizedOn This	|High|
-SynchronizedRead ObjectMethod	|High|
-SystemRun FinalizersOnExit	|High|
-ThisReference EscapesConstructor	|High|
+<div style="word-wrap: break-word">SynchronizedOnBoxedPrimitive</div>	|High|
+<div style="word-wrap: break-word">SynchronizedOnGetClass</div>	|High|
+<div style="word-wrap: break-word">SynchronizedOnReentrantLock</div>	|High|
+SynchronizedOnString	|High|
+SynchronizedOnThis	|High|
+<div style="word-wrap: break-word">SynchronizedReadObjectMethod</div>	|High|
+SystemRunFinalizersOnExit	|High|
+<div style="word-wrap: break-word">ThisReferenceEscapesConstructor</div>	|High|
 ThreadGroup	|High|
-ThreadLocal NotStaticFinal	|High|
+ThreadLocalNotStaticFinal	|High|
 ThreadYield	|High|
 UseOfNotifyMethod	|High|
-VolatileArray Field	|High|
-VolatileLongOr DoubleField	|High|
-WaitOutsideOf WhileLoop	|High|
+VolatileArrayField	|High|
+VolatileLongOrDoubleField	|High|
+WaitOutsideOfWhileLoop	|High|
 **Convention** | |		
 ConfusingTernary	|High|Exists in sevntu
 CouldBeElvis	|N/A|Groovy specific
-HashtableIs Obsolete	|High|I think IllegalType could do that
-IfStatement CouldBeTernary	|High|
+HashtableIsObsolete	|High|I think IllegalType could do that
+<div style="word-wrap: break-word">IfStatementCouldBeTernary</div>	|High|
 InvertedIfElse	|High|Exists in sevntu
-LongLiteralWith LowerCaseL|UpperEll|
+<div style="word-wrap: break-word">LongLiteralWithLowerCaseL</div>|UpperEll|
 NoDef	|N/A|Groovy specific
-Parameter Reassignment	|High|I do believe we have it, need to recheck
-TernaryCould BeElvis|N/A|Groovy specific
+ParameterReassignment	|High|I do believe we have it, need to recheck
+TernaryCouldBeElvis|N/A|Groovy specific
 VectorIsObsolete|High|that could be done by IllegalImport , but I think we needto have checkthat forbid usage of type at all
 **Design** | |
-AbstractClass WithPublicConstructor	|High| 	Oposit to MissingCtor
-AbstractClass WithoutAbstractMethod	|High|
-BooleanMethod ReturnsNull	|High|Exists in sevntu
-BuilderMethod WithSideEffects	|High|
-CloneableWithout Clone	|High|
-CloseWithout Closeable	|High|
-CompareToWithout Comparable	|High|
-ConstantsOnly Interface	|InterfaceIsType|
-EmptyMethodIn AbstractClass	|High|
-FinalClassWith ProtectedMember	|High|
-Implementation AsType	|IllegalType|
+<div style="word-wrap: break-word">AbstractClassWithPublicConstructor</div>	|High| 	Oposit to MissingCtor
+<div style="word-wrap: break-word">AbstractClassWithoutAbstractMethod</div>	|High|
+<div style="word-wrap: break-word">BooleanMethodReturnsNull</div>	|High|Exists in sevntu
+<div style="word-wrap: break-word">BuilderMethodWithSideEffects</div>	|High|
+CloneableWithoutClone	|High|
+CloseWithoutCloseable	|High|
+<div style="word-wrap: break-word">CompareToWithoutComparable</div>	|High|
+ConstantsOnlyInterface	|InterfaceIsType|
+EmptyMethodInAbstractClass	|High|
+<div style="word-wrap: break-word">FinalClassWithProtectedMember</div>	|High|
+ImplementationAsType	|IllegalType|
 Instanceof	|High|
-LocaleSet Default	|High|
-PrivateField CouldBeFinal	|FinalLocalVariable|
-PublicInstance Field	|VisibilityModifier|
-ReturnsNull InsteadOfEmptyArray	|High|Exists in sevntu
-ReturnsNull InsteadOfEmptyCollection	|High|Exists in sevntu
-SimpleDateFormat MissingLocale	|High|
-Stateless Singleton	|High|
-ToStringReturns Null	|High|:), that is weird, wecan not predict all stupitity of human
+LocaleSetDefault	|High|
+PrivateFieldCouldBeFinal	|FinalLocalVariable|
+PublicInstanceField	|VisibilityModifier|
+<div style="word-wrap: break-word">ReturnsNullInsteadOfEmptyArray</div>	|High|Exists in sevntu
+<div style="word-wrap: break-word">ReturnsNullInsteadOfEmptyCollection</div>	|High|Exists in sevntu
+<div style="word-wrap: break-word">SimpleDateFormatMissingLocale</div>	|High|
+StatelessSingleton	|High|
+ToStringReturnsNull	|High|:), that is weird, wecan not predict all stupitity of human
 **Dry**| |
-DuplicateList Literal	|N/A|Groovy specific	
-DuplicateMap Literal	|N/A|Groovy specific	
-DuplicateNumber Literal	|MagicNumber|
-DuplicateString Literal	|High|
+DuplicateListLiteral	|N/A|Groovy specific	
+DuplicateMapLiteral	|N/A|Groovy specific	
+DuplicateNumberLiteral	|MagicNumber|
+DuplicateStringLiteral	|High|
 **Enhanced** | |
-CloneWithout Cloneable	|High|
-JUnitAssertEquals ConstantActualValue	|High|
-UnsafeImplementation AsMap |N/A|	Groovy specific	
+CloneWithoutCloneable	|High|
+<div style="word-wrap: break-word">JUnitAssertEqualsConstantActualValue</div>	|High|
+UnsafeImplementationAsMap |N/A|	Groovy specific	
 **Exceptions** | |		
-CatchArrayIndexOut OfBoundsException|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
+<div style="word-wrap: break-word">CatchArrayIndexOutOfBoundsException</div>|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
 CatchError|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
 CatchException|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
-CatchIllegal MonitorState Exception|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
-CatchIndexOut OfBoundsException|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
-CatchNullPointer Exception|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
-CatchRuntime Exception|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
+<div style="word-wrap: break-word">CatchIllegalMonitorStateException</div>|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
+<div style="word-wrap: break-word">CatchIndexOutOfBoundsException</div>|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
+<div style="word-wrap: break-word">CatchNullPointerException</div>|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
+CatchRuntimeException|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
 CatchThrowable|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
-ConfusingClass NamedException	|High|
-ExceptionExtends Error	|High|
-ExceptionExtends Throwable	|High|
+<div style="word-wrap: break-word">ConfusingClassNamedException</div>	|High|
+ExceptionExtendsError	|High|
+ExceptionExtendsThrowable	|High|
 ExceptionNotThrown	|High|
-MissingNewInThrow Statement|N/A|	Groovy specific	
-ReturnNullFrom CatchBlock	|High|that is questionalble , as it shouldbe covered by OneReturn check
+<div style="word-wrap: break-word">MissingNewInThrowStatement</div>|N/A|	Groovy specific	
+ReturnNullFromCatchBlock	|High|that is questionalble , as it shouldbe covered by OneReturn check
 SwallowThreadDeath|Not planned|	Strange rule	
 ThrowError|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
 ThrowException|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
-ThrowNull PointerException|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
-ThrowRuntime Exception|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
+<div style="word-wrap: break-word">ThrowNullPointerException</div>|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
+ThrowRuntimeException|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
 ThrowThrowable|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
 **Formatting** | |
-BlankLine BeforePackage	|EmptyLineSeparator|
-BracesForClass	|LeftCurly, RightCurly|
-BracesFor ForLoop|LeftCurly, RightCurly|
-BracesFor IfElse|LeftCurly, RightCurly|
-BracesFor Method|LeftCurly, RightCurly|
-BracesFor TryCatchFinally|LeftCurly, RightCurly|
+<div style="word-wrap: break-word">BlankLineBeforePackage</div>	|EmptyLineSeparator|
+BracesForClass	|LeftCurly,<br> RightCurly|
+BracesFor ForLoop|LeftCurly,<br> RightCurly|
+BracesFor IfElse|LeftCurly,<br> RightCurly|
+BracesFor Method|LeftCurly,<br> RightCurly|
+BracesFor TryCatchFinally|LeftCurly,<br> RightCurly|
 ClassJavadoc|JavaDoc\*|
-ClosureStatement OnOpeningLineOf MultipleLineClosure|All indentation checks?|
-Consecutive BlankLines|Medium|http://checkstyle.sourceforge.net/ config_whitespace.html#EmptyLineSeparator
-FileEnds WithoutNewline|NewlineAtEndOfFile|
+<div style="word-wrap: break-word">ClosureStatementOnOpeningLineOfMultipleLineClosure</br>|All indentation checks?|
+ConsecutiveBlankLines|Medium|[EmptyLineSeparator](http://checkstyle.sourceforge.net/config_whitespace.html#EmptyLineSeparator)
+FileEndsWithoutNewline|NewlineAtEndOfFile|
 LineLength|LineLength|
-MissingBlank LineAfterImports|EmptyLineSeparator|
-MissingBlank LineAfterPackage|EmptyLineSeparator|
+<div style="word-wrap: break-word">MissingBlankLineAfterImports</div>|EmptyLineSeparator|
+<div style="word-wrap: break-word">MissingBlankLineAfterPackage</div>|EmptyLineSeparator|
 SpaceAfterCatch|\*Whitespace\*|
-SpaceAfter ClosingBrace|\*Whitespace\*|
-SpaceAfter Comma|\*Whitespace\*|
+SpaceAfterClosingBrace|\*Whitespace\*|
+SpaceAfterComma|\*Whitespace\*|
 SpaceAfterFor|\*Whitespace\*|
 SpaceAfterIf|\*Whitespace\*|
-SpaceAfter OpeningBrace|\*Whitespace\*|
-SpaceAfter Semicolon|\*Whitespace\*|
-SpaceAfter Switch|\*Whitespace\*|
+SpaceAfterOpeningBrace|\*Whitespace\*|
+SpaceAfterSemicolon|\*Whitespace\*|
+SpaceAfterSwitch|\*Whitespace\*|
 SpaceAfterWhile|\*Whitespace\*|
-SpaceAround ClosureArrow|\*Whitespace\*|
-SpaceAround MapEntryColon|\*Whitespace\*|
-SpaceAround Operator|\*Whitespace\*|
-SpaceBefore ClosingBrace|\*Whitespace\*|
-SpaceBefore OpeningBrace|\*Whitespace\*|
+SpaceAroundClosureArrow|\*Whitespace\*|
+SpaceAroundMapEntryColon|\*Whitespace\*|
+SpaceAroundOperator|\*Whitespace\*|
+SpaceBeforeClosingBrace|\*Whitespace\*|
+SpaceBeforeOpeningBrace|\*Whitespace\*|
 TrailingWhitespace|\*Whitespace\*|
 **Generic**	| |
 IllegalClassMember| Medium|
 IllegalClassReference|High|
-IllegalPackage Reference|High|
+IllegalPackageReference|High|
 IllegalRegex	|Low|
 IllegalString|Low|We have regExp Checks
 IllegalSubclass|Low|
@@ -188,46 +188,46 @@ RequiredString|Low|
 StatelessClass|Low|
 **Imports** | |
 DuplicateImport	|RedundantImport|
-ImportFrom SamePackage|RedundantImport|
-ImportFrom SunPackages|RedundantImport|
-Misordered StaticImports|ImportOrder|
-NoWildcard Imports|AvoidStarImport|
-Unnecessary GroovyImport|N/A|Groovy specific	
+ImportFromSamePackage|RedundantImport|
+ImportFromSunPackages|RedundantImport|
+MisorderedStaticImports|ImportOrder|
+NoWildcardImports|AvoidStarImport|
+UnnecessaryGroovyImport|N/A|Groovy specific	
 UnusedImport|UnusedImports|
 **Jdbc**| |
-DirectConnection Management|Medium|I am not in favor of specific rules, but we could think about illegalMethodCall, and it will skip alot of cases where type is created in one file and getConneciton is called from another file
-JdbcConnection Reference|N/A|Groovy specific	
-JdbcResultSet Reference|N/A|	Groovy specific	
-JdbcStatement Reference|N/A|	Groovy specific	
+DirectConnectionManagement|Medium|I am not in favor of specific rules, but we could think about illegalMethodCall, and it will skip alot of cases where type is created in one file and getConneciton is called from another file
+JdbcConnectionReference|N/A|Groovy specific	
+JdbcResultSetReference|N/A|	Groovy specific	
+JdbcStatementReference|N/A|	Groovy specific	
 **Junit**| |
 ChainedTest	|High|I have never though abuot that group, as I mostly suppress Checks in Test area, as Tests are hacks and most Checks doe snot work in test classes. But we could think about some useful
-CoupledTest Case	|High|
-JUnitAssert AlwaysFails	|High|
-JUnitAssert AlwaysSucceeds	|High|
-JUnitFail WithoutMessage	|High|
-JUnitLost Test	|High|
-JUnitPublic Field	|High|
-JUnitPublic NonTestMethod	|High|
-JUnitPublic Property	|High|
-JUnitSetUp CallsSuper	|High|
-JUnitStyle Assertions	|High|
-JUnitTear DownCallsSuper	|High|
-JUnitTest MethodWithoutAssert	|High|
-JUnitUnnecessary SetUp	|High|
-JUnitUnnecessary TearDown	|High|
-JUnitUnnecessary ThrowsException	|High|
-SpockIgnoreRest Used|N/A|Groovy specific	
+CoupledTestCase	|High|
+JUnitAssertAlwaysFails	|High|
+JUnitAssertAlwaysSucceeds	|High|
+JUnitFailWithoutMessage	|High|
+JUnitLostTest	|High|
+JUnitPublicField	|High|
+<div style="word-wrap: break-word">JUnitPublicNonTestMethod</div>	|High|
+JUnitPublicProperty	|High|
+JUnitSetUpCallsSuper	|High|
+JUnitStyleAssertions	|High|
+JUnitTearDownCallsSuper	|High|
+<div style="word-wrap: break-word">JUnitTestMethodWithoutAssert</div>	|High|
+JUnitUnnecessarySetUp	|High|
+JUnitUnnecessaryTearDown	|High|
+<div style="word-wrap: break-word">JUnitUnnecessaryThrowsException</div>	|High|
+SpockIgnoreRestUsed|N/A|Groovy specific	
 UnnecessaryFail	|High|
-UseAssertEquals InsteadOfAssertTrue	|High|
-UseAssertFalse InsteadOfNegation	|High|
-UseAssertNull InsteadOfAssertEquals	|High|
-UseAssertSame InsteadOfAssertTrue	|High|
-UseAssertTrue InsteadOfAssertEquals	|High|
-UseAssertTrue InsteadOfNegation	|High|
+<div style="word-wrap: break-word">UseAssertEqualsInsteadOfAssertTrue</div>	|High|
+<div style="word-wrap: break-word">UseAssertFalseInsteadOfNegation</div>	|High|
+<div style="word-wrap: break-word">UseAssertNullInsteadOfAssertEquals</div>	|High|
+<div style="word-wrap: break-word">UseAssertSameInsteadOfAssertTrue</div>	|High|
+<div style="word-wrap: break-word">UseAssertTrueInsteadOfAssertEquals</div>	|High|
+<div style="word-wrap: break-word">UseAssertTrueInsteadOfNegation</div>	|High|
 **Logging**| |that is good group of checks 
-LoggerFor DifferentClass	|High|
-LoggerWith WrongModifiers	|High|
-LoggingSwallows Stacktrace	|High|consider sevntu issue 286
+LoggerForDifferentClass	|High|
+LoggerWithWrongModifiers	|High|
+LoggingSwallowsStacktrace	|High|consider sevntu issue 286
 MultipleLoggers	|High|
 PrintStackTrace	|High|
 Println	|N/A|Groovy specific	
@@ -236,93 +236,93 @@ SystemOutPrint	|High|
 **Naming**| |
 AbstractClassName|AbstractClassName?|
 ClassName|TypeName|
-ClassNameSame AsFilename|OuterTypeFilename|
+ClassNameSameAsFilename|OuterTypeFilename|
 ConfusingMethodName	|High|
 FactoryMethodName	|High|
 FieldName|MemberName|
 InterfaceName	|TypeName|
 MethodName	|MethodName|
-ObjectOverride MisspelledMethod Name|Low|Do we need it? We have EqualsHashCode that partially resolves the issue
+<div style="word-wrap: break-word">ObjectOverrideMisspelledMethodName</div>|Low|Do we need it? We have EqualsHashCode that partially resolves the issue
 PackageName	|EqualsHashCode|
-PackageName MatchesFilePath	|PackageDeclaration|
+PackageNameMatchesFilePath	|PackageDeclaration|
 ParameterName	|ParameterName|
 PropertyName	|MemberName|
 VariableName	|	LocalVariableName|
 **Security**| |	
-FileCreate TempFile	|High|
+FileCreateTempFile	|High|
 InsecureRandom	|High|
-JavaIoPackage Access	|High|
-NonFinalPublic Field	|High|
-NonFinalSubclass OfSensitiveInterface	|High|
+JavaIoPackageAccess	|High|
+NonFinalPublicField	|High|
+<div style="word-wrap: break-word">NonFinalSubclassOfSensitiveInterface</div>	|High|
 ObjectFinalize	|High|
-PublicFinalize Method	|High|
+PublicFinalizeMethod	|High|
 SystemExit	|High|
-UnsafeArray Declaration	|High|
+UnsafeArrayDeclaration	|High|
 **Serialization**	| |	
-EnumCustom SerializationIgnored	|High|
-SerialPersistent Fields	|High|
+<div style="word-wrap: break-word">EnumCustomSerializationIgnored</div>	|High|
+<div style="word-wrap: break-word">SerialPersistentFields</div>	|High|
 SerialVersionUID	|High|
-SerializableClass MustDefineSerial VersionUID	|High|
+<div style="word-wrap: break-word">SerializableClassMustDefineSerialVersionUID</div>	|High|
 **Size**	| |	
 AbcMetric |N/A|(Requires the GMetrics jar)	DEPRECATED	
 ClassSize|Similar to FileLength|
 CrapMetric|Low| (Requires the GMetrics jar and a Cobertura coverage file)	Hard to implement	
-Cyclomatic Complexity|Low| (Requires the GMetrics jar)	Hard to implement	
+CyclomaticComplexity|Low| (Requires the GMetrics jar)	Hard to implement	
 MethodCount|MethodCount|
 MethodSize|MethodLength|
 NestedBlock Depth|Nested\*|
 **Unnecessary**| |
 AddEmptyString	|N/A|It's OK in Java
-Consecutive LiteralAppends|N/A|It's OK in Java
-Consecutive StringConcatenation|N/A|It's OK in Java
-Unnecessary BigDecimalInstantiation|N/A|	Groovy specific	
-Unnecessary BigIntegerInstantiation|N/A|	Groovy specific	
-Unnecessary BooleanExpression|Medium|Need to extend SimplifyBooleanExpression
-Unnecessary BooleanInstantiation	|High|
-Unnecessary CallForLastElement|N/A|	Groovy specific	
-Unnecessary CallToSubstring	|Medium|
-Unnecessary Cast	|High|
-Unnecessary CatchBlock|Not planned|Is it really needed?
-Unnecessary CollectCall|N/A|Groovy specific	
-Unnecessary CollectionCall|Not planned|	Is it really needed?
-Unnecessary Constructor	|High|Sevntu
-UnnecessaryDef InFieldDeclaration|N/A|	Groovy specific	
-UnnecessaryDef InMethodDeclaration|N/A|	Groovy specific	
-UnnecessaryDef InVariableDeclaration|N/A| Groovy specific	
-UnnecessaryDot Class|N/A|Groovy specific	
-UnnecessaryDouble Instantiation	|High|
-UnnecessaryElse Statement	|High|that refacrtoring is weird, as it should keep and return as last statement and keep IF-ELSE
-UnnecessaryFinal OnPrivateMethod	|High|
-UnnecessaryFloat Instantiation	|High|
-Unnecessary GString|N/A|	Groovy specific	
-Unnecessary Getter|N/A|	Groovy specific	
-Unnecessary IfStatement	|High|
-Unnecessary InstanceOfCheck	|High|
-Unnecessary InstantiationTo GetClass	|High|
-Unnecessary IntegerInstantiation	|High|
-Unnecessary LongInstantiation	|High|
-Unnecessary ModOne|Not planned|Is it needed?
-Unnecessary NullCheck|N/A|	Groovy specific	
-Unnecessary NullCheckBeforeInstanceOf	|High|
-Unnecessary ObjectReferences|N/A|	Groovy specific	
-Unnecessary OverridingMethod	|High|
-Unnecessary PackageReference	|High|
-Unnecessary ParenthesesFor MethodCallWithClosure|N/A|	Groovy specific	
-Unnecessary PublicModifier|N/A|	Groovy specific	
-Unnecessary ReturnKeyword|N/A|	Groovy specific	
-UnnecessarySafe NavigationOperator|N/A|	Groovy specific	
-UnnecessarySelf Assignment	|High|
-Unnecessary Semicolon|N/A|	Groovy specific	
-UnnecessaryString Instantiation	|High|
+<div style="word-wrap: break-word">ConsecutiveLiteralAppends</div>|N/A|It's OK in Java
+<div style="word-wrap: break-word">ConsecutiveStringConcatenation</div>|N/A|It's OK in Java
+<div style="word-wrap: break-word">UnnecessaryBigDecimalInstantiation</div>|N/A|	Groovy specific	
+<div style="word-wrap: break-word">UnnecessaryBigIntegerInstantiation</div>|N/A|	Groovy specific	
+<div style="word-wrap: break-word">UnnecessaryBooleanExpression</div>|Medium|Need to extend SimplifyBooleanExpression
+<div style="word-wrap: break-word">UnnecessaryBooleanInstantiation</div>	|High|
+<div style="word-wrap: break-word">UnnecessaryCallForLastElement</div>|N/A|	Groovy specific	
+<div style="word-wrap: break-word">UnnecessaryCallToSubstring</div>	|Medium|
+UnnecessaryCast	|High|
+<div style="word-wrap: break-word">UnnecessaryCatchBlock</div>|Not planned|Is it really needed?
+UnnecessaryCollectCall|N/A|Groovy specific	
+<div style="word-wrap: break-word">UnnecessaryCollectionCall</div>|Not planned|	Is it really needed?
+UnnecessaryConstructor	|High|Sevntu
+<div style="word-wrap: break-word">UnnecessaryDefInFieldDeclaration</div>|N/A|	Groovy specific	
+<div style="word-wrap: break-word">UnnecessaryDefInMethodDeclaration</div>|N/A|	Groovy specific	
+<div style="word-wrap: break-word">UnnecessaryDefInVariableDeclaration</div>|N/A| Groovy specific	
+UnnecessaryDotClass|N/A|Groovy specific	
+UnnecessaryDoubleInstantiation	|High|
+UnnecessaryElseStatement	|High|that refacrtoring is weird, as it should keep and return as last statement and keep IF-ELSE
+<div style="word-wrap: break-word">UnnecessaryFinalOnPrivateMethod</div>	|High|
+UnnecessaryFloatInstantiation	|High|
+UnnecessaryGString|N/A|	Groovy specific	
+UnnecessaryGetter|N/A|	Groovy specific	
+UnnecessaryIfStatement	|High|
+UnnecessaryInstanceOfCheck	|High|
+<div style="word-wrap: break-word">UnnecessaryInstantiationToGetClass</div>	|High|
+<div style="word-wrap: break-word">UnnecessaryIntegerInstantiation</div>	|High|
+<div style="word-wrap: break-word">UnnecessaryLongInstantiation</div>	|High|
+UnnecessaryModOne|Not planned|Is it needed?
+UnnecessaryNullCheck|N/A|	Groovy specific	
+<div style="word-wrap: break-word">UnnecessaryNullCheckBeforeInstanceOf</div>	|High|
+<div style="word-wrap: break-word">UnnecessaryObjectReferences</div>|N/A|	Groovy specific	
+<div style="word-wrap: break-word">UnnecessaryOverridingMethod</div>	|High|
+<div style="word-wrap: break-word">UnnecessaryPackageReference</div>	|High|
+<div style="word-wrap: break-word">UnnecessaryParenthesesForMethodCallWithClosure</div>|N/A|	Groovy specific	
+<div style="word-wrap: break-word">UnnecessaryPublicModifier</div>|N/A|	Groovy specific	
+<div style="word-wrap: break-word">UnnecessaryReturnKeyword</div>|N/A|	Groovy specific	
+<div style="word-wrap: break-word">UnnecessarySafeNavigationOperator</div>|N/A|	Groovy specific	
+UnnecessarySelfAssignment	|High|
+UnnecessarySemicolon|N/A|	Groovy specific	
+<div style="word-wrap: break-word">UnnecessaryStringInstantiation</div>	|High|
 Unnecessary Substring|N/A|	Groovy specific	
-Unnecessary TernaryExpression	|High|
-Unnecessary ToString	|High|
-Unnecessary TransientModifier	|High|
+<div style="word-wrap: break-word">UnnecessaryTernaryExpression</div>	|High|
+UnnecessaryToString	|High|
+<div style="word-wrap: break-word">UnnecessaryTransientModifier</div>	|High|
 **Unused**| |
 UnusedArray	|High|
-UnusedMethod Parameter	|High|
+UnusedMethodParameter	|High|
 UnusedObject	|High|
-UnusedPrivate Field	|High|
-UnusedPrivate Method	|High|
-UnusedPrivate MethodParameter	|High|
+UnusedPrivateField	|High|
+UnusedPrivateMethod	|High|
+<div style="word-wrap: break-word">UnusedPrivateMethodParameter</div>	|High|
 UnusedVariable	|High|
