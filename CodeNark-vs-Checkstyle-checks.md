@@ -312,7 +312,7 @@ ConsecutiveLiteralAppends|N/A|It's OK in Java
 ConsecutiveStringConcatenation|N/A|It's OK in Java
 UnnecessaryBigDecimalInstantiation|N/A|	Groovy specific	
 UnnecessaryBigIntegerInstantiation|N/A|	Groovy specific	
-UnnecessaryBooleanExpression|Medium|Need to extend SimplifyBooleanExpression
+UnnecessaryBooleanExpression|Medium|Need to extend SimplifyBoolean Expression
 UnnecessaryBooleanInstantiation	|High|
 UnnecessaryCallForLastElement|N/A|	Groovy specific	
 UnnecessaryCallToSubstring	|Medium|
