@@ -7,9 +7,8 @@ Feel fre to modify it or create document that compares Checkstyle checks with ot
 CodeNark rules http://codenarc.sourceforge.net/codenarc-rule-index.html <br>
 Checkstyle rules http://checkstyle.sourceforge.net/checks.html
 
-CodeNark|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+CodeNark **Basic**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
 ---|---|---
-**Basic** |  | |
 AssertWithinFinallyBlock  | Low |Is it needed? Do we use assert in PROD code?  
 AssignmentInConditional	|InnerAssignment	|
 BigDecimalInstantiation	|Medium| Basing on IllegalInstantiation?
@@ -53,12 +52,16 @@ RandomDoubleCoercedToZero	|High|
 RemoveAllOnSelf	|High|
 ReturnFromFinallyBlock	|High|Exists in sevntu
 ThrowExceptionFromFinallyBlock	|High|
-**Braces**| |
+
+CodeNark **Braces**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+---|---|---
 ElseBlockBraces	|LeftCurly	|
 ForStatementBraces	|LeftCurly	|
 IfStatementBraces	|LeftCurly	|
 WhileStatementBraces	|LeftCurly	|
-**Concurrency**| |
+
+CodeNark **Concurrency**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+---|---|---
 BusyWait	|High|
 DoubleCheckedLocking	|High|
 InconsistentPropertyLocking	|High|
@@ -85,7 +88,9 @@ UseOfNotifyMethod	|High|
 VolatileArrayField	|High|
 VolatileLongOrDoubleField	|High|
 WaitOutsideOfWhileLoop	|High|
-**Convention** | |		
+
+CodeNark **Convention**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+---|---|---
 ConfusingTernary	|High|Exists in sevntu
 CouldBeElvis	|N/A|Groovy specific
 HashtableIsObsolete	|High|I think IllegalType could do that
@@ -96,7 +101,9 @@ NoDef	|N/A|Groovy specific
 ParameterReassignment	|High|I do believe we have it, need to recheck
 TernaryCouldBeElvis|N/A|Groovy specific
 VectorIsObsolete|High|that could be done by IllegalImport , but I think we needto have checkthat forbid usage of type at all
-**Design** | |
+
+CodeNark **Design**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+---|---|---
 <div style="word-wrap: break-word">AbstractClassWithPublicConstructor</div>	|High| 	Oposit to MissingCtor
 <div style="word-wrap: break-word">AbstractClassWithoutAbstractMethod</div>	|High|
 <div style="word-wrap: break-word">BooleanMethodReturnsNull</div>	|High|Exists in sevntu
@@ -117,16 +124,22 @@ PublicInstanceField	|VisibilityModifier|
 <div style="word-wrap: break-word">SimpleDateFormatMissingLocale</div>	|High|
 StatelessSingleton	|High|
 ToStringReturnsNull	|High|:), that is weird, wecan not predict all stupitity of human
-**Dry**| |
+
+CodeNark **Dry**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+---|---|---
 DuplicateListLiteral	|N/A|Groovy specific	
 DuplicateMapLiteral	|N/A|Groovy specific	
 DuplicateNumberLiteral	|MagicNumber|
 DuplicateStringLiteral	|High|
-**Enhanced** | |
+
+CodeNark **Enhanced**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+---|---|---
 CloneWithoutCloneable	|High|
 <div style="word-wrap: break-word">JUnitAssertEqualsConstantActualValue</div>	|High|
 UnsafeImplementationAsMap |N/A|	Groovy specific	
-**Exceptions** | |		
+
+CodeNark **Exceptions**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+---|---|---
 <div style="word-wrap: break-word">CatchArrayIndexOutOfBoundsException</div>|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
 CatchError|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
 CatchException|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
@@ -147,7 +160,9 @@ ThrowException|IllegalCatch|Can be defined by IllegalCatch. Need to describe con
 <div style="word-wrap: break-word">ThrowNullPointerException</div>|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
 ThrowRuntimeException|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
 ThrowThrowable|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
-**Formatting** | |
+
+CodeNark **Formatting**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+---|---|---
 <div style="word-wrap: break-word">BlankLineBeforePackage</div>	|EmptyLineSeparator|
 BracesForClass	|LeftCurly,<br> RightCurly|
 BracesFor ForLoop|LeftCurly,<br> RightCurly|
@@ -176,7 +191,9 @@ SpaceAroundOperator|\*Whitespace\*|
 SpaceBeforeClosingBrace|\*Whitespace\*|
 SpaceBeforeOpeningBrace|\*Whitespace\*|
 TrailingWhitespace|\*Whitespace\*|
-**Generic**	| |
+
+CodeNark **Generic**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+---|---|---
 IllegalClassMember| Medium|
 IllegalClassReference|High|
 IllegalPackageReference|High|
@@ -186,7 +203,9 @@ IllegalSubclass|Low|
 RequiredRegex|Low|
 RequiredString|Low|
 StatelessClass|Low|
-**Imports** | |
+
+CodeNark **Imports**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+---|---|---
 DuplicateImport	|RedundantImport|
 ImportFromSamePackage|RedundantImport|
 ImportFromSunPackages|RedundantImport|
@@ -194,12 +213,16 @@ MisorderedStaticImports|ImportOrder|
 NoWildcardImports|AvoidStarImport|
 UnnecessaryGroovyImport|N/A|Groovy specific	
 UnusedImport|UnusedImports|
-**Jdbc**| |
+
+CodeNark **Jdbc**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+---|---|---
 DirectConnectionManagement|Medium|I am not in favor of specific rules, but we could think about illegalMethodCall, and it will skip alot of cases where type is created in one file and getConneciton is called from another file
 JdbcConnectionReference|N/A|Groovy specific	
 JdbcResultSetReference|N/A|	Groovy specific	
 JdbcStatementReference|N/A|	Groovy specific	
-**Junit**| |
+
+CodeNark **Junit**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+---|---|---
 ChainedTest	|High|I have never though abuot that group, as I mostly suppress Checks in Test area, as Tests are hacks and most Checks doe snot work in test classes. But we could think about some useful
 CoupledTestCase	|High|
 JUnitAssertAlwaysFails	|High|
@@ -224,8 +247,10 @@ UnnecessaryFail	|High|
 <div style="word-wrap: break-word">UseAssertSameInsteadOfAssertTrue</div>	|High|
 <div style="word-wrap: break-word">UseAssertTrueInsteadOfAssertEquals</div>	|High|
 <div style="word-wrap: break-word">UseAssertTrueInsteadOfNegation</div>	|High|
-**Logging**| |that is good group of checks 
-LoggerForDifferentClass	|High|
+
+CodeNark **Logging**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+---|---|---
+LoggerForDifferentClass	|High|that is good group of checks 
 LoggerWithWrongModifiers	|High|
 LoggingSwallowsStacktrace	|High|consider sevntu issue 286
 MultipleLoggers	|High|
@@ -233,7 +258,9 @@ PrintStackTrace	|High|
 Println	|N/A|Groovy specific	
 SystemErrPrint	|High|[check to detect](http://roman-ivanov.blogspot.com/ 2013/10/checkstyle-check-to-detect.html)
 SystemOutPrint	|High|
-**Naming**| |
+
+CodeNark **Naming**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+---|---|---
 AbstractClassName|AbstractClassName?|
 ClassName|TypeName|
 ClassNameSameAsFilename|OuterTypeFilename|
@@ -248,7 +275,9 @@ PackageNameMatchesFilePath	|PackageDeclaration|
 ParameterName	|ParameterName|
 PropertyName	|MemberName|
 VariableName	|	LocalVariableName|
-**Security**| |	
+
+CodeNark **Security**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+---|---|---
 FileCreateTempFile	|High|
 InsecureRandom	|High|
 JavaIoPackageAccess	|High|
@@ -258,12 +287,16 @@ ObjectFinalize	|High|
 PublicFinalizeMethod	|High|
 SystemExit	|High|
 UnsafeArrayDeclaration	|High|
-**Serialization**	| |	
+
+CodeNark **Serialization**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+---|---|---
 <div style="word-wrap: break-word">EnumCustomSerializationIgnored</div>	|High|
 <div style="word-wrap: break-word">SerialPersistentFields</div>	|High|
 SerialVersionUID	|High|
 <div style="word-wrap: break-word">SerializableClassMustDefineSerialVersionUID</div>	|High|
-**Size**	| |	
+
+CodeNark **Size**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+---|---|---
 AbcMetric |N/A|(Requires the GMetrics jar)	DEPRECATED	
 ClassSize|Similar to FileLength|
 CrapMetric|Low| (Requires the GMetrics jar and a Cobertura coverage file)	Hard to implement	
@@ -271,7 +304,9 @@ CyclomaticComplexity|Low| (Requires the GMetrics jar)	Hard to implement
 MethodCount|MethodCount|
 MethodSize|MethodLength|
 NestedBlock Depth|Nested\*|
-**Unnecessary**| |
+
+CodeNark **Unnecessary**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+---|---|---
 AddEmptyString	|N/A|It's OK in Java
 <div style="word-wrap: break-word">ConsecutiveLiteralAppends</div>|N/A|It's OK in Java
 <div style="word-wrap: break-word">ConsecutiveStringConcatenation</div>|N/A|It's OK in Java
@@ -318,7 +353,9 @@ Unnecessary Substring|N/A|	Groovy specific
 <div style="word-wrap: break-word">UnnecessaryTernaryExpression</div>	|High|
 UnnecessaryToString	|High|
 <div style="word-wrap: break-word">UnnecessaryTransientModifier</div>	|High|
-**Unused**| |
+
+CodeNark **Unused**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+---|---|---
 UnusedArray	|High|
 UnusedMethodParameter	|High|
 UnusedObject	|High|
