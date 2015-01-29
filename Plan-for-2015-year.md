@@ -1,48 +1,73 @@
-### Project Name: Multi-thread Java file processing 
+### Project Name: Multi-thread mode for Java files processing 
 
 
 **Skills required**:
 - intermediate Java
 - Experience with Checkstyle development, knowledge of Checkstyle code base.
 
-**Project type**: changes in Checkstyle's Java files processing.
+**Project type**: create alternative (multi-thread) way of Java files processing.
 
-**Project goal**: propose special multi-threading mode for java file processing.
+**Project goal**: improve performance of validation by special multi-threading mode for java file processing.
 
 **Description**:
 
-- validation for big projects could take a long time (example: openjdk - 40min), LINK TO issue that requested MT
+Validation for big projects could take a long time, that could force users to not use Checkstyle during on-commit builds, or in IDEs as it could slow down IDE significantly. For example, validation for compliance to Google style Guide over Guava project takes about 3 minutes, over openjdk sources takes 2h30min .
 - analyse the whole set of rules and find candidates that are stateless
-- Use Java threads or use lightweight threads threads (parallel university)
-- do masive testing on byunch of opensource projects
+- Use standard Java threads or use lightweight threads (parallel university)
+- do extensive testing on bunch of open-source projects
 - update CI with MT mode option
+- update Rules by Annotations
+- provide detailed report of performance improvement and how to use new mode and how to design Rule implementation to be multi-thread complient
 
-**Prove of necessity**: [issue on github as request for multi threadiong](https://github.com/checkstyle/checkstyle/issues/--)
+**Prove of necessity**: [issue138](https://github.com/checkstyle/checkstyle/issues/138), [issue600](https://sourceforge.net/p/checkstyle/feature-requests/600/)
 
 ====================================
 
-### Project Name: Testing tool
+### Project Name: Suppression model 
+
+**Skills required**:
+- intermediate Java
+
+**Project type**: new feature implementation  ....
+
+**Project goal**: ease user experience with introducing Checkstyle to a project.
+
+**Description**:
+- start to use CS is a big challenge for big projects: code clean-up usually is out of general 
+  development plan so all fixes have to be applied partly and without blocking releases.
+  Fixed code should stay in clean state even development is on going in it, non fixed code shoul wait its time.
+
+**Prove of necessity**: [issue on github as request for ..... ](https://github.com/checkstyle/checkstyle/issues/--)
+
+
+
+====================================
+
+### Project Name: Regression Testing tool and Detailed HTML report generator
 
 
 **Skills required**:
-- basic Java or Shell or Groovy
-- Experience with ..... .
+- basic Java or Shell or Groovy or Scala
+- basic understanding reason of testing and presenting massive data
 
-**Project type**: testing  ....
+**Project type**: testing tool creation
 
-**Project goal**: quality and ease future extensions.
+**Project goal**: enforce quality and ease Rule set extension.
 
 **Description**:
+Part I:
+Introduction of new Rule is not that easy process as it require not only UTs and extensive testing over open-source projects.
 - due to simple API, and easy way to write validation Rules, checkstyle become more and more popular
 - There are already several projects that are extensions to Checkstyle, so a lot of Rules are waiting for 
-  being intergated to main project and be used by whole Java community
+  being integrated to main project and be used by whole Java community in main distribution package
 - we need a tool that help us to test new Rules on seeral big projects to ensure that most of cases are 
   covered and there no crashes
+Part II:
 - we need tool that will do regression testing over existing Checks, ensure that after bug fixing new problems 
   are not introduced. That will help us to be sure in quality of Checks that belong to Google and old Sun convension
 
 
-**Prove of necessity**: [issue on github as request for ..... ](https://github.com/checkstyle/checkstyle/issues/--)
+**Prove of necessity**: [issue on github as request for ..... ](https://github.com/checkstyle/checkstyle/issues/--), [mail-list](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ) 
 
 ====================================
 
@@ -50,14 +75,16 @@
 
 
 **Skills required**:
-- basic Java
+- intermediate Java
 
 **Project type**: code refactoring  ....
 
 **Project goal**: quality and proving idea that following to standards is possible.
 
 **Description**:
-- that is the main priciple of quality. 
+- that is the main principle of quality - use your tool youself. All Rules that we have should be applied to our code and proved that all bestpractices that our tool detect is possible to follow.
+- Use newly introduced rule on own code helps understand how much problems/refactoring it will introduce to others code. That helps to propose user solution for gradual code upgrade or half-automated code update to be compliant with new Rule.
+- Smb who introduce a Rule should upgrade whole Chekstyle code to follow that Rule, so author of Rule need to persuade the whole team in necessity of that update, that is definitely will result in quality of Rules as acceptance will be done few engineers.
 - resolve all valitation problems that other tools found - Findbug, PMD, Sonar.
 - Apply all available cheks over Checkstyle code, enforoce build failure if Rule is present in code and 
   missed in configuration. before intorducing Rule to others Checkstyle need to proove on his own code 
@@ -70,27 +97,6 @@
 
 
 **Prove of necessity**: [issue on github as request for ..... ](https://github.com/checkstyle/checkstyle/issues/--)
-
-====================================
-
-### Project Name: Suppression model
-
-
-**Skills required**:
-- basic Java
-
-**Project type**: new feature implementation  ....
-
-**Project goal**: ease user experience with Checkstyle
-
-**Description**:
-- start to use CS is a big chalenge for big projects: code cleanup usually is out of general 
-  development plan so all fixes have to be applied partly and without blocking releases.
-  Fixed code should stay in clean state even development is on going in it, non fixed code shoul wait its time.
-
-**Prove of necessity**: [issue on github as request for ..... ](https://github.com/checkstyle/checkstyle/issues/--)
-
-
 
 ====================================
 
