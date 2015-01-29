@@ -39,7 +39,7 @@ All fixes have to be applied partly and without blocking releases.
 Fixed code should stay in clean state even development is on going in it, non fixed code shoul wait its time.
 Existing Suppression model is not enought, as we see it from practice.
 
-**Prove of necessity**: [issue on github as request for ..... ](https://github.com/checkstyle/checkstyle/issues/--)
+**Prove of necessity**: [discussion with guava team](https://github.com/google/guava/issues/1891), [discussion with openjdk team](http://mail.openjdk.java.net/pipermail/discuss/2015-January/003626.html)
 
 
 
@@ -69,7 +69,7 @@ Part II:
   are not introduced. That will help us to be sure in quality of Checks that belong to Google and old Sun convension
 
 
-**Prove of necessity**: [issue on github as request for ..... ](https://github.com/checkstyle/checkstyle/issues/--), [mail-list](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ) 
+**Prove of necessity**: [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22), [mail-list](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ) 
 
 ====================================
 
@@ -114,11 +114,12 @@ Part II:
 **Project goal**: remove dependency to old version of core library
 
 **Description**:
-- Try to switch to ANTLR4 version of grammar for Java (very difficult, but it is kind of 
-  critical for us as ANTLR2 is not supported and far less effective)
+As we use [ANTLR2 library](http://www.antlr2.org/) that was stopped to be supported at 2006 year, we are afraid that one day we will not be able to update our Java grammar to new sysntax changes of java.
+We need try to switch Checkstyle to new grammar that is based on [ANTLR4](http://www.antlr.org/) version.
+That task is very difficult, but it is kind of critical for us as ANTLR2 is not supported and far less effective.
 
 
-**Prove of necessity**: [issue on github as request for ..... ](https://github.com/checkstyle/checkstyle/issues/--)
+**Prove of necessity**: 
 
 ====================================
 
@@ -126,15 +127,15 @@ Part II:
 
 **Skills required**:
 - basic Java
-- experiece with syntax analysys
 
 **Project type**: new feature implementation  ....
 
-**Project goal**: make quality to be publicly awailable
+**Project goal**: make well-known quality practices to be publicly awailable
 
 **Description**:
-  Update http://checkstyle.sourceforge.net/sun_style.html to make it looks like http://checkstyle.sourceforge.net/google_style.html
+That code convention is almost covered by Checkstyle but we need to recheck that we covered all points, as a lot was added and changed in Checkstyle from time when that config was creatred. We need to focus on JavaDoc part of practices as it was major improvement in Checkstyle during GSoC 2014, that allow to validate documentation comments in precise way.
+
+Update http://checkstyle.sourceforge.net/sun_style.html to make it looks like http://checkstyle.sourceforge.net/google_style.html
 
 
-**Prove of necessity**: [issue on github as request for ..... ](https://github.com/checkstyle/checkstyle/issues/--)
- 
+**Prove of necessity**:
