@@ -28,14 +28,16 @@ Validation for big projects could take a long time, that could force users to no
 **Skills required**:
 - intermediate Java
 
-**Project type**: new feature implementation  ....
+**Project type**: new feature implementation
 
 **Project goal**: ease user experience with introducing Checkstyle to a project.
 
 **Description**:
-- start to use CS is a big challenge for big projects: code clean-up usually is out of general 
-  development plan so all fixes have to be applied partly and without blocking releases.
-  Fixed code should stay in clean state even development is on going in it, non fixed code shoul wait its time.
+- start to use CS is a big challenge for big projects: code clean-up usually is out of general development plan. Developers are overloaded with functional issues that cause problems to users. Mixed code style and using some bad practices are problems only for engineers of project, so priority of such tasks are nevere be hight. Ignoring that two issues affects functional side of project as engineer easily trap into problems with inacurate code.
+To get out of this virtures circle we could provide users ability to enforce Rules on newly created files and suppress violations on old/legacy code for some time.
+All fixes have to be applied partly and without blocking releases.
+Fixed code should stay in clean state even development is on going in it, non fixed code shoul wait its time.
+Existing Suppression model is not enought, as we see it from practice.
 
 **Prove of necessity**: [issue on github as request for ..... ](https://github.com/checkstyle/checkstyle/issues/--)
 
