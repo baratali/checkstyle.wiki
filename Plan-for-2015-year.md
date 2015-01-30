@@ -94,21 +94,23 @@ Part II:
 **Project goal**: quality and proving idea that following to standards is possible.
 
 **Description**:
-- that is the main principle of quality - use your tool youself. All Rules that we have should be applied to our code and proved that all bestpractices that our tool detect is possible to follow.
-- Use newly introduced rule on own code helps understand how much problems/refactoring it will introduce to others code. That helps to propose user solution for gradual code upgrade or half-automated code update to be compliant with new Rule.
-- Smb who introduce a Rule should upgrade whole Chekstyle code to follow that Rule, so author of Rule need to persuade the whole team in necessity of that update, that is definitely will result in quality of Rules as acceptance will be done few engineers.
-- resolve all valitation problems that other tools found - Findbug, PMD, Sonar.
-- Apply all available cheks over Checkstyle code, enforoce build failure if Rule is present in code and 
-  missed in configuration. before intorducing Rule to others Checkstyle need to proove on his own code 
+The main principle of quality - use your tool youself. All Rules that we have should be applied to our code and proved that all bestpractices that our tool detect is possible to follow.
+
+Use newly introduced rule on own code helps understand how much problems/refactoring it will introduce to others code. That helps to propose user solution for gradual code upgrade or half-automated code update to be compliant with new Rule.
+
+Somebody who introduce a Rule should upgrade whole Chekstyle code to follow that Rule, so author of Rule need to persuade the whole team in necessity of that update, that is definitely will result in quality of Rules as acceptance will be done few engineers.
+
+Resolve all valitation problems that other tools found - Findbug, PMD, Sonar.
+
+Apply all available cheks over Checkstyle code, enforoce build failure if Rule is present in code and 
+  missed in configuration. Before intorducing Rule to others Checkstyle need to proove on his own code 
   that such validation make sense and works fine.
 - Fail build on any FindBug, PMD, Sonar violation (that will speedup process of patch acceptance as 
-  most part of code review will be done by that tools) LINKS to PRs na Mail-list
-- On the rest of the time redo all current JavaDoc Rules from RegExp algorith to 
-  newly created API created guring GSOC 2014
+  most part of code review will be done by that tools) 
 
 
 
-**Prove of necessity**: [issue on github as request for ..... ](https://github.com/checkstyle/checkstyle/issues/--)
+**Prove of necessity**: [issue on github pull request with long codereview ..... ](https://github.com/checkstyle/checkstyle/issues/--) [mail-list that show how much code review stages we do before accept new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle)
 
 ====================================
 
@@ -124,12 +126,12 @@ Part II:
 **Project goal**: remove dependency to old version of core library
 
 **Description**:
-As we use [ANTLR2 library](http://www.antlr2.org/) that was stopped to be supported at 2006 year, we are afraid that one day we will not be able to update our Java grammar to new sysntax changes of java.
-We need try to switch Checkstyle to new grammar that is based on [ANTLR4](http://www.antlr.org/) version.
-That task is very difficult, but it is kind of critical for us as ANTLR2 is not supported and far less effective.
+We use [ANTLR2 library](http://www.antlr2.org/), that was stopped to be supported at 2006 year. We are worried that one day we will not be able to update our Java grammar to new syntax changes of Java language.
+We need to switch Checkstyle to new grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
+That task is very difficult, but it is kind of critical for us as ANTLR2 is not supported and far less efficient, and have bunch of limitations that are already resolved in ANTLR4.
+We also have problem to support current grammar as it is too complicated due to limited parsing abilities of ANTLR2.
 
-
-**Prove of necessity**: 
+**Prove of necessity**:  find what is main differerence in v2 vs v4.
 
 ====================================
 
