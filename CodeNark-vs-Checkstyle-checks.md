@@ -5,7 +5,7 @@ Feel fre to modify it or create document that compares Checkstyle checks with ot
 
 ## CodeNark vs CheckStyle
 CodeNark rules http://codenarc.sourceforge.net/codenarc-rule-index.html <br>
-Checkstyle rules http://checkstyle.sourceforge.net/checks.html
+Checkstyle rules http://checkstyle.sourceforge.net/checks.html <br>
 for additional comments see : [google docs](https://docs.google.com/spreadsheets/d/1-Up1atZ1tz-ntK1Qvnw_oySu-d8JIM1lz5Wbatuqpyc/edit?pli=1#gid=0)
 
 CodeNark **Basic**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
