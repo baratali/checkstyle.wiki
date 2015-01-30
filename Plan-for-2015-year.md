@@ -33,11 +33,19 @@ Validation for big projects could take a long time, that could force users to no
 **Project goal**: ease user experience with introducing Checkstyle to a project.
 
 **Description**:
-- start to use CS is a big challenge for big projects: code clean-up usually is out of general development plan. Developers are overloaded with functional issues that cause problems to users. Mixed code style and using some bad practices are problems only for engineers of project, so priority of such tasks are nevere be hight. Ignoring that two issues affects functional side of project as engineer easily trap into problems with inacurate code.
+Start to use Ceckstyle is a big challenge for big projects: 
+- code clean-up usually is out of general development plan. 
+- developers are overloaded with functional issues that cause problems to users. 
+
+Mixed code style and using some bad practices are problems only for engineers of project, so priority of such tasks are nevere be hight. Ignoring that two issues affects functional side of project as engineer easily trap into problems with inacurate code.
+
 To get out of this virtures circle we could provide users ability to enforce Rules on newly created files and suppress violations on old/legacy code for some time.
+All that force engineers to consider usign Checkstyle not as easy to start and follow process, but as huge unavoidable code refactoring in the beggining.
 All fixes have to be applied partly and without blocking releases.
-Fixed code should stay in clean state even development is on going in it, non fixed code shoul wait its time.
-Existing Suppression model is not enought, as we see it from practice.
+Fixed code should stay in clean state even development is going in it, non fixed code should wait its time.
+[Existing Suppression model](http://checkstyle.sourceforge.net/config.html#SuppressionFilter) is not enought, as we see it from practice.
+We need to create Suppresion file generator.
+We need to invent Suppression model that is flexible to code changes unlike of suppression base on line number in file.
 
 **Prove of necessity**: [discussion with guava team](https://github.com/google/guava/issues/1891), [discussion with openjdk team](http://mail.openjdk.java.net/pipermail/discuss/2015-January/003626.html)
 
@@ -57,19 +65,21 @@ Existing Suppression model is not enought, as we see it from practice.
 **Project goal**: enforce quality and ease Rule set extension.
 
 **Description**:
+
 Part I:
 Introduction of new Rule is not that easy process as it require not only UTs and extensive testing over open-source projects.
 - due to simple API, and easy way to write validation Rules, checkstyle become more and more popular
 - There are already several projects that are extensions to Checkstyle, so a lot of Rules are waiting for 
   being integrated to main project and be used by whole Java community in main distribution package
-- we need a tool that help us to test new Rules on seeral big projects to ensure that most of cases are 
+- we need a tool that help us to test new Rules on several big projects to ensure that most of cases are 
   covered and there no crashes
+
 Part II:
 - we need tool that will do regression testing over existing Checks, ensure that after bug fixing new problems 
   are not introduced. That will help us to be sure in quality of Checks that belong to Google and old Sun convension
 
 
-**Prove of necessity**: [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22), [mail-list](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ) 
+**Prove of necessity**: [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22), [mail-list thread that describe reason of temporal moratorium on new Rules in Checkstyle](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ) 
 
 ====================================
 
