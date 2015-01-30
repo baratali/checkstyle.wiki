@@ -131,7 +131,9 @@ We need to switch Checkstyle to new grammar that is based on  [ANTLR4](http://ww
 That task is very difficult, but it is kind of critical for us as ANTLR2 is not supported and far less efficient, and have bunch of limitations that are already resolved in ANTLR4.
 We also have problem to support current grammar as it is too complicated due to limited parsing abilities of ANTLR2.
 
-**Prove of necessity**:  find what is main differerence in v2 vs v4.
+**Prove of necessity**:  
+we already have a lot warnings of non deterministic bahavior that isnot possible to resolved in v2.
+find what is main differerence in v2 vs v4.
 
 ====================================
 
