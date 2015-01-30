@@ -132,8 +132,8 @@ That task is very difficult, but it is kind of critical for us as ANTLR2 is not 
 We also have problem to support current grammar as it is too complicated due to limited parsing abilities of ANTLR2.
 
 **Prove of necessity**:  
-we already have a lot warnings of non deterministic bahavior that isnot possible to resolved in v2.
-find what is main differerence in v2 vs v4.
+we already have a lot warnings of non deterministic bahavior that isnot possible to resolved in v2, [example](https://travis-ci.org/checkstyle/checkstyle/jobs/48954009#L617).
+TODO: find what is main differerence in v2 vs v4.
 
 ====================================
 
