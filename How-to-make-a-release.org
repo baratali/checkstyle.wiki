@@ -115,7 +115,9 @@ Attention: google_checks.xml for jdk is running 2h30min on Latitude 6550.
 
 ```
 [romanivanov@shell-23005 checkstyle]$ cd /home/project-web/checkstyle
-[romanivanov@shell-23005 checkstyle]$ cp -r htdocs htdocs-5.7
+[romanivanov@shell-23005 checkstyle]$ cp -r htdocs htdocs-5.8
+[romanivanov@shell-23005 checkstyle]$ tar cvfz htdocs-5.8.tar.gz htdocs-5.8/
+[romanivanov@shell-23005 checkstyle]$ rm -rf htdocs-5.8/
 [romanivanov@shell-23005 checkstyle]$ ls -la 
 total 30452
 drwxr-x--x 11 dummy         48     4096 Oct  2 18:26 .
@@ -181,7 +183,8 @@ ssh romanivanov,checkstyle@shell.sourceforge.net
 [romanivanov@sh checkstyle]$ mv snapshot htdocs
 [romanivanov@sh checkstyle]$ cd htdocs
 [romanivanov@sh checkstyle]$ ln -s /home/project-web/checkstyle/reports reports
-[romanivanov@sh checkstyle]$ tar cvfz htdocs-5.8.tar.gz htdocs-5.8/
+# RECHECK THAT WEBSITE IS LOOKS FINE , after that remove old non zipped files
+[romanivanov@sh checkstyle]$ rm -rf htdocs-5.8/
 ```
 
 - Generate the distribution files.
