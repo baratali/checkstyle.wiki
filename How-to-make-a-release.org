@@ -168,7 +168,7 @@ drwxr-xr-x    5 oburn    apache       4096 Sep 18  2012 htdocs-5.6
   : mvn release:clean
 - Being paranoid, check that nothing is modified
   : git status
-- Do a release version change/bump in git repository. It will ask for passphrase.
+- Do a release version change/bump in git repository. It will ask for passphrase. TODO: we do not need run of all reports on that stage,as all of them will be launched on release:perform, we need to skip all reports.
   : mvn release:prepare
 - Verify all is Okay in web - [[https://github.com/checkstyle/checkstyle/commits/master][https://github.com/checkstyle/checkstyle/commits/master]] .
 - Push the artefacts to the SonaType *staging* repository, site will be on [[http://checkstyle.sourceforge.net/snapshot/][http://checkstyle.sourceforge.net/snapshot/]] . It will ask passphrase from your gpg key.
