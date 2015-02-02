@@ -181,6 +181,7 @@ ssh romanivanov,checkstyle@shell.sourceforge.net
 [romanivanov@sh checkstyle]$ mv snapshot htdocs
 [romanivanov@sh checkstyle]$ cd htdocs
 [romanivanov@sh checkstyle]$ ln -s /home/project-web/checkstyle/reports reports
+[romanivanov@sh checkstyle]$ tar cvfz htdocs-5.8.tar.gz htdocs-5.8/
 ```
 
 - Generate the distribution files.
