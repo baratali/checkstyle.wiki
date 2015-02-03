@@ -33,22 +33,25 @@ Sub-tasks:
 
 **Project type**: new feature implementation
 
-**Project goal**: ease user experience with introducing Checkstyle to a project.
+**Project goal**: ease user experience on introducing Checkstyle to a project.
 
 **Description**:
-Start to use Checkstyle is a big challenge for big projects: 
-- code clean-up usually is out of general development plan. 
-- developers are overloaded with functional issues that cause problems to users. 
 
-Mixed code style and using some bad practices are problems only for engineers of project, so priority of such tasks are never be high. Ignoring that two issues affects functional side of project as engineer easily trap into problems with inaccurate code.
+Start to use Checkstyle at big projects is a big challenge : 
+- code clean-up (that will be result of Checkstyle validation) usually is out of general development plan. 
+- developers are overloaded with functional issues that cause problems to users, so functional problem are always in priority
+- All fixes have to be applied partly and without pausing releases. 
 
-To get out of this virtues circle we could provide users ability to enforce Rules on newly created files and suppress violations on old/legacy code for some time.
-All that force engineers to consider using Checkstyle not as easy to start and follow process, but as huge unavoidable code refactoring in the beginning.
-All fixes have to be applied partly and without blocking releases.
-Fixed code should stay in clean state even development is going in it, non fixed code should wait its time.
+At the same time , mixed code style and using some bad practices are problems only for engineers of project, so priority of such tasks are never be high. Ignoring that two problems affects functional side of project as engineer easily trap into problems with inaccurate code.
+
+All that force engineers to consider using Checkstyle not as easy to start and follow process, but as huge unavoidable code refactoring at the beginning.
+
+To get out of this virtues circle we could provide users ability to enforce Rules on newly created files and suppress violations on old/legacy code for some time. Fixed code should stay in clean state even development is going in it, non fixed code should wait its time.
+
 [Existing Suppression model](http://checkstyle.sourceforge.net/config.html#SuppressionFilter) is not enough, as we see it from practice.
-We need to create Suppresion file generator.
-We need to invent Suppression model that is flexible to code changes unlike of suppression base on line number in file.
+We need to create Suppression file generator to ease suppression configuration creation for legacy code.
+
+We need to invent new Suppression model that is flexible to code changes unlike of suppression base on line number in file, it should be based on [AST](http://en.wikipedia.org/wiki/Abstract_syntax_tree) tree structure.
 
 **Prove of necessity**: [discussion with guava team](https://github.com/google/guava/issues/1891), [discussion with openjdk team](http://mail.openjdk.java.net/pipermail/discuss/2015-January/003626.html), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
 
