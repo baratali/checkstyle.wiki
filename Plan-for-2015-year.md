@@ -11,15 +11,18 @@
 
 **Description**:
 
-Validation for big projects could take a long time, that could force users to not use Checkstyle during on-commit builds, or stop using in IDEs as it could slow down IDE significantly. For example, validation for compliance to [Google Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html) over  [Guava](https://code.google.com/p/guava-libraries)  project takes about 3 min, over [openjdk](http://openjdk.java.net/projects/jdk9/) sources takes 2 hours 30 min.
-- analyze the whole set of rules and find candidates that are stateless
+Validation for big projects could take a long time, that could force users to not use Checkstyle during on-commit builds, or stop using in IDEs as it could slow down IDE significantly.
+Fixing validations issues just before release is not a good idea as it could result in major refactoring and could take more time then during development.
+For example, validation for compliance to [Google Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html) over whole [Guava project](https://code.google.com/p/guava-libraries) (1700 files) takes about 3 min, over [openjdk](http://openjdk.java.net/projects/jdk9/) (16400 files) sources takes 2 hours 30 min.
+Sub-tasks:
+- analyse the whole set of rules and find candidates that are stateless
 - Use standard Java threads or use lightweight threads of [parallel universe](http://docs.paralleluniverse.co/quasar/)
 - do extensive testing on bunch of open-source projects
 - update CI with MT mode option
 - update existing Rules that comply multi-thread requirements by special annotation to let Checkstyle run them in multi-thread mode.
 - provide detailed report of performance improvement and how to use new mode and how to design Rule implementation to be multi-thread compliant
 
-**Prove of necessity**: [issue138](https://github.com/checkstyle/checkstyle/issues/138), [issue600](https://sourceforge.net/p/checkstyle/feature-requests/600/)
+**Prove of necessity**: [issue138](https://github.com/checkstyle/checkstyle/issues/138), [issue600](https://sourceforge.net/p/checkstyle/feature-requests/600/), [survey results]()
 
 ====================================
 
