@@ -22,7 +22,7 @@ Sub-tasks:
 - update existing Rules that comply multi-thread requirements by special annotation to let Checkstyle run them in multi-thread mode.
 - provide detailed report of performance improvement and how to use new mode and how to design Rule implementation to be multi-thread compliant
 
-**Prove of necessity**: [issue138](https://github.com/checkstyle/checkstyle/issues/138), [issue600](https://sourceforge.net/p/checkstyle/feature-requests/600/), [survey results]()
+**Prove of necessity**: [issue138](https://github.com/checkstyle/checkstyle/issues/138), [issue600](https://sourceforge.net/p/checkstyle/feature-requests/600/), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
 
 ====================================
 
@@ -50,7 +50,7 @@ Fixed code should stay in clean state even development is going in it, non fixed
 We need to create Suppresion file generator.
 We need to invent Suppression model that is flexible to code changes unlike of suppression base on line number in file.
 
-**Prove of necessity**: [discussion with guava team](https://github.com/google/guava/issues/1891), [discussion with openjdk team](http://mail.openjdk.java.net/pipermail/discuss/2015-January/003626.html)
+**Prove of necessity**: [discussion with guava team](https://github.com/google/guava/issues/1891), [discussion with openjdk team](http://mail.openjdk.java.net/pipermail/discuss/2015-January/003626.html), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
 
 
 
@@ -82,7 +82,7 @@ Part II:
   are not introduced. That will help us to be sure in quality of Checks that belong to Google and old Sun convention
 
 
-**Prove of necessity**: [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22), [mail-list thread that describe reason of temporal moratorium on new Rules in Checkstyle](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ) 
+**Prove of necessity**: [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22), [mail-list thread that describe reason of temporal moratorium on new Rules in Checkstyle](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
 
 ====================================
 
@@ -113,7 +113,7 @@ Apply all available checks over Checkstyle code, enforoce build failure if Rule 
 
 
 
-**Prove of necessity**: [issue on github pull request with long codereview ..... ](https://github.com/checkstyle/checkstyle/issues/--) [mail-list that show how much code review stages we do before accept new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle)
+**Prove of necessity**: [issue on github pull request with long codereview ..... ](https://github.com/checkstyle/checkstyle/issues/--) [mail-list that show how much code review stages we do before accept new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
 
 ====================================
 
@@ -135,7 +135,7 @@ That task is very difficult, but it is kind of critical for us as ANTLR2 is not 
 We also have problem to support current grammar as it is too complicated due to limited parsing abilities of ANTLR2.
 
 **Prove of necessity**:  
-we already have a lot warnings of non-deterministic behavior that is not possible to resolved in v2, [example](https://travis-ci.org/checkstyle/checkstyle/jobs/48954009#L617).
+we already have a lot warnings of non-deterministic behavior that is not possible to resolved in v2, [example](https://travis-ci.org/checkstyle/checkstyle/jobs/48954009#L617), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 TODO: find what is main differerence in v2 vs v4.
 
 ====================================
@@ -155,4 +155,4 @@ That code convention is almost covered by Checkstyle but we need to recheck that
 Update http://checkstyle.sourceforge.net/sun_style.html to make it looks like http://checkstyle.sourceforge.net/google_style.html
 
 
-**Prove of necessity**: survey results
+**Prove of necessity**: [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
