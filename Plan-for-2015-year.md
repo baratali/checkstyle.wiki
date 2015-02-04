@@ -23,7 +23,8 @@ Sub-tasks:
 - provide detailed report of performance improvement and how to use new mode and how to design Rule implementation to be multi-thread compliant
 
 **Prove of necessity**: [issue138](https://github.com/checkstyle/checkstyle/issues/138), [issue600](https://sourceforge.net/p/checkstyle/feature-requests/600/), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
-
+- <p> Checks for empty blocks. </p>
++ <p> Checks for empty blocks, except for catch blocks. </p>
 ====================================
 
 ### Project Name: Suppression model 
@@ -72,20 +73,17 @@ We need to invent new Suppression model that is flexible to code changes unlike 
 
 **Description**:
 
-Part I:
+Regression testing tool:
+We need tool that will do regression testing over existing Checks, ensure that after bug fixing new problems are not introduced. That will help us to be sure in quality of Checks that belong to Google and old Sun convention
+
+Detailed HTML generator:
 Introduction of new Rule is not that easy process as it require not only UTs and extensive testing over open-source projects.
-- due to simple API, and easy way to write validation Rules, Checkstyle become more and more popular
-- There are already several projects that are extensions to Checkstyle, so a lot of Rules are waiting for 
-  being integrated to main project and be used by whole Java community in main distribution package
-- we need a tool that help us to test new Rules on several big projects to ensure that most of cases are 
-  covered and there no crashes
-
-Part II:
-- we need tool that will do regression testing over existing Checks, ensure that after bug fixing new problems 
-  are not introduced. That will help us to be sure in quality of Checks that belong to Google and old Sun convention
-
+Due to simple API, and easy way to write validation Rules, Checkstyle become more and more popular, more and more generic orgnization specific Rules are appear.
+There are already several projects(see links below) that are extensions to Checkstyle, so a lot of Rules are waiting for being integrated to main project and be used by whole Java community in main distribution package
+We need a tool that help us to generate easisy to review validation report to test new Rules on several big projects to ensure that most of cases are covered and there no crashes, [example of possible view](http://checkstyle.sourceforge.net/reports/google-style/guava/).
 
 **Prove of necessity**: [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22), [mail-list thread that describe reason of temporal moratorium on new Rules in Checkstyle](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
+[LINKS TO regression issues](??), [LINK to sevntu repo as Check collector](???) , [LINK to other project ](??) , [LINK to wiki page of Narc](??)
 
 ====================================
 
@@ -102,18 +100,14 @@ Part II:
 **Description**:
 The main principle of quality - use your tool yourself. All Rules that we have should be applied to our code and proved that all bestpractices that our tool detect is possible to follow.
 
-Use newly introduced rule on own code helps understand how much problems/refactoring it will introduce to others code. That helps to propose user solution for gradual code upgrade or half-automated code update to be compliant with new Rule.
+Usage of newly introduced rule on own code helps understand how much problems/refactoring it will introduce. That helps to propose to user a solution for gradual code upgrade or half-automated code update to be compliant with new Rule.
 
-Somebody who introduce a Rule should upgrade whole Checkstyle code to follow that Rule, so author of Rule need to persuade the whole team in necessity of that update, that is definitely will result in quality of Rules as acceptance will be done few engineers.
+Contributor who introduce a Rule should upgrade whole Checkstyle code to follow that Rule, so author of Rule need to persuade the whole Checkstyle team not only in necesity of Rule but also in necessity of update on whole Chekstyle code base. Such approach definitely will result in quality of Rules as acceptance will be done few engineers.
+
+Apply all available checks over Checkstyle code, enforoce build failure if Rule is present in code and missed in configuration. Before introducing Rule to others Checkstyle need to prove on his own code that such validation make sense and works fine.
 
 Resolve all valitation problems that other tools found - Findbug, PMD, Sonar.
-
-Apply all available checks over Checkstyle code, enforoce build failure if Rule is present in code and 
-  missed in configuration. Before introducing Rule to others Checkstyle need to prove on his own code 
-  that such validation make sense and works fine.
-- Fail build on any FindBug, PMD, Sonar violation (that will speedup process of patch acceptance as 
-  most part of code review will be done by that tools) 
-
+Adjust build to fail on any FindBug, PMD, Sonar violation (that will speedup process of patch acceptance as most part of code review will be done by that tools) 
 
 
 **Prove of necessity**: [issue on github pull request with long codereview ..... ](https://github.com/checkstyle/checkstyle/issues/--) [mail-list that show how much code review stages we do before accept new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
@@ -134,11 +128,12 @@ Apply all available checks over Checkstyle code, enforoce build failure if Rule 
 **Description**:
 We use [ANTLR2 library](http://www.antlr2.org/) that was stopped to be supported at 2006 year. We are worried that one day we will not be able to update our Java grammar to new syntax changes of Java language.
 We need to switch Checkstyle to new grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
-That task is very difficult, but it is kind of critical for us as ANTLR2 is not supported and far less efficient, and have bunch of limitations that are already resolved in ANTLR4.
-We also have problem to support current grammar as it is too complicated due to limited parsing abilities of ANTLR2.
+That task is very difficult, but it is kind of critical for us as ANTLR2 is not supported and far less efficient, and have bunch of systax analysis limitations that are already resolved in ANTLR4.
+We also have problem to support current grammar as it is too complicated due to limited parsing abilities of ANTLR2, too much java code chunks are located in grammar.
 
 **Prove of necessity**:  
 we already have a lot warnings of non-deterministic behavior that is not possible to resolved in v2, [example](https://travis-ci.org/checkstyle/checkstyle/jobs/48954009#L617), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
+
 TODO: find what is main differerence in v2 vs v4.
 
 ====================================
@@ -153,9 +148,10 @@ TODO: find what is main differerence in v2 vs v4.
 **Project goal**: make well-known quality practices to be publicly awailable
 
 **Description**:
-That code convention is almost covered by Checkstyle but we need to recheck that we covered all points, as a lot was added and changed in Checkstyle from time when that config was created. We need to focus on JavaDoc part of practices as it was major improvement in Checkstyle during GSoC 2014, that allow to validate documentation comments in precise way.
-
-Update http://checkstyle.sourceforge.net/sun_style.html to make it looks like http://checkstyle.sourceforge.net/google_style.html
+[Sun Code Convention](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) was one of the first guideline on how to write a java code, documentis marked as outdated by date of last update but best practices described there does not have expiration date.
+That code convention is partly covered by Checkstyle, we need to recheck it in detail and publicly show that we covered all possible points in the same way as we did with [Goolge Style Guide](http://checkstyle.sourceforge.net/reports/google-style/guava/). A lot was added and changed in Checkstyle from time when that config was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)). 
+Main development focus will be on JavaDoc part of practices as it was major improvement in Checkstyle during GSoC 2014, that allow to validate documentation comments in precise way.
+Result of project shoul be detailed report at page [Sun's Style](http://checkstyle.sourceforge.net/sun_style.html) to make it looks like [Google's Style](http://checkstyle.sourceforge.net/google_style.html)
 
 
 **Prove of necessity**: [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
