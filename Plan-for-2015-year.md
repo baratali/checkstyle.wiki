@@ -23,8 +23,7 @@ Sub-tasks:
 - provide detailed report of performance improvement and how to use new mode and how to design Rule implementation to be multi-thread compliant
 
 **Prove of necessity**: [issue138](https://github.com/checkstyle/checkstyle/issues/138), [issue600](https://sourceforge.net/p/checkstyle/feature-requests/600/), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
-- <p> Checks for empty blocks. </p>
-+ <p> Checks for empty blocks, except for catch blocks. </p>
+
 ====================================
 
 ### Project Name: Suppression model 
