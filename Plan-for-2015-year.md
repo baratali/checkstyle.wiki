@@ -153,7 +153,7 @@ That code convention is partly covered by Checkstyle, we need to recheck it in d
 
 Main development focus will be on JavaDoc part of practices as it was major improvement in Checkstyle during GSoC 2014, that allow to validate documentation comments in precise way.
 
-Result of project shoul be detailed report at page [Sun's Style](http://checkstyle.sourceforge.net/sun_style.html) to make it looks like [Google's Style](http://checkstyle.sourceforge.net/google_style.html)
+Result of project should be updated configuration with maximal possible coverage of Sun convension and detailed report at page [Sun's Style](http://checkstyle.sourceforge.net/sun_style.html) to make it looks like [Google's Style](http://checkstyle.sourceforge.net/google_style.html) 
 
 
 **Prove of necessity**: [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
