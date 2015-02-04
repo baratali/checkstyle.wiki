@@ -148,8 +148,11 @@ TODO: find what is main differerence in v2 vs v4.
 
 **Description**:
 [Sun Code Convention](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) was one of the first guideline on how to write a java code, documentis marked as outdated by date of last update but best practices described there does not have expiration date.
+
 That code convention is partly covered by Checkstyle, we need to recheck it in detail and publicly show that we covered all possible points in the same way as we did with [Goolge Style Guide](http://checkstyle.sourceforge.net/reports/google-style/guava/). A lot was added and changed in Checkstyle from time when that config was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)). 
+
 Main development focus will be on JavaDoc part of practices as it was major improvement in Checkstyle during GSoC 2014, that allow to validate documentation comments in precise way.
+
 Result of project shoul be detailed report at page [Sun's Style](http://checkstyle.sourceforge.net/sun_style.html) to make it looks like [Google's Style](http://checkstyle.sourceforge.net/google_style.html)
 
 
