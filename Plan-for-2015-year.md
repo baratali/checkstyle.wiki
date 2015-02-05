@@ -146,16 +146,16 @@ New features of ANTLR4 that we need:
 
 **Project type**: new feature implementation
 
-**Project goal**: make well-known quality practices to be publicly awailable
+**Project goal**: make well-known quality practices to be publicly available
 
 **Description**:
 [Sun Code Convention](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) and [Documentation Comments Style Guide](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) were one of the first guidelines on how to write a java code, one of document is marked as outdated by date of last update but best practices described there does not have expiration date.
 
-That code convention is partly covered by Checkstyle, we need to recheck it in detail and publicly show that we covered all possible points in the same way as we did with [Goolge Style Guide](http://checkstyle.sourceforge.net/reports/google-style/guava/). A lot was added and changed in Checkstyle from time when Sun's config was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)). 
+That code convention is partly covered by Checkstyle, we need to recheck it in detail and publicly show that we covered all possible points in the same way as we did with [Goolge Style Guide](http://checkstyle.sourceforge.net/reports/google-style/guava/). A lot was added and changed in Checkstyle from time when Sun's configuration was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)). 
 
 Main development focus will be on JavaDoc part of practices as it was major improvement in Checkstyle during GSoC 2014, that allow to validate documentation comments in precise way.
 
-Result of project should be updated configuration with maximal possible coverage of Sun convension and Comment style guide and detailed report at page [Sun's Style](http://checkstyle.sourceforge.net/sun_style.html) to make it looks like [Google's Style](http://checkstyle.sourceforge.net/google_style.html) 
+Result of project should be updated configuration with maximal possible coverage of Sun convention and Comment style guide and detailed report at page [Sun's Style](http://checkstyle.sourceforge.net/sun_style.html) to make it looks like [Google's Style](http://checkstyle.sourceforge.net/google_style.html) 
 
 
 **Prove of necessity**: [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
