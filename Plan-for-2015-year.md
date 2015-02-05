@@ -132,8 +132,8 @@ We also have problem to support current grammar as it is too complicated due to 
 
 **Prove of necessity**:  
 we already have a lot warnings of non-deterministic behavior that is not possible to resolved in v2, [example](https://travis-ci.org/checkstyle/checkstyle/jobs/48954009#L617), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
-
-TODO: find what is main differerence in v2 vs v4.
+Antlr4 have bunch of UI told to debug grammar and see how parser will work - [IDE plugins](http://www.antlr.org/tools.html), Parse Tree Inspector UI application from ANTLR distribution package.
+Antlr4 got a support of [direct left recursion](https://theantlrguy.atlassian.net/wiki/pages/viewpage.action?pageId=1900596) that will simplify grammar signifiantly.
 
 ====================================
 
