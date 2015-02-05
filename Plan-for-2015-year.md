@@ -16,7 +16,7 @@ Fixing validations issues just before release or ones in a week is not a good id
 Validation for compliance to [Google Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html) over whole [Guava project](https://code.google.com/p/guava-libraries) (1700 files) takes about 3 min, over [openjdk](http://openjdk.java.net/projects/jdk9/) (16400 files) sources takes 2 hours 30 min.
 
 Sub-tasks:
-- analyse the whole set of rules and find candidates that are stateless
+- analyze the whole set of rules and find candidates that are stateless
 - Use standard Java threads or use lightweight threads of [parallel universe](http://docs.paralleluniverse.co/quasar/)
 - update existing Rules that comply multi-thread requirements by special annotation to let Checkstyle run them in multi-thread mode.
 - provide detailed report of performance improvement and how to use new mode and how to design Rule implementation to be multi-thread compliant
@@ -38,7 +38,7 @@ Sub-tasks:
 
 **Description**:
 
-Start to use Checkstyle at big projects is a big challenge : 
+Start to use Checkstyle at big projects is a big challenge: 
 - code clean-up (that will be result of Checkstyle validation) usually is out of general development plan. 
 - developers are overloaded with functional issues that cause problems to users, so functional problem are always in priority
 - all Checkstyle fixes have to be applied gradually and without pausing releases, but current  [Suppression model](http://checkstyle.sourceforge.net/config.html#SuppressionFilter) is not able allow that easily.
@@ -46,11 +46,11 @@ Start to use Checkstyle at big projects is a big challenge :
 
 All that force engineers to consider Checkstyle as not easy tool to start to use, as it require huge unavoidable code refactoring at the beginning.
 
-We need to provide to users ability to enforce Rules on newly created files and suppress violations on old/legacy code for some time. Fixed code should stay in clean state even development is going in it, non fixed code should wait its time.
+We need to provide to users ability to enforce Rules on newly created files and suppress violations on old/legacy code for some time. Fixed code should stay in clean state even development is going in it, non-fixed code should wait its time.
 
 We need to create Suppression file generator to ease suppression configuration creation for legacy code.
 
-We need to invent new Suppression model that is flexible to code changes. That will allow user to have legacy code and new code in the same file and not suffer from updateing suppression config on one change. Unlike of suppression base on line number in file, it should be based on [AST](http://en.wikipedia.org/wiki/Abstract_syntax_tree) tree structure.
+We need to invent new Suppression model that is flexible to code changes. That will allow user to have legacy code and new code in the same file and not suffer from updating suppression configuration on any change. Unlike of suppression base on line number in file, it should be based on [AST](http://en.wikipedia.org/wiki/Abstract_syntax_tree) tree structure.
 
 **Prove of necessity**: [discussion with guava team](https://github.com/google/guava/issues/1891), [discussion with openjdk team](http://mail.openjdk.java.net/pipermail/discuss/2015-January/003626.html), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
 
@@ -73,15 +73,15 @@ We need to invent new Suppression model that is flexible to code changes. That w
 
 Regression testing tool:
 
-We need tool that will do regression testing over existing Checks, ensure that after bug fixing new problems are not introduced. That will help us to be sure in quality of Checks that belong to Google and old Sun convention. Tool should simply generate reprot over specified open-source projects and compare it with previous generated report.
+We need tool that will do regression testing over existing Checks, ensure that after bug fixing new problems are not introduced. That will help us to be sure in quality of Checks that belong to Google and old Sun convention. Tool should simply generate report over specified open-source projects and compare it with previous generated report.
 
 Detailed HTML generator:
 
-Introduction of new Rule is not that easy process as it require not only Unit Tests and extensive testing over sevelar open-source projects.
-Due to easy way to write validation Rules, Checkstyle become more and more popular, more and more generic and orgnization specific Rules are appear.
+Introduction of new Rule is not that easy process as it require not only Unit Tests and extensive testing over several open-source projects.
+Due to easy way to write validation Rules, Checkstyle become more and more popular, more and more generic and organization specific Rules are appear.
 There are already several projects(see links below) that are extensions to Checkstyle, so a lot of Rules are waiting for being integrated to main project and be used by whole Java community in main distribution package.
 
-We need a tool that help us to generate easisy to review validation report to test new Rules on several big projects to ensure that most of cases are covered and there no crashes, [example of possible view](http://checkstyle.sourceforge.net/reports/google-style/guava/).
+We need a tool that help us to generate easily to review validation report to test new Rules on several big projects to ensure that most of cases are covered and there no crashes, [example of possible view](http://checkstyle.sourceforge.net/reports/google-style/guava/).
 
 **Prove of necessity**: [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22), [mail-list thread that describe reason of temporal moratorium on new Rules in Checkstyle](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/), 
 [official sandbox prject with about 40 additional Rules](https://github.com/sevntu-checkstyle/sevntu.checkstyle) , [validation ideas that would be good to have from Groovy experience](https://github.com/checkstyle/checkstyle/wiki/CodeNark-vs-Checkstyle-checks)
@@ -94,7 +94,7 @@ We need a tool that help us to generate easisy to review validation report to te
 **Skills required**:
 - intermediate Java
 
-**Project type**: code refactoring  ....
+**Project type**: code refactoring
 
 **Project goal**: quality and proving idea that following to standards is possible and beneficial.
 
@@ -107,7 +107,7 @@ Contributor who introduce a Rule should upgrade whole Checkstyle code to follow 
 
 Apply all available checks over Checkstyle code, enforoce build failure if Rule is present in code and missed in configuration. 
 
-Additioanlly in scope of this project we needto resolve all valitation problems that other tools found - Findbug, PMD, Sonar.
+Additionally in scope of this project we need to resolve all validation problems that other tools found - Findbug, PMD, Sonar.
 
 Adjust Checkstyle build to fail on any FindBug, PMD, Sonar violation. That will speedup process of patch acceptance as most part of code review will be done by that tools.
 
@@ -123,17 +123,17 @@ Adjust Checkstyle build to fail on any FindBug, PMD, Sonar violation. That will 
 - basic Java
 - experience with syntax analysis
 
-**Project type**: new feature implementation  ....
+**Project type**: new feature implementation
 
 **Project goal**: remove dependency to old version of core library
 
 **Description**:
 We need to implement for Checkstyle new Java grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
-That task is very difficult, but it is kind of critical for Checkstyle as [ANTLR2 library](http://www.antlr2.org/) is not supported (from 2006) and far less efficient, and have bunch of systax analysis limitations that are already resolved in ANTLR4.
+That task is very difficult, but it is kind of critical for Checkstyle as [ANTLR2 library](http://www.antlr2.org/) is not supported (from 2006) and far less efficient, and have bunch of syntax analysis limitations that are already resolved in ANTLR4.
 We also have problem to support current grammar as it is too complicated due to limited parsing abilities of ANTLR2, too much java code chunks are located in grammar.
-New fatures of ANTLR4 that wee need:
+New features of ANTLR4 that we need:
 - Antlr4 have bunch of UI told to debug grammar and see how parser will work - [IDE plugins](http://www.antlr.org/tools.html), Parse Tree Inspector UI application from ANTLR distribution package.
-- Antlr4 got a support of [direct left recursion](https://theantlrguy.atlassian.net/wiki/pages/viewpage.action?pageId=1900596) that will simplify grammar signifiantly. We already have a lot warnings of non-deterministic behavior that is not possible to resolved in v2, [example](https://travis-ci.org/checkstyle/checkstyle/jobs/48954009#L617)
+- Antlr4 got a support of [direct left recursion](https://theantlrguy.atlassian.net/wiki/pages/viewpage.action?pageId=1900596) that will simplify grammar significantly. We already have a lot warnings of non-deterministic behavior that is not possible to resolved in v2, [example](https://travis-ci.org/checkstyle/checkstyle/jobs/48954009#L617)
 
 **Prove of necessity**:  [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 
@@ -144,7 +144,7 @@ New fatures of ANTLR4 that wee need:
 **Skills required**:
 - basic Java
 
-**Project type**: new feature implementation  ....
+**Project type**: new feature implementation
 
 **Project goal**: make well-known quality practices to be publicly awailable
 
