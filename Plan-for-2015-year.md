@@ -12,15 +12,16 @@
 **Description**:
 
 Validation for big projects could take a long time, that could force users to not use Checkstyle during on-commit builds, or stop using in IDEs as it could slow down IDE significantly.
-Fixing validations issues just before release is not a good idea as it could result in major refactoring and could take more time then during development.
-For example, validation for compliance to [Google Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html) over whole [Guava project](https://code.google.com/p/guava-libraries) (1700 files) takes about 3 min, over [openjdk](http://openjdk.java.net/projects/jdk9/) (16400 files) sources takes 2 hours 30 min.
+Fixing validations issues just before release or ones in a week is not a good idea as it could result in major refactoring and could take significantly more time than during writing a code.
+Validation for compliance to [Google Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html) over whole [Guava project](https://code.google.com/p/guava-libraries) (1700 files) takes about 3 min, over [openjdk](http://openjdk.java.net/projects/jdk9/) (16400 files) sources takes 2 hours 30 min.
+
 Sub-tasks:
 - analyse the whole set of rules and find candidates that are stateless
 - Use standard Java threads or use lightweight threads of [parallel universe](http://docs.paralleluniverse.co/quasar/)
-- do extensive testing on bunch of open-source projects
-- update CI with MT mode option
 - update existing Rules that comply multi-thread requirements by special annotation to let Checkstyle run them in multi-thread mode.
 - provide detailed report of performance improvement and how to use new mode and how to design Rule implementation to be multi-thread compliant
+- provide report on how performance could improve after rewriting Rule to multi-thread compliant algorithm.
+- do extensive testing on bunch of open-source projects
 
 **Prove of necessity**: [issue138](https://github.com/checkstyle/checkstyle/issues/138), [issue600](https://sourceforge.net/p/checkstyle/feature-requests/600/), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
 
@@ -40,18 +41,16 @@ Sub-tasks:
 Start to use Checkstyle at big projects is a big challenge : 
 - code clean-up (that will be result of Checkstyle validation) usually is out of general development plan. 
 - developers are overloaded with functional issues that cause problems to users, so functional problem are always in priority
-- All fixes have to be applied partly and without pausing releases. 
+- all Checkstyle fixes have to be applied gradually and without pausing releases, but current  [Suppression model](http://checkstyle.sourceforge.net/config.html#SuppressionFilter) is not able allow that easily.
+- mixed code style and using some bad practices are problems only for engineers of project, so priority of such tasks are never be high. Ignoring that two problems affects functional side of project as engineer easily trap into problems with inaccurate code.
 
-At the same time , mixed code style and using some bad practices are problems only for engineers of project, so priority of such tasks are never be high. Ignoring that two problems affects functional side of project as engineer easily trap into problems with inaccurate code.
+All that force engineers to consider Checkstyle as not easy tool to start to use, as it require huge unavoidable code refactoring at the beginning.
 
-All that force engineers to consider using Checkstyle not as easy to start and follow process, but as huge unavoidable code refactoring at the beginning.
+We need to provide to users ability to enforce Rules on newly created files and suppress violations on old/legacy code for some time. Fixed code should stay in clean state even development is going in it, non fixed code should wait its time.
 
-To get out of this virtues circle we could provide users ability to enforce Rules on newly created files and suppress violations on old/legacy code for some time. Fixed code should stay in clean state even development is going in it, non fixed code should wait its time.
-
-[Existing Suppression model](http://checkstyle.sourceforge.net/config.html#SuppressionFilter) is not enough, as we see it from practice.
 We need to create Suppression file generator to ease suppression configuration creation for legacy code.
 
-We need to invent new Suppression model that is flexible to code changes unlike of suppression base on line number in file, it should be based on [AST](http://en.wikipedia.org/wiki/Abstract_syntax_tree) tree structure.
+We need to invent new Suppression model that is flexible to code changes. That will allow user to have legacy code and new code in the same file and not suffer from updateing suppression config on one change. Unlike of suppression base on line number in file, it should be based on [AST](http://en.wikipedia.org/wiki/Abstract_syntax_tree) tree structure.
 
 **Prove of necessity**: [discussion with guava team](https://github.com/google/guava/issues/1891), [discussion with openjdk team](http://mail.openjdk.java.net/pipermail/discuss/2015-January/003626.html), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
 
@@ -73,16 +72,19 @@ We need to invent new Suppression model that is flexible to code changes unlike 
 **Description**:
 
 Regression testing tool:
-We need tool that will do regression testing over existing Checks, ensure that after bug fixing new problems are not introduced. That will help us to be sure in quality of Checks that belong to Google and old Sun convention
+
+We need tool that will do regression testing over existing Checks, ensure that after bug fixing new problems are not introduced. That will help us to be sure in quality of Checks that belong to Google and old Sun convention. Tool should simply generate reprot over specified open-source projects and compare it with previous generated report.
 
 Detailed HTML generator:
-Introduction of new Rule is not that easy process as it require not only UTs and extensive testing over open-source projects.
-Due to simple API, and easy way to write validation Rules, Checkstyle become more and more popular, more and more generic orgnization specific Rules are appear.
-There are already several projects(see links below) that are extensions to Checkstyle, so a lot of Rules are waiting for being integrated to main project and be used by whole Java community in main distribution package
+
+Introduction of new Rule is not that easy process as it require not only Unit Tests and extensive testing over sevelar open-source projects.
+Due to easy way to write validation Rules, Checkstyle become more and more popular, more and more generic and orgnization specific Rules are appear.
+There are already several projects(see links below) that are extensions to Checkstyle, so a lot of Rules are waiting for being integrated to main project and be used by whole Java community in main distribution package.
+
 We need a tool that help us to generate easisy to review validation report to test new Rules on several big projects to ensure that most of cases are covered and there no crashes, [example of possible view](http://checkstyle.sourceforge.net/reports/google-style/guava/).
 
-**Prove of necessity**: [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22), [mail-list thread that describe reason of temporal moratorium on new Rules in Checkstyle](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
-[LINKS TO regression issues](??), [LINK to sevntu repo as Check collector](???) , [LINK to other project ](??) , [LINK to wiki page of Narc](??)
+**Prove of necessity**: [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22), [mail-list thread that describe reason of temporal moratorium on new Rules in Checkstyle](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/), 
+[official sandbox prject with about 40 additional Rules](https://github.com/sevntu-checkstyle/sevntu.checkstyle) , [validation ideas that would be good to have from Groovy experience](https://github.com/checkstyle/checkstyle/wiki/CodeNark-vs-Checkstyle-checks)
 
 ====================================
 
@@ -94,19 +96,20 @@ We need a tool that help us to generate easisy to review validation report to te
 
 **Project type**: code refactoring  ....
 
-**Project goal**: quality and proving idea that following to standards is possible.
+**Project goal**: quality and proving idea that following to standards is possible and beneficial.
 
 **Description**:
-The main principle of quality - use your tool yourself. All Rules that we have should be applied to our code and proved that all bestpractices that our tool detect is possible to follow.
+The main principle of quality - use your tool yourself. All Rules that we have should be applied to our code and proved that all best practices that our tool enforce is possible to follow.
 
-Usage of newly introduced rule on own code helps understand how much problems/refactoring it will introduce. That helps to propose to user a solution for gradual code upgrade or half-automated code update to be compliant with new Rule.
+Usage of newly introduced rule on own code helps understand how much problems/refactoring it will introduce. That helps to propose to user not only detection of problem but also a solution for gradual code upgrade or half-automated code update to be compliant with new Rule.
 
-Contributor who introduce a Rule should upgrade whole Checkstyle code to follow that Rule, so author of Rule need to persuade the whole Checkstyle team not only in necesity of Rule but also in necessity of update on whole Chekstyle code base. Such approach definitely will result in quality of Rules as acceptance will be done few engineers.
+Contributor who introduce a Rule should upgrade whole Checkstyle code to follow that Rule, so author of Rule need to persuade the whole Checkstyle team not only in necesity of Rule but also in necessity of update on whole Checkstyle code base. Such approach definitely will result in quality of Rules as acceptance will be done by few engineers, and first project to completely follow new Rule will be Checkstyle itself.
 
-Apply all available checks over Checkstyle code, enforoce build failure if Rule is present in code and missed in configuration. Before introducing Rule to others Checkstyle need to prove on his own code that such validation make sense and works fine.
+Apply all available checks over Checkstyle code, enforoce build failure if Rule is present in code and missed in configuration. 
 
-Resolve all valitation problems that other tools found - Findbug, PMD, Sonar.
-Adjust build to fail on any FindBug, PMD, Sonar violation (that will speedup process of patch acceptance as most part of code review will be done by that tools) 
+Additioanlly in scope of this project we needto resolve all valitation problems that other tools found - Findbug, PMD, Sonar.
+
+Adjust Checkstyle build to fail on any FindBug, PMD, Sonar violation. That will speedup process of patch acceptance as most part of code review will be done by that tools.
 
 
 **Prove of necessity**: [issue on github pull request with long codereview ..... ](https://github.com/checkstyle/checkstyle/issues/--) [mail-list that show how much code review stages we do before accept new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
@@ -125,16 +128,14 @@ Adjust build to fail on any FindBug, PMD, Sonar violation (that will speedup pro
 **Project goal**: remove dependency to old version of core library
 
 **Description**:
-We use [ANTLR2 library](http://www.antlr2.org/) that was stopped to be supported at 2006 year. We are worried that one day we will not be able to update our Java grammar to new syntax changes of Java language.
-We need to switch Checkstyle to new grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
-That task is very difficult, but it is kind of critical for us as ANTLR2 is not supported and far less efficient, and have bunch of systax analysis limitations that are already resolved in ANTLR4.
+We need to implement for Checkstyle new Java grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
+That task is very difficult, but it is kind of critical for Checkstyle as [ANTLR2 library](http://www.antlr2.org/) is not supported (from 2006) and far less efficient, and have bunch of systax analysis limitations that are already resolved in ANTLR4.
 We also have problem to support current grammar as it is too complicated due to limited parsing abilities of ANTLR2, too much java code chunks are located in grammar.
+New fatures of ANTLR4 that wee need:
+- Antlr4 have bunch of UI told to debug grammar and see how parser will work - [IDE plugins](http://www.antlr.org/tools.html), Parse Tree Inspector UI application from ANTLR distribution package.
+- Antlr4 got a support of [direct left recursion](https://theantlrguy.atlassian.net/wiki/pages/viewpage.action?pageId=1900596) that will simplify grammar signifiantly. We already have a lot warnings of non-deterministic behavior that is not possible to resolved in v2, [example](https://travis-ci.org/checkstyle/checkstyle/jobs/48954009#L617)
 
-**Prove of necessity**:  
-we already have a lot warnings of non-deterministic behavior that is not possible to resolved in v2, [example](https://travis-ci.org/checkstyle/checkstyle/jobs/48954009#L617), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
-Antlr4 have bunch of UI told to debug grammar and see how parser will work - [IDE plugins](http://www.antlr.org/tools.html), Parse Tree Inspector UI application from ANTLR distribution package.
-Antlr4 got a support of [direct left recursion](https://theantlrguy.atlassian.net/wiki/pages/viewpage.action?pageId=1900596) that will simplify grammar signifiantly.
-
+**Prove of necessity**:  [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 ====================================
 
 ### Project Name: Update coverage for Sun code convention
@@ -149,11 +150,11 @@ Antlr4 got a support of [direct left recursion](https://theantlrguy.atlassian.ne
 **Description**:
 [Sun Code Convention](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) and [Documentation Comments Style Guide](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) were one of the first guidelines on how to write a java code, one of document is marked as outdated by date of last update but best practices described there does not have expiration date.
 
-That code convention is partly covered by Checkstyle, we need to recheck it in detail and publicly show that we covered all possible points in the same way as we did with [Goolge Style Guide](http://checkstyle.sourceforge.net/reports/google-style/guava/). A lot was added and changed in Checkstyle from time when that config was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)). 
+That code convention is partly covered by Checkstyle, we need to recheck it in detail and publicly show that we covered all possible points in the same way as we did with [Goolge Style Guide](http://checkstyle.sourceforge.net/reports/google-style/guava/). A lot was added and changed in Checkstyle from time when Sun's config was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)). 
 
 Main development focus will be on JavaDoc part of practices as it was major improvement in Checkstyle during GSoC 2014, that allow to validate documentation comments in precise way.
 
-Result of project should be updated configuration with maximal possible coverage of Sun convension and detailed report at page [Sun's Style](http://checkstyle.sourceforge.net/sun_style.html) to make it looks like [Google's Style](http://checkstyle.sourceforge.net/google_style.html) 
+Result of project should be updated configuration with maximal possible coverage of Sun convension and Comment style guide and detailed report at page [Sun's Style](http://checkstyle.sourceforge.net/sun_style.html) to make it looks like [Google's Style](http://checkstyle.sourceforge.net/google_style.html) 
 
 
 **Prove of necessity**: [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
