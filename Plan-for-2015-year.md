@@ -136,6 +136,7 @@ New fatures of ANTLR4 that wee need:
 - Antlr4 got a support of [direct left recursion](https://theantlrguy.atlassian.net/wiki/pages/viewpage.action?pageId=1900596) that will simplify grammar signifiantly. We already have a lot warnings of non-deterministic behavior that is not possible to resolved in v2, [example](https://travis-ci.org/checkstyle/checkstyle/jobs/48954009#L617)
 
 **Prove of necessity**:  [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
+
 ====================================
 
 ### Project Name: Update coverage for Sun code convention
