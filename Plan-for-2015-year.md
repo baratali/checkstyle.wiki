@@ -15,13 +15,13 @@ Validation for big projects could take a long time, that could force users to no
 Fixing validations issues just before release or ones in a week is not a good idea as it could result in major refactoring and could take significantly more time than during writing a code.
 Validation for compliance to [Google Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html) over whole [Guava project](https://code.google.com/p/guava-libraries) (1700 files) takes about 3 min, over [openjdk](http://openjdk.java.net/projects/jdk9/) (16400 files) sources takes 2 hours 30 min.
 
-Sub-tasks:
-- analyze the whole set of rules and find candidates that are stateless
-- Use standard Java threads or use lightweight threads of [parallel universe](http://docs.paralleluniverse.co/quasar/)
-- update existing Rules that comply multi-thread requirements by special annotation to let Checkstyle run them in multi-thread mode.
-- provide detailed report of performance improvement and how to use new mode and how to design Rule implementation to be multi-thread compliant
-- provide report on how performance could improve after rewriting Rule to multi-thread compliant algorithm.
-- do extensive testing on bunch of open-source projects
+Tasks that are required to be done during project:
+- analyze the whole set of rules and find candidates that are stateless;
+- Use standard Java threads or use lightweight threads of [parallel universe](http://docs.paralleluniverse.co/quasar/) to process java files;
+- update existing Rules that already comply multi-thread requirements by special annotation to let Checkstyle run them in multi-thread mode;
+- provide detailed report of performance improvement and how to use new mode and how to design Rule implementation to be multi-thread compliant;
+- provide report on how performance could improve after rewriting Rule to multi-thread compliant algorithm;
+- do extensive testing on bunch of open-source projects.
 
 **Prove of necessity**: [issue138](https://github.com/checkstyle/checkstyle/issues/138), [issue600](https://sourceforge.net/p/checkstyle/feature-requests/600/), [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
 
