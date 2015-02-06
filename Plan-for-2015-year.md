@@ -15,7 +15,7 @@ Validation for compliance to [Google Style Guide](https://google-styleguide.goog
 
 Tasks that are required to be done during project:
 - analyze the whole set of rules and find candidates that are stateless;
-- Use standard Java threads or use lightweight threads ([parallel universe](http://docs.paralleluniverse.co/quasar/), [Akka](http://akka.io/), ... ) to process java files;
+- Use standard Java threads or use lightweight threads ([Quasar](http://docs.paralleluniverse.co/quasar/), [Akka](http://akka.io/), ... ) to process java files;
 - update existing Rules that already comply multi-thread requirements by special annotation to let Checkstyle run them in multi-thread mode;
 - provide detailed report of performance improvement and how to use new mode and how to design Rule implementation to be multi-thread compliant;
 - provide report on how performance could improve after rewriting Rule to multi-thread compliant algorithm;
