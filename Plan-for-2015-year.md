@@ -79,6 +79,7 @@ We need a tool that help us to generate easy to review validation report to test
 
 **Prove of necessity**: [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22), [mail-list thread that describe reason of temporal moratorium on new Rules in Checkstyle](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ), 
 [official sandbox prject with about 40 additional Rules](https://github.com/sevntu-checkstyle/sevntu.checkstyle) , [validation ideas that would be good to have from Groovy experience](https://github.com/checkstyle/checkstyle/wiki/CodeNark-vs-Checkstyle-checks), [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
+
 ====================================
 
 ### Project Name: Eat Your Own Food
@@ -106,6 +107,7 @@ Adjust Checkstyle build to fail on any FindBug, PMD, Sonar violation. That will 
 
 **Prove of necessity**: [issue on github pull request with long codereview ..... ](https://github.com/checkstyle/checkstyle/issues/--) [mail-list that show how much code review stages we do before accept new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle),
 [bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open), [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
+
 ====================================
 
 ### Project Name: Upgrade Java Grammar from ANTLR2 to ANTLR4
