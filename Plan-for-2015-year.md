@@ -1,9 +1,7 @@
 ### Project Name: Multi-thread mode for Java files processing 
 
 
-**Skills required**:
-- intermediate Java
-- Experience with Checkstyle development, knowledge of Checkstyle code base.
+**Skills required**: intermediate Java, knowledge of Checkstyle code base.
 
 **Project type**: create alternative (multi-thread) way of Java files processing.
 
@@ -29,8 +27,7 @@ Tasks that are required to be done during project:
 
 ### Project Name: Suppression model 
 
-**Skills required**:
-- intermediate Java
+**Skills required**: intermediate Java
 
 **Project type**: new feature implementation
 
@@ -39,18 +36,17 @@ Tasks that are required to be done during project:
 **Description**:
 
 Start to use Checkstyle at big projects is a big challenge: 
-- code clean-up (that will be result of Checkstyle validation) usually is out of general development plan. 
-- developers are overloaded with functional issues that cause problems to users, so functional problem are always in priority
-- all Checkstyle fixes have to be applied gradually and without pausing releases, but current  [Suppression model](http://checkstyle.sourceforge.net/config.html#SuppressionFilter) is not able allow that easily.
-- mixed code style and using some bad practices are problems only for engineers of project, so priority of such tasks are never be high. Ignoring that two problems affects functional side of project as engineer easily trap into problems with inaccurate code.
+- code clean-up (that will be result of Checkstyle validation) usually is out of general development plan; 
+- developers are overloaded with functional issues that cause problems to users, so functional problems are always in priority;
+- all Checkstyle fixes have to be applied gradually and without pausing releases, but current  [Suppression model](http://checkstyle.sourceforge.net/config.html#SuppressionFilter) is not able allow that easily;
 
-All that force engineers to consider Checkstyle as not easy tool to start to use, as it require huge unavoidable code refactoring at the beginning.
+All that force engineers to consider Checkstyle as not easy tool to start to use, as it require huge and unavoidable code refactoring at the beginning.
 
-We need to provide to users ability to enforce Rules on newly created files and suppress violations on old/legacy code for some time. Fixed code should stay in clean state even development is going in it, non-fixed code should wait its time.
+We need to provide to users ability to enforce Rules on newly created code lines and suppress violations on old/legacy code for some time.
+We need to invent new Suppression model that is flexible to code changes. That will allow user to have legacy code and new code in the same file and not suffer from updating suppression configuration on any change. Unlike of suppression base on line number in file, it should be based on [AST](http://en.wikipedia.org
+/wiki/Abstract_syntax_tree) tree structure.
 
 We need to create Suppression file generator to ease suppression configuration creation for legacy code.
-
-We need to invent new Suppression model that is flexible to code changes. That will allow user to have legacy code and new code in the same file and not suffer from updating suppression configuration on any change. Unlike of suppression base on line number in file, it should be based on [AST](http://en.wikipedia.org/wiki/Abstract_syntax_tree) tree structure.
 
 **Prove of necessity**: [discussion with guava team](https://github.com/google/guava/issues/1891), [discussion with openjdk team](http://mail.openjdk.java.net/pipermail/discuss/2015-January/003626.html), [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
 
@@ -61,38 +57,34 @@ We need to invent new Suppression model that is flexible to code changes. That w
 ### Project Name: Regression Testing tool and Detailed HTML report generator
 
 
-**Skills required**:
-- basic Java or Shell or Groovy or Scala
-- basic understanding reason of testing and presenting massive data
+**Skills required**: basic Java or Shell or Groovy or Scala, basic understanding of testing principles
 
 **Project type**: testing tool creation
 
-**Project goal**: enforce quality and ease Rule set extension.
+**Project goal**: enforce quality and ease new Rule acceptance to project.
 
 **Description**:
 
 Regression testing tool:
 
-We need tool that will do regression testing over existing Checks, ensure that after bug fixing new problems are not introduced. That will help us to be sure in quality of Checks that belong to Google and old Sun convention. Tool should simply generate report over specified open-source projects and compare it with previous generated report.
+We need tool that will do regression testing over existing Checks. Tool need to ensure that after fixing an issue new problems are not introduced. That will help us to be sure in quality of Checks that belong to Google and old Sun convention. Tool should simply generate report over specified open-source projects and compare it with previous generated report.
 
-Detailed HTML generator:
+Detailed HTML report generator:
 
-Introduction of new Rule is not that easy process as it require not only Unit Tests and extensive testing over several open-source projects.
-Due to easy way to write validation Rules, Checkstyle become more and more popular, more and more generic and organization specific Rules are appear.
-There are already several projects(see links below) that are extensions to Checkstyle, so a lot of Rules are waiting for being integrated to main project and be used by whole Java community in main distribution package.
+Due to easy way to write validation Rules, Checkstyle become more and more popular. More and more generic and organization specific Rules are appear. There are already several projects(see links below) that are extensions to Checkstyle, so a lot of Rules are waiting for being integrated to main project and be used by whole Java community in main distribution package.
 
-We need a tool that help us to generate easily to review validation report to test new Rules on several big projects to ensure that most of cases are covered and there no crashes, [example of possible view](http://checkstyle.sourceforge.net/reports/google-style/guava/).
+Introduction of new Rule is not that easy process as it require not only Unit Tests but extensive testing over several open-source projects.
 
-**Prove of necessity**: [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22), [mail-list thread that describe reason of temporal moratorium on new Rules in Checkstyle](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ), [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/), 
-[official sandbox prject with about 40 additional Rules](https://github.com/sevntu-checkstyle/sevntu.checkstyle) , [validation ideas that would be good to have from Groovy experience](https://github.com/checkstyle/checkstyle/wiki/CodeNark-vs-Checkstyle-checks)
+We need a tool that help us to generate easy to review validation report to test new Rules on several big projects to ensure that most of cases are covered and there no crashes. Report should be ealisy hosted in web to allow involved engineers review it at any place and at any time, [example of possible view](http://checkstyle.sourceforge.net/reports/google-style/guava/).
 
+**Prove of necessity**: [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22), [mail-list thread that describe reason of temporal moratorium on new Rules in Checkstyle](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ), 
+[official sandbox prject with about 40 additional Rules](https://github.com/sevntu-checkstyle/sevntu.checkstyle) , [validation ideas that would be good to have from Groovy experience](https://github.com/checkstyle/checkstyle/wiki/CodeNark-vs-Checkstyle-checks), [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
 ====================================
 
 ### Project Name: Eat Your Own Food
 
 
-**Skills required**:
-- intermediate Java
+**Skills required**: intermediate Java
 
 **Project type**: code refactoring
 
@@ -112,16 +104,14 @@ Additionally in scope of this project we need to resolve all validation problems
 Adjust Checkstyle build to fail on any FindBug, PMD, Sonar violation. That will speedup process of patch acceptance as most part of code review will be done by that tools.
 
 
-**Prove of necessity**: [issue on github pull request with long codereview ..... ](https://github.com/checkstyle/checkstyle/issues/--) [mail-list that show how much code review stages we do before accept new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle), [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
-[bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open),
+**Prove of necessity**: [issue on github pull request with long codereview ..... ](https://github.com/checkstyle/checkstyle/issues/--) [mail-list that show how much code review stages we do before accept new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle),
+[bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open), [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
 ====================================
 
 ### Project Name: Upgrade Java Grammar from ANTLR2 to ANTLR4
 
 
-**Skills required**:
-- basic Java
-- experience with syntax analysis
+**Skills required**: basic Java and experience with syntax analysis
 
 **Project type**: new feature implementation
 
@@ -141,8 +131,7 @@ New features of ANTLR4 that we need:
 
 ### Project Name: Update coverage for Sun code convention
 
-**Skills required**:
-- basic Java
+**Skills required**: basic Java
 
 **Project type**: new feature implementation
 
