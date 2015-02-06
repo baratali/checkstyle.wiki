@@ -23,7 +23,7 @@ Sub-tasks:
 - provide report on how performance could improve after rewriting Rule to multi-thread compliant algorithm.
 - do extensive testing on bunch of open-source projects
 
-**Prove of necessity**: [issue138](https://github.com/checkstyle/checkstyle/issues/138), [issue600](https://sourceforge.net/p/checkstyle/feature-requests/600/), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
+**Prove of necessity**: [issue138](https://github.com/checkstyle/checkstyle/issues/138), [issue600](https://sourceforge.net/p/checkstyle/feature-requests/600/), [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
 
 ====================================
 
@@ -52,7 +52,7 @@ We need to create Suppression file generator to ease suppression configuration c
 
 We need to invent new Suppression model that is flexible to code changes. That will allow user to have legacy code and new code in the same file and not suffer from updating suppression configuration on any change. Unlike of suppression base on line number in file, it should be based on [AST](http://en.wikipedia.org/wiki/Abstract_syntax_tree) tree structure.
 
-**Prove of necessity**: [discussion with guava team](https://github.com/google/guava/issues/1891), [discussion with openjdk team](http://mail.openjdk.java.net/pipermail/discuss/2015-January/003626.html), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
+**Prove of necessity**: [discussion with guava team](https://github.com/google/guava/issues/1891), [discussion with openjdk team](http://mail.openjdk.java.net/pipermail/discuss/2015-January/003626.html), [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
 
 
 
@@ -83,7 +83,7 @@ There are already several projects(see links below) that are extensions to Check
 
 We need a tool that help us to generate easily to review validation report to test new Rules on several big projects to ensure that most of cases are covered and there no crashes, [example of possible view](http://checkstyle.sourceforge.net/reports/google-style/guava/).
 
-**Prove of necessity**: [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22), [mail-list thread that describe reason of temporal moratorium on new Rules in Checkstyle](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/), 
+**Prove of necessity**: [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22), [mail-list thread that describe reason of temporal moratorium on new Rules in Checkstyle](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ), [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/), 
 [official sandbox prject with about 40 additional Rules](https://github.com/sevntu-checkstyle/sevntu.checkstyle) , [validation ideas that would be good to have from Groovy experience](https://github.com/checkstyle/checkstyle/wiki/CodeNark-vs-Checkstyle-checks)
 
 ====================================
@@ -112,8 +112,8 @@ Additionally in scope of this project we need to resolve all validation problems
 Adjust Checkstyle build to fail on any FindBug, PMD, Sonar violation. That will speedup process of patch acceptance as most part of code review will be done by that tools.
 
 
-**Prove of necessity**: [issue on github pull request with long codereview ..... ](https://github.com/checkstyle/checkstyle/issues/--) [mail-list that show how much code review stages we do before accept new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle), [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
-
+**Prove of necessity**: [issue on github pull request with long codereview ..... ](https://github.com/checkstyle/checkstyle/issues/--) [mail-list that show how much code review stages we do before accept new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle), [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
+[bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open),
 ====================================
 
 ### Project Name: Upgrade Java Grammar from ANTLR2 to ANTLR4
@@ -135,7 +135,7 @@ New features of ANTLR4 that we need:
 - Antlr4 have bunch of UI told to debug grammar and see how parser will work - [IDE plugins](http://www.antlr.org/tools.html), Parse Tree Inspector UI application from ANTLR distribution package.
 - Antlr4 got a support of [direct left recursion](https://theantlrguy.atlassian.net/wiki/pages/viewpage.action?pageId=1900596) that will simplify grammar significantly. We already have a lot warnings of non-deterministic behavior that is not possible to resolved in v2, [example](https://travis-ci.org/checkstyle/checkstyle/jobs/48954009#L617)
 
-**Prove of necessity**:  [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
+**Prove of necessity**:  [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 
 ====================================
 
@@ -158,4 +158,4 @@ Main development focus will be on JavaDoc part of practices as it was major impr
 Result of project should be updated configuration with maximal possible coverage of Sun convention and Comment style guide and detailed report at page [Sun's Style](http://checkstyle.sourceforge.net/sun_style.html) to make it looks like [Google's Style](http://checkstyle.sourceforge.net/google_style.html) 
 
 
-**Prove of necessity**: [survey results](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
+**Prove of necessity**: [javadoc bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[javadoc feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open), [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
