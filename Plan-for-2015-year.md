@@ -105,8 +105,8 @@ Additionally in scope of this project we need to resolve all validation problems
 Adjust Checkstyle build to fail on any FindBug, PMD, Sonar violation. That will speedup process of patch acceptance as most part of code review will be done by that tools.
 
 
-**Prove of necessity**: [issue on github pull request with long codereview ..... ](https://github.com/checkstyle/checkstyle/issues/--) [mail-list that show how much code review stages we do before accept new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle),
-[bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open), [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
+**Prove of necessity**: [issue on github pull request with long codereview](https://github.com/checkstyle/checkstyle/issues/--), [mail-list that show how much code review stages we do before accept new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle), 
+[bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc), [feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc), [issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open), [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
 
 ====================================
 
@@ -149,4 +149,4 @@ Main development focus will be on JavaDoc part of practices as it was major impr
 Result of project should be updated configuration with maximal possible coverage of Sun convention and Comment style guide and detailed report at page [Sun's Style](http://checkstyle.sourceforge.net/sun_style.html) to make it looks like [Google's Style](http://checkstyle.sourceforge.net/google_style.html) 
 
 
-**Prove of necessity**: [javadoc bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[javadoc feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc),[javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open), [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
+**Prove of necessity**: [javadoc bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc), [javadoc feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc), [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open), [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
