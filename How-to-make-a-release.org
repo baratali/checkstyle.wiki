@@ -200,6 +200,9 @@ ssh romanivanov,checkstyle@shell.sourceforge.net
 - Maven Central: Promote the artefacts in the Sonatype Repository to be
   synchronised with the Maven Central. [[https://oss.sonatype.org/#welcome][Login]] and [[http://central.sonatype.org/pages/releasing-the-deployment.html][follow instructions]]. It is not required as you might did that on previous step as "press “Close” and then after a while “Release”".
 
+* Update for test project
+
+update https://github.com/checkstyle/google-style-config-test/blob/master/.travis.yml to point to new version of Checkstyle.
 
 * Final Checks
 
