@@ -202,7 +202,7 @@ ssh romanivanov,checkstyle@shell.sourceforge.net
 
 * Update for test project
 
-update https://github.com/checkstyle/google-style-config-test/blob/master/.travis.yml to point to new version of Checkstyle.
+update [google-style-config-test/.travis.yml](https://github.com/checkstyle/google-style-config-test/blob/master/.travis.yml) to point to new version of Checkstyle.
 
 * Final Checks
 
