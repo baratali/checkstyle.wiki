@@ -77,7 +77,7 @@ Introduction of new Rule is not that easy process as it require not only Unit Te
 We need a tool that help us to generate easy to review validation report to test new Rules on several big projects to ensure that most of cases are covered and there no crashes. Report should be ealisy hosted in web to allow involved engineers review it at any place and at any time, [example of possible view](http://checkstyle.sourceforge.net/reports/google-style/guava/).
 
 **Prove of necessity**: [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22), [mail-list thread that describe reason of temporal moratorium on new Rules in Checkstyle](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ), 
-[official sandbox prject with about 40 additional Rules](https://github.com/sevntu-checkstyle/sevntu.checkstyle) , [validation ideas that would be good to have from Groovy experience](https://github.com/checkstyle/checkstyle/wiki/CodeNark-vs-Checkstyle-checks), [just another custom Rules for Checkstyle](https://github.com/sschaef/checkstyle-teaching), [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
+[official sandbox prject with about 40 additional Rules](https://github.com/sevntu-checkstyle/sevntu.checkstyle) , [validation ideas that would be good to have from Groovy experience](https://github.com/checkstyle/checkstyle/wiki/CodeNark-vs-Checkstyle-checks), just another custom Rules for Checkstyle: [1](https://github.com/sschaef/checkstyle-teaching),[2](https://github.com/Adobe-Consulting-Services/checkstyle-osgi-checks) , [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
 
 ====================================
 
