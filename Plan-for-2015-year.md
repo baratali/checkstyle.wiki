@@ -95,10 +95,10 @@ The main principle of quality - use your tool yourself. All Rules that Checkstyl
 
 Usage of newly introduced rule on own code helps understand how much problems/refactoring it will introduce. That helps to propose to user not only detection of problem but also a solution for gradual code upgrade or half-automated code update to be compliant with new Rule.
 
-Contributor who introduce a Rule should upgrade whole Checkstyle code to follow that Rule, in the same time. Author of Rule need to persuade the whole Checkstyle team not only in necesity of Rule but also in necessity of update on whole Checkstyle code base. Such approach definitely will result in quality of Rules as acceptance will be done by fe,w engineers and first project that completely follow new Rule will be Checkstyle itself.
+Contributor who introduce a Rule should upgrade whole Checkstyle code to follow that Rule, in the same time. Author of Rule need to persuade the whole Checkstyle team not only in necessity of Rule but also in necessity of update on whole Checkstyle code base. Such approach definitely will result in quality of Rules as acceptance will be done by few engineers and first project that completely follow new Rule will be Checkstyle itself.
 
 Additionally in scope of this project we need to resolve all validation problems that other tools found - [Findbug](http://checkstyle.sourceforge.net/findbugs.html), [PMD](http://checkstyle.sourceforge.net/pmd.html), [Sonar](http://nemo.sonarqube.org/dashboard/index/com.puppycrawl.tools:checkstyle).
-Adjust Checkstyle build to fail on any FindBug, PMD, Sonar violation. That will speedup process of patch acceptance as first part of code review will be done automaticlly by that tools.
+Adjust Checkstyle build to fail on any FindBug, PMD, Sonar violation. That will speedup process of patch acceptance as first part of code review will be done automatically by that tools.
 
 
 **Prove of necessity**: [issue on github pull request with long codereview](https://github.com/checkstyle/checkstyle/issues/--); [mail-list that show how much code review stages we do before accept new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle); 
@@ -116,8 +116,8 @@ Adjust Checkstyle build to fail on any FindBug, PMD, Sonar violation. That will 
 **Project goal**: update core library to latest version to simplify Java grammar support
 
 **Description**:
-Checkstyle need to has new Java grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
-That task is very difficult, but it is kind of critical for Checkstyle as [ANTLR2 library](http://www.antlr2.org/) is not supported (from 2006) and far less efficient. Old version has bunch of syntax analysis limitations that are already resolved in ANTLR4.
+Checkstyle need to have new Java grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
+That task is very difficult, but it is kind of critical for Checkstyle as [ANTLR2 library](http://www.antlr2.org/)  is not supported (from 2006) and far less efficient. Old version has bunch of syntax analysis limitations that are already resolved in ANTLR4.
 Our team already have problem to support current grammar as it is too complicated due to limited parsing abilities of ANTLR2, too much java code chunks are located in grammar.
 
 New features of ANTLR4 that we need:
