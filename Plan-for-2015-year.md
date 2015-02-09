@@ -3,7 +3,7 @@
 
 **Skills required**: intermediate Java, knowledge of Checkstyle code base.
 
-**Project type**: create alternative (multi-thread) way of Java files processing.
+**Project type**: new feature implementation
 
 **Project goal**: improve performance of validation by special multi-threading mode for java file processing.
 
@@ -11,12 +11,11 @@
 
 Validation for big projects could take a long time, that could force users to not use Checkstyle during on-commit builds, or stop using in IDEs as it could slow down IDE significantly.
 Fixing validations issues just before release or ones in a week is not a good idea as it could result in major refactoring and could take significantly more time than during writing a code.
-Validation for compliance to [Google Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html) over whole [Guava project](https://code.google.com/p/guava-libraries) (1700 files) takes about 3 min, over [openjdk](http://openjdk.java.net/projects/jdk9/) (16400 files) sources takes 2 hours 30 min.
+Validation for compliance to [Google Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html) over whole [Guava project](https://code.google.com/p/guava-libraries) (1700 files) takes about 3 min, over [openjdk](http://openjdk.java.net/projects/jdk9/) (16400 files) sources takes 2 hours 30 min. Improving performance of validation will make Checkstyle more desirable to use more frequently by use. 
 
 Tasks that are required to be done during project:
-- analyze the whole set of rules and find candidates that are stateless;
+- analyze the whole set of Rules and find candidates that already comply multi-thread requirements by special annotation to let Checkstyle run them in multi-thread mode;
 - Use standard Java threads or use lightweight threads ([Quasar](http://docs.paralleluniverse.co/quasar/), [Akka](http://akka.io/), ... ) to process java files;
-- update existing Rules that already comply multi-thread requirements by special annotation to let Checkstyle run them in multi-thread mode;
 - provide detailed report of performance improvement and how to use new mode and how to design Rule implementation to be multi-thread compliant;
 - provide report on how performance could improve after rewriting Rule to multi-thread compliant algorithm;
 - do extensive testing on bunch of open-source projects.
@@ -67,7 +66,7 @@ We need to create Suppression file generator to ease suppression configuration c
 
 Regression testing tool:
 
-We need tool that will do regression testing over existing Checks. Tool need to ensure that after fixing an issue new problems are not introduced. That will help us to be sure in quality of Checks that belong to Google and old Sun convention. Tool should simply generate report over specified open-source projects and compare it with previous generated report.
+We need tool that will do regression testing over existing Rules. Tool need to ensure that after fixing an issue new problems are not introduced. That will help us to be sure in quality of Rules that belong to Google and old Sun convention. Tool should simply generate report over specified open-source projects and compare it with previous generated report.
 
 Detailed HTML report generator:
 
@@ -87,12 +86,12 @@ We need a tool that help us to generate easy to review validation report to test
 
 **Skills required**: intermediate Java
 
-**Project type**: code refactoring
+**Project type**: infrastructure update, code refactoring
 
 **Project goal**: quality and proving idea that following to standards is possible and beneficial.
 
 **Description**:
-The main principle of quality - use your tool yourself. All Rules that we have should be applied to our code and proved that all best practices that our tool enforce is possible to follow.
+The main principle of quality - use your tool yourself. All Rules that Checkstyle has should be applied to its own code and proved that all best practices that tool propose is possible to follow.
 
 Usage of newly introduced rule on own code helps understand how much problems/refactoring it will introduce. That helps to propose to user not only detection of problem but also a solution for gradual code upgrade or half-automated code update to be compliant with new Rule.
 
