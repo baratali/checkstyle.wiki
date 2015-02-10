@@ -1,9 +1,9 @@
 * [Multi-thread mode for Java files processing ](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-multi-thread-mode-for-java-files-processing)
-* [Suppression model](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-suppression-model)
-* [Regression Testing tool and Detailed HTML report generator](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-regression-testing-tool-and-detailed-html-report-generator)
+* [Flexible Suppression model](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-suppression-model)
+* [Regression Testing Tool and HTML Report Generator](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-regression-testing-tool-and-detailed-html-report-generator)
 * [Eat Your Own Food](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-eat-your-own-food)
 * [Upgrade Java Grammar from ANTLR2 to ANTLR4](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-upgrade-java-grammar-from-antlr2-to-antlr4)
-* [Update coverage for Sun code convention](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-update-coverage-for-sun-code-convention)
+* [Update coverage for Sun code convention and Documentation Comments Style Guide](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-update-coverage-for-sun-code-convention)
 
 
 ***
@@ -35,7 +35,7 @@ Tasks that are required to be done during project:
 
 ====================================
 
-### Project Name: Suppression model 
+### Project Name: Flexible Suppression model 
 
 **Skills required**: intermediate Java
 
@@ -64,7 +64,7 @@ We need to create Suppression file generator to ease suppression configuration c
 
 ====================================
 
-### Project Name: Regression Testing tool and Detailed HTML report generator
+### Project Name: Regression Testing Tool and HTML Report Generator
 
 
 **Skills required**: basic Java or Shell or Groovy or Scala, basic understanding of testing principles
@@ -134,12 +134,12 @@ Our team already have problem to support current grammar as it is too complicate
 New features of ANTLR4 that we need:
 - Antlr4 have bunch of UI told to debug grammar and see how parser will work - [IDE plugins](http://www.antlr.org/tools.html), Parse Tree Inspector UI application from ANTLR distribution package.
 - Antlr4 got a support of [direct left recursion](https://theantlrguy.atlassian.net/wiki/pages/viewpage.action?pageId=1900596) that will simplify grammar significantly. We already have a lot warnings of non-deterministic behavior that is not possible to resolve in ANTLR2, [example](https://travis-ci.org/checkstyle/checkstyle/jobs/48954009#L617).
-
+Detailed
 **Prove of necessity**:  [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 
 ====================================
 
-### Project Name: Update coverage for Sun code convention
+### Project Name: Update coverage for Sun code convention and Documentation Comments Style Guide
 
 **Skills required**: basic Java
 
@@ -150,7 +150,7 @@ New features of ANTLR4 that we need:
 **Description**:
 [Sun Code Convention](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) and [Documentation Comments Style Guide](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) were one of the first guidelines on how to write a java code, one of document is marked as outdated by date (of last update in it) but best practices described there does not have expiration date.
 
-That code convention is partly covered by Checkstyle, we need to recheck it in detail and publicly show that we covered all possible points in the same way as we did that with [Goolge Style Guide](http://checkstyle.sourceforge.net/reports/google-style/guava/). A lot was added and changed in Checkstyle from time when Sun's configuration was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)). 
+That code convention is partly covered by Checkstyle, we need to recheck it in detail and publicly show that we covered all possible points in the same way as we did that with [Goolge Style Guide](http://checkstyle.sourceforge.net/reports/google-style/guava/). A lot was added and changed in Checkstyle from time when Sun's configuration was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)). Detailed
 
 Main development focus will be on JavaDoc part of practices as it was major improvement in Checkstyle during GSoC 2014, that allow to validate documentation comments in precise way.
 
