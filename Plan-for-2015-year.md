@@ -20,7 +20,7 @@
 
 **Description**:
 
-Validation for big projects could take a long time, that could force users to not use Checkstyle during on-commit builds, or stop using in IDEs as it could slow down IDE significantly.
+Validation for big projects could take a long time that could force users to not use Checkstyle during on-commit builds, or stop using in IDEs as it could slow down IDE significantly.
 Fixing validations issues just before release or ones in a week is not a good idea as it could result in major refactoring and could take significantly more time than during writing a code.
 Validation for compliance to [Google Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html) over whole [Guava project](https://code.google.com/p/guava-libraries) (1700 files) takes about 3 min, over [openjdk](http://openjdk.java.net/projects/jdk9/) (16400 files) sources takes 2 hours 30 min. Improving performance of validation will make Checkstyle more desirable tool to use by users. 
 
@@ -81,9 +81,9 @@ We need tool that will do regression testing over existing Rules. Tool need to e
 
 Detailed HTML report generator:
 
-Due to easy way to write validation Rules, Checkstyle become more and more popular. More and more generic and organization specific Rules are appear. There are already several projects(see links below) that are extensions to Checkstyle, so a lot of Rules are waiting for being integrated to main project and be used by whole Java community in main distribution package.
+Due to easy way to write validation Rules, Checkstyle become more and more popular. More and more generic and organization specific Rules are appear. There are already several projects (see links below) that are extensions to Checkstyle, so a lot of Rules are waiting for being integrated to main project and be used by whole Java community in main distribution package.
 
-Introduction of new Rule is not that easy process as it require not only Unit Tests but extensive testing over several open-source projects.
+Introduction of new Rule is not that easy process as it requires not only Unit Tests but extensive testing over several open-source projects.
 
 We need a tool that help us to generate easy to review validation report to test new Rules on several big projects to ensure that most of cases are covered and there no crashes. Report should be ealisy hosted in web to allow involved engineers review it at any place and at any time, [example of possible view](http://checkstyle.sourceforge.net/reports/google-style/guava/).
 
@@ -102,17 +102,17 @@ We need a tool that help us to generate easy to review validation report to test
 **Project goal**: quality and proving idea that following to standards is possible and beneficial.
 
 **Description**:
-The main principle of quality - use your tool yourself. All Rules that Checkstyle has should be applied to its own code and proved that all best practices that tool propose is possible to follow, fail the build if Rule is present in code and missed in configuration that recheck whole code.
+The main principle of quality - use your tool yourself. All Rules that Checkstyle has should be applied to its own code and proved that all best practices that tool proposes is possible to follow, fail the build if Rule is present in code and missed in configuration that recheck whole code.
 
 Usage of newly introduced rule on own code helps understand how much problems/refactoring it will introduce. That helps to propose to user not only detection of problem but also a solution for gradual code upgrade or half-automated code update to be compliant with new Rule.
 
-Contributor who introduce a Rule should upgrade whole Checkstyle code to follow that Rule, in the same time. Author of Rule need to persuade the whole Checkstyle team not only in necessity of Rule but also in necessity of update on whole Checkstyle code base. Such approach definitely will result in quality of Rules as acceptance will be done by few engineers and first project that completely follow new Rule will be Checkstyle itself.
+Contributor who introduces a Rule should upgrade whole Checkstyle code to follow that Rule, in the same time. Author of Rule need to persuade the whole Checkstyle team not only in necessity of Rule but also in necessity of update on whole Checkstyle code base. Such approach definitely will result in quality of Rules as acceptance will be done by few engineers and first project that completely follow new Rule will be Checkstyle itself.
 
 Additionally in scope of this project we need to resolve all validation problems that other tools found - [Findbug](http://checkstyle.sourceforge.net/findbugs.html), [PMD](http://checkstyle.sourceforge.net/pmd.html), [Sonar](http://nemo.sonarqube.org/dashboard/index/com.puppycrawl.tools:checkstyle).
 Adjust Checkstyle build to fail on any FindBug, PMD, Sonar violation. That will speedup process of patch acceptance as first part of code review will be done automatically by that tools.
 
 
-**Prove of necessity**: [issue on github pull request with long codereview](https://github.com/checkstyle/checkstyle/issues/--); [mail-list that show how much code review stages we do before accept new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle); 
+**Prove of necessity**: [issue on github pull request with long code-review](https://github.com/checkstyle/checkstyle/issues/--); [mail-list that show how much code review stages we do before accept new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle); 
 [bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc); [feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc); [issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
 
 ====================================
