@@ -1,9 +1,9 @@
 * [Multi-thread mode for Java files processing ](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-multi-thread-mode-for-java-files-processing)
-* [Flexible Suppression model](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-suppression-model)
-* [Regression Testing Tool and HTML Report Generator](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-regression-testing-tool-and-detailed-html-report-generator)
+* [Flexible Suppression model](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-flexible-suppression-model)
+* [Regression Testing Tool and HTML Report Generator](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-regression-testing-tool-and-html-report-generator)
 * [Eat Your Own Food](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-eat-your-own-food)
 * [Upgrade Java Grammar from ANTLR2 to ANTLR4](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-upgrade-java-grammar-from-antlr2-to-antlr4)
-* [Update coverage for Sun code convention and Documentation Comments Style Guide](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-update-coverage-for-sun-code-convention)
+* [Update coverage for Sun code convention and Documentation Comments Style Guide](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-update-coverage-for-sun-code-convention-and-documentation-comments-style-guide)
 
 
 ***
