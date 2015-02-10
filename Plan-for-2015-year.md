@@ -29,7 +29,7 @@ Tasks that are required to be done during project:
 - Use standard Java threads or use lightweight threads ([Quasar](http://docs.paralleluniverse.co/quasar/), [Akka](http://akka.io/), ... ) to process java files;
 - provide detailed report of performance improvement and how to use new mode and how to design Rule implementation to be multi-thread compliant;
 - provide report on how performance could improve after rewriting Rule to multi-thread compliant algorithm;
-- do extensive testing on bunch of open-source projects.
+- extensive testing on bunch of open-source projects.
 
 **Prove of necessity**: [issue138](https://github.com/checkstyle/checkstyle/issues/138); [issue600](https://sourceforge.net/p/checkstyle/feature-requests/600/); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
 
