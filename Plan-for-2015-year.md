@@ -1,3 +1,14 @@
+* [Multi-thread mode for Java files processing ](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-multi-thread-mode-for-java-files-processing)
+* [Suppression model](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-suppression-model)
+* [Regression Testing tool and Detailed HTML report generator](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-regression-testing-tool-and-detailed-html-report-generator)
+* [Eat Your Own Food](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-eat-your-own-food)
+* [Upgrade Java Grammar from ANTLR2 to ANTLR4](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-upgrade-java-grammar-from-antlr2-to-antlr4)
+* [Update coverage for Sun code convention](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-update-coverage-for-sun-code-convention)
+
+
+***
+
+
 ### Project Name: Multi-thread mode for Java files processing 
 
 
