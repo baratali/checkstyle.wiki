@@ -140,8 +140,7 @@ During the practice we will explain why clean code and our project matter and ho
 Once they gain this knowledge of clean and coherent coding they will never tolerate messy coding of their colleagues. They will come back to Checkstyle (what they are already do) to extend it with new messy code detected modules. Possibly that modules will be welcomed by Java community. Checkstyle is like spell checker in your word processor application - you never turn it off even you are proficient in spelling, and you always extend its dictionary with new words.
 
 ### Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
-Aleksey Pesternikov (apesterniko....) 
-Dmytro Voytenko (dvoytenk...)
+
 
 ### Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.
 No
