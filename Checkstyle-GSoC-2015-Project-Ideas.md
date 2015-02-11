@@ -31,7 +31,7 @@ Tasks that are required to be done during project:
 - provide report on how performance could improve after rewriting Rule to multi-thread compliant algorithm;
 - extensive testing on bunch of open-source projects.
 
-**Prove of necessity**: [issue138](https://github.com/checkstyle/checkstyle/issues/138); [issue600](https://sourceforge.net/p/checkstyle/feature-requests/600/); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
+**Prove of necessity**: [issue138](https://github.com/checkstyle/checkstyle/issues/138); [issue600](https://sourceforge.net/p/checkstyle/feature-requests/600/); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 
 ====================================
 
@@ -58,7 +58,7 @@ We need to invent new Suppression model that is flexible to code changes. That w
 
 We need to create Suppression file generator to ease suppression configuration creation for legacy code.
 
-**Prove of necessity**: [discussion with guava team](https://github.com/google/guava/issues/1891); [discussion with openjdk team](http://mail.openjdk.java.net/pipermail/discuss/2015-January/003626.html); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
+**Prove of necessity**: [discussion with guava team](https://github.com/google/guava/issues/1891); [discussion with openjdk team](http://mail.openjdk.java.net/pipermail/discuss/2015-January/003626.html); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 
 
 
@@ -88,7 +88,7 @@ Introduction of new Rule is not that easy process as it requires not only Unit T
 We need a tool that help us to generate easy to review validation report to test new Rules on several big projects to ensure that most of cases are covered and there no crashes. Report should be ealisy hosted in web to allow involved engineers review it at any place and at any time, [example of possible view](http://checkstyle.sourceforge.net/reports/google-style/guava/).
 
 **Prove of necessity**: [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22); [mail-list thread that describe reason of temporal moratorium on new Rules in Checkstyle](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ); 
-[official sandbox prject with about 40 additional Rules](https://github.com/sevntu-checkstyle/sevntu.checkstyle) ; [validation ideas that would be good to have from Groovy experience](https://github.com/checkstyle/checkstyle/wiki/CodeNark-vs-Checkstyle-checks); just another custom Rules for Checkstyle: [1](https://github.com/sschaef/checkstyle-teaching), [2](https://github.com/Adobe-Consulting-Services/checkstyle-osgi-checks), [3](https://github.com/sschaef/checkstyle-teaching), [3](https://github.com/jboss-soa-qa/checkstyle-extension), [4](https://github.com/shyiko/checkstyle-nonstandard), [5](https://github.com/uw-loci/loci-checkstyle), [6](https://github.com/hornetq/hornetq-checkstyle-checks), ... ; [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
+[official sandbox prject with about 40 additional Rules](https://github.com/sevntu-checkstyle/sevntu.checkstyle) ; [validation ideas that would be good to have from Groovy experience](https://github.com/checkstyle/checkstyle/wiki/CodeNark-vs-Checkstyle-checks); just another custom Rules for Checkstyle: [1](https://github.com/sschaef/checkstyle-teaching), [2](https://github.com/Adobe-Consulting-Services/checkstyle-osgi-checks), [3](https://github.com/sschaef/checkstyle-teaching), [3](https://github.com/jboss-soa-qa/checkstyle-extension), [4](https://github.com/shyiko/checkstyle-nonstandard), [5](https://github.com/uw-loci/loci-checkstyle), [6](https://github.com/hornetq/hornetq-checkstyle-checks), ... ; [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 
 ====================================
 
@@ -113,7 +113,7 @@ Adjust Checkstyle build to fail on any FindBug, PMD, Sonar violation. That will 
 
 
 **Prove of necessity**: [issue on github pull request with long code-review](https://github.com/checkstyle/checkstyle/issues/--); [mail-list that show how much code review stages we do before accept new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle); 
-[bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc); [feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc); [issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
+[bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc); [feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc); [issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 
 ====================================
 
@@ -158,4 +158,4 @@ Main development focus will be on JavaDoc part of practices as it was major impr
 Result of project should be updated configuration with maximal possible coverage of Sun convention and Comment style guide and detailed report at page [Sun's Style](http://checkstyle.sourceforge.net/sun_style.html) to make it looks like [Google's Style](http://checkstyle.sourceforge.net/google_style.html).
 
 
-**Prove of necessity**: [javadoc bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc); [javadoc feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc); [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
+**Prove of necessity**: [javadoc bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc); [javadoc feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc); [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
