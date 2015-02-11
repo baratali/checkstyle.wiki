@@ -108,7 +108,7 @@ Usage of newly introduced rule on own code helps understand how much problems/re
 
 Contributor who introduces a Rule should upgrade whole Checkstyle code to follow that Rule, in the same time. Author of Rule need to persuade the whole Checkstyle team not only in necessity of Rule but also in necessity of update on whole Checkstyle code base. Such approach definitely will result in quality of Rules as acceptance will be done by few engineers and first project that completely follow new Rule will be Checkstyle itself.
 
-Additionally in scope of this project we need to resolve all validation problems that other tools found - [Findbug](http://checkstyle.sourceforge.net/findbugs.html), [PMD](http://checkstyle.sourceforge.net/pmd.html), [Sonar](http://nemo.sonarqube.org/dashboard/index/com.puppycrawl.tools:checkstyle).
+Additionally in scope of this project we need to resolve all validation problems that other tools found - [Findbug](http://checkstyle.sourceforge.net/findbugs.html), [PMD](http://checkstyle.sourceforge.net/pmd.html), [Sonar](http://nemo.sonarqube.org/dashboard/index/com.puppycrawl.tools:checkstyle), [DSM](http://checkstyle.sourceforge.net/dsm/index.html).
 Adjust Checkstyle build to fail on any FindBug, PMD, Sonar violation. That will speedup process of patch acceptance as first part of code review will be done automatically by that tools.
 
 
