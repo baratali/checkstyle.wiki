@@ -1,6 +1,6 @@
 * [Multi-thread mode for Java files processing ](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-multi-thread-mode-for-java-files-processing)
 * [Flexible Suppression model](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-flexible-suppression-model)
-* [Regression Testing Tool and HTML Report Generator](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-regression-testing-tool-and-html-report-generator)
+* [Regression Testing Tool and HTML Report Generator](hthttp://checkstyle.sourceforge.net/dsm/index.htmltps://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-regression-testing-tool-and-html-report-generator)
 * [Eat Your Own Food](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-eat-your-own-food)
 * [Upgrade Java Grammar from ANTLR2 to ANTLR4](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-upgrade-java-grammar-from-antlr2-to-antlr4)
 * [Update coverage for Sun code convention and Documentation Comments Style Guide](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-update-coverage-for-sun-code-convention-and-documentation-comments-style-guide)
@@ -22,7 +22,7 @@
 
 Validation for big projects could take a long time that could force users to not use Checkstyle during on-commit builds, or stop using in IDEs as it could slow down IDE significantly.
 Fixing validations issues just before release or ones in a week is not a good idea as it could result in major refactoring and could take significantly more time than during writing a code.
-Validation for compliance to [Google Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html) over whole [Guava project](https://code.google.com/p/guava-libraries) (1700 files) takes about 3 min, over [openjdk](http://openjdk.java.net/projects/jdk9/) (16400 files) sources takes 2 hours 30 min. Improving performance of validation will make Checkstyle more desirable tool to use by users. 
+Validation for compliance to [Google Java Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html) over whole [Guava project](https://code.google.com/p/guava-libraries) (1700 files) takes about 3 min, over [openjdk](http://openjdk.java.net/projects/jdk9/) (16400 files) sources takes 2 hours 30 min. Improving performance of validation will make Checkstyle more desirable tool to use by users. 
 
 Tasks that are required to be done during project:
 - analyze the whole set of Rules and find candidates that already comply multi-thread requirements by special annotation to let Checkstyle run them in multi-thread mode;
