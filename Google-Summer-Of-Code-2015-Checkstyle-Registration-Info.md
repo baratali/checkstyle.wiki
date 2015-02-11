@@ -41,7 +41,7 @@ https://0.gravatar.com/avatar/b9230a2c439de7ab51223bd2e6ccffcd?d=https%3A%2F%2Fi
 _URL to the logo of the organization. Please ensure that the provided image is smaller than 65px65px._
 
 ### Ideas list *
-https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2014-Project-Ideas 
+https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2015-Project-Ideas
 
 _The URL to a page with list of ideas for projects for this organization.This is the most important part of your application. You can read about ideas lists on the FAQs_
 
@@ -71,6 +71,8 @@ _URL to the Google+ page of the organization._
 
 ### Twitter URL
 
+https://twitter.com/checkstyle_java
+
 _URL of the Twitter page of the organization._
 
 ### Blog page
@@ -83,10 +85,12 @@ _URL to the Facebook page of the organization._
 
 ### Veteran organization
 
+Checkbox selected
+
 _Check this field if the organization has participated in a previous instance of the program._
 
 ### Backup administrator*
-alezandr
+ruslan
 
 _*Username of the user who will also serve as administrator for this organization. Please note that the user must have created a profile for the current program in order to be eligible. The organization will be allowed to assign more administrators upon acceptance into the program._
 
@@ -106,14 +110,14 @@ Our main goal is to involve students in development of Open Source, show them th
 Previously our team has had difficulty keeping constant interest within diligent students in our organization, as students always tend to find a paid job during their summer break instead of volunteering. But even without competitive financial encouragement, we manage to keep students working with us mainly by offering real-life practical experience and knowledge. We would like to increase speed of task implementation. With Google's financial encouragement we could let students spend the whole summer focusing on tasks that are in high demand for Java community.
 
 ### How many potential mentors do you have for this year's program? What criteria did you use to select them?*
-2 mentors.
+5 mentors.
 Current developers of Checkstyle will be mentors for students. They are mentioned in proposal page and already agreed to work with students. I, as administrator, will help all students too. Back-up administrator could play a backup mentor role as well.
 
 ### What is your plan for dealing with disappearing students?*
 Now our students have a flexible schedule, as they are not paid. We thank them for any contribution and keep in contact by exchanging e-mails ones in two weeks or by receiving notification that a student has put on hold his participation for some period of time. But in GSoC there will be additional financial encouragement from Google, so schedule will not be that free. Our view:
 
- -   we will transfer all our current private e-mail communication to open platform (in our mail list), enabling each student to discuss problems separately and transparently to all mentors.
- -   students will report to mentors twice a week about their status/achievements, they will have to do each day of “push” to repository to avoid loss of sources. Their remote repositories will be published in mail-list.
+ -   we do not have private e-mail communication all communications are done at open platform (in our mail list), enabling each student to discuss problems separately and transparently to all mentors.
+ -   students will report to mentors twice a week about their status/achievements, they will have to do each day of “push” to repository to avoid loss of sources. Their remote repositories will be published in mail-list. If progress on project is not as quick as desirable, we switch student to each day report or even twice a day to let mentors from different time zones do code-review after report and promptly give feedback.
  -   we will exchange cell phone numbers with students and additional emails to have more options to be in touch.
  -   if student does not respond to mail-list (or private e-mail) and does not write a state-report once in a week, he receives public warning on mail-list. After a week of silence we will use alternative ways of communications (phone, private e-mails). If none of them works, student gets a second warning in mail-list. If he does not appear at Milestone, he is disqualified and I report to Google about this (prove is in mail-list, push history is in github).
 
@@ -135,18 +139,19 @@ During the practice we will explain why clean code and our project matter and ho
 Once they gain this knowledge of clean and coherent coding they will never tolerate messy coding of their colleagues. They will come back to Checkstyle (what they are already do) to extend it with new messy code detected modules. Possibly that modules will be welcomed by Java community. Checkstyle is like spell checker in your word processor application - you never turn it off even you are proficient in spelling, and you always extend its dictionary with new words.
 
 ### Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
-Aleksey Pesternikov (apesternikov@....) 
-Dmytro Voytenko (dvoytenko@...)
+Aleksey Pesternikov (apesterniko....) 
+Dmytro Voytenko (dvoytenk...)
 
 ### Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.
 No
 
 ### If you chose "veteran" in the organization profile dropdown, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.
 
+Checkstyle organization partisipated at GSoC 2014 for the first time. We had 3 students, all students are completed their tasks sucessfully. All students code were merged to main repository and released to public after GSoC is completed.
+
 ### If you are a new organization, have you applied in the past? If so, for what year(s)?
 No
 
 ### Is there anything else we should know or you'd like to tell us that doesn't fit anywhere else on the application?
-Checkstyle project could easily automatically check almost all rules of Google's Java Style guide - http://google-styleguide.googlecode.com/svn/trunk/javaguide.html.
-After completion of our proposals even chapters "4.8.6 Comments", "7 Javadoc" .
+
 
