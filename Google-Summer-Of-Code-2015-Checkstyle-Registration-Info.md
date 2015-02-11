@@ -36,7 +36,8 @@ _The main license which is used by this organization._
 
 
 ### Logo URL
-https://0.gravatar.com/avatar/b9230a2c439de7ab51223bd2e6ccffcd?d=https%3A%2F%2Fidenticons.github.com%2Fb112efc5b97b58d17fbcdd65e6a487f6.png&r=x&s=64
+
+https://s.gravatar.com/avatar/b9230a2c439de7ab51223bd2e6ccffcd?s=64
 
 _URL to the logo of the organization. Please ensure that the provided image is smaller than 65px65px._
 
