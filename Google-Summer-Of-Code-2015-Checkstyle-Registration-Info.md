@@ -94,7 +94,7 @@ _*Username of the user who will also serve as administrator for this organizatio
 Checkbox selected
 
 
-===================================== Questionnaire application ===========================
+=================== Questionnaire application ===========================
 
 \* fields required
 
