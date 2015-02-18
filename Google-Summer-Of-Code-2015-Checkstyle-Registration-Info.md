@@ -147,16 +147,9 @@ Once they gain this knowledge of clean and coherent coding they will never toler
 ### Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.
 No
 
-### If you chose "veteran" in the organization profile dropdown, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.
-
-Checkstyle organization partisipated at GSoC 2014 for the first time. We had 3 students, all students are completed their tasks sucessfully. All students code were merged to main repository and released to public after GSoC is completed.
-
-### If you are a new organization, have you applied in the past? If so, for what year(s)?
-No
-
 ### Is there anything else we should know or you'd like to tell us that doesn't fit anywhere else on the application?
 
-==========================================
+
 
 
 ==================== Logo ===========================
