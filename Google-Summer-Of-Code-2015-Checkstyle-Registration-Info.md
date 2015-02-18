@@ -98,8 +98,16 @@ Checkbox selected
 
 \* fields required
 
+### If you did not choose "veteran" in the checkbox, have you applied in the past? If so, for what year(s)?
+
+2014
+
+### If you chose "veteran" in the checkbox, please summarize your involvement in Google Summer of Code and the successes and challenges of your participation. Please also list your pass/fail rate for each year.
+
+Checkstyle organization participated at GSoC 2014 for the first time. We had 3 students, all students are completed their tasks successfully. All students code were merged to main repository and released to public after GSoC is completed.
 
 ### Why is your organization applying to participate in Google Summer of Code 2014? What do you hope to gain by participating?*
+
 Our main goal is to involve students in development of Open Source, show them that the best approach to gain deep knowledge of programming language is by participating in development of static code analysis. We aim to instill habit to write ease-to-read code by sharing knowledge of best practices in software development while investigating Checkstyle's validations and extending Checkstyle with new modules that catch bad practices.
 
 Previously our team has had difficulty keeping constant interest within diligent students in our organization, as students always tend to find a paid job during their summer break instead of volunteering. But even without competitive financial encouragement, we manage to keep students working with us mainly by offering real-life practical experience and knowledge. We would like to increase speed of task implementation. With Google's financial encouragement we could let students spend the whole summer focusing on tasks that are in high demand for Java community.
