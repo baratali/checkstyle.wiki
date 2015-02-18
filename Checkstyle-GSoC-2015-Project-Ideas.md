@@ -41,19 +41,19 @@ Tasks to be done during project:
 
 **Project type**: new feature implementation
 
-**Project goal**: ease user experience on introducing Checkstyle to a project.
+**Project goal**: to ease user experience in introducing Checkstyle to a project.
 
 **Description**:
 
-Start to use Checkstyle at big projects is a big challenge: 
-- code clean-up (that will be result of Checkstyle validation) usually is out of general development plan; 
-- developers are overloaded with functional issues that cause problems to users, so functional problems are always in priority;
-- all Checkstyle fixes have to be applied gradually and without pausing releases, but current  [Suppression model](http://checkstyle.sourceforge.net/config.html#SuppressionFilter) is not able allow that easily;
+To start using Checkstyle in big projects is a big challenge: 
+- code clean-up (that will be a result of Checkstyle validation) is usually out of project development plan; 
+- developers are overloaded with functional issues that cause problems to users, so functional problems are always a priority;
+- all Checkstyle fixes have to be applied gradually and without postponing releases, but current  [Suppression model](http://checkstyle.sourceforge.net/config.html#SuppressionFilter) is not able to allow to do this easily;
 
-All that force engineers to consider Checkstyle as not easy tool to start to use, as it require huge and unavoidable code refactoring at the beginning.
+The only thing that made think of Checkstyle as not easy tool to start to use is that is requires huge and unavoidable code refactoring at the beginning.
 
-We need to provide to users ability to enforce Rules on newly created code lines and suppress violations on old/legacy code till engineers are ready for clean-up.
-We need to invent new Suppression model that is flexible to code changes. That will allow user to have legacy code and new code in the same file and not suffer from updating suppression configuration on any code changes. Unlike of suppression base on line number in file, it should be based on [Abstract Syntax Tree (AST) ](http://en.wikipedia.org
+We need to provide users and ability to enforce Rules on newly created code lines and suppress violations on old/legacy code till engineers are ready for clean-up.
+We need to invent new Suppression model that is flexible to code changes. This will allow user to have legacy code and new code in the same file and not suffer from updating suppression configuration on any code changes. Unlike of suppression base on line number in file, new model should be based on [Abstract Syntax Tree (AST) ](http://en.wikipedia.org
 /wiki/Abstract_syntax_tree) structure.
 
 We need to create Suppression file generator to ease suppression configuration creation for legacy code.
