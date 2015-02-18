@@ -53,7 +53,9 @@ Note how the id element in the server element in settings.xml is identical to th
 - Complete code freeze should be announced.
 - Recheck that copyright is updated:
 ```
-find . -type f -name *.java -o -name *.header -exec sed -i "s/^\/\/ Copyright (C) 2001-2014 original author or authors.$/\/\/ Copyright (C) 2001-2015 the original author or authors./g" {} +
+find . -type f -name *.java -o -name *.header -exec sed -i \
+   "s/^\/\/ Copyright (C) 2001-2014 original author or authors.$/\/\/ Copyright (C) 2001-2015 the original author or authors./g" \
+   {} +
 ```
 - Admin need to prepare Release notes at [[https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/releasenotes.xml][web site template]]. Following command helps to collect changes:
 ```
