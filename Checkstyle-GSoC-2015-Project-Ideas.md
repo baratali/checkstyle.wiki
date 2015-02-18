@@ -3,7 +3,7 @@
 * [Regression Testing Tool and HTML Report Generator](hthttp://checkstyle.sourceforge.net/dsm/index.htmltps://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-regression-testing-tool-and-html-report-generator)
 * [Practice What You Preach](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2015-Project-Ideas#project-name-practice-what-you-preach)
 * [Upgrade Java Grammar from ANTLR2 to ANTLR4](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-upgrade-java-grammar-from-antlr2-to-antlr4)
-* [Update coverage for Sun code convention and Documentation Comments Style Guide](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-update-coverage-for-sun-code-convention-and-documentation-comments-style-guide)
+* [Sun Code Convention and Documentation Comments Style Guide](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2015-Project-Ideas#project-name-sun-code-convention-and-documentation-comments-style-guide)
 
 
 ***
