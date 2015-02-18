@@ -35,12 +35,6 @@ GNU Library or "Lesser" General Public License version 2.0 (LGPLv2)
 _The main license which is used by this organization._
 
 
-### Logo URL
-
-https://s.gravatar.com/avatar/b9230a2c439de7ab51223bd2e6ccffcd?s=64
-
-_URL to the logo of the organization. Please ensure that the provided image is smaller than 65px65px._
-
 ### Ideas list *
 https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2015-Project-Ideas
 
@@ -154,4 +148,13 @@ No
 
 ### Is there anything else we should know or you'd like to tell us that doesn't fit anywhere else on the application?
 
+==========================================
 
+
+==================== Logo ===========================
+
+### Logo URL
+
+https://github.com/checkstyle/resources/blob/master/img/checkstyle_logo_small_256x256.png
+
+_Select an image file with logo of the organization. Please provide a 256px256px image or ensure that the image will scale cleanly to that size. Supported formats are JPG, PNG, WEBP._
