@@ -1,7 +1,7 @@
 * [Multi-thread mode for Java files processing ](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-multi-thread-mode-for-java-files-processing)
 * [Flexible Suppression model](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-flexible-suppression-model)
 * [Regression Testing Tool and HTML Report Generator](hthttp://checkstyle.sourceforge.net/dsm/index.htmltps://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-regression-testing-tool-and-html-report-generator)
-* [Eat Your Own Food](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-eat-your-own-food)
+* [Practice What You Preach](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2015-Project-Ideas#project-name-practice-what-you-preach)
 * [Upgrade Java Grammar from ANTLR2 to ANTLR4](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-upgrade-java-grammar-from-antlr2-to-antlr4)
 * [Update coverage for Sun code convention and Documentation Comments Style Guide](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-update-coverage-for-sun-code-convention-and-documentation-comments-style-guide)
 
@@ -124,38 +124,38 @@ Adjust Checkstyle build to fail on any FindBug, PMD, Sonar violation. That will 
 
 **Project type**: new feature implementation
 
-**Project goal**: update core library to latest version to simplify Java grammar support
+**Project goal**: to update core library to the latest version in order to simplify Java grammar support
 
 **Description**:
-Checkstyle need to have new Java grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
-That task is very difficult, but it is kind of critical for Checkstyle as [ANTLR2 library](http://www.antlr2.org/)  is not supported (from 2006) and far less efficient. Old version has bunch of syntax analysis limitations that are already resolved in ANTLR4.
-Our team already have problem to support current grammar as it is too complicated due to limited parsing abilities of ANTLR2, too much java code chunks are located in grammar.
+Checkstyle needs to have new Java grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
+This task is very difficult, but it is kind of critical for Checkstyle as [ANTLR2 library](http://www.antlr2.org/)  is not supported (from 2006) and is far less efficient. Old version has a bunch of syntax analysis limitations that have already been resolved in ANTLR4.
+Our team is already have experiencing difficulties to support current grammar as it is too complicated due to limited parsing abilities of ANTLR2.
 
 New features of ANTLR4 that we need:
-- Antlr4 have bunch of UI told to debug grammar and see how parser will work - [IDE plugins](http://www.antlr.org/tools.html), Parse Tree Inspector UI application from ANTLR distribution package.
-- Antlr4 got a support of [direct left recursion](https://theantlrguy.atlassian.net/wiki/pages/viewpage.action?pageId=1900596) that will simplify grammar significantly. We already have a lot warnings of non-deterministic behavior that is not possible to resolve in ANTLR2, [example](https://travis-ci.org/checkstyle/checkstyle/jobs/48954009#L617).
-Detailed
+- Antlr4 have bunch of UI tool to debug grammar and see how parser will work - [IDE plugins](http://www.antlr.org/tools.html), Parse Tree Inspector UI application from ANTLR distribution package.
+- Antlr4 got a support of [direct left recursion](https://theantlrguy.atlassian.net/wiki/pages/viewpage.action?pageId=1900596) that will simplify grammar significantly. We already have a lot warnings of non-deterministic behaviour that is not possible to resolve in ANTLR2, [example](https://travis-ci.org/checkstyle/checkstyle/jobs/48954009#L617).
+
 
 **Prove of necessity**:  [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 
 ====================================
 
-### Project Name: Update coverage for Sun code convention and Documentation Comments Style Guide
+### Project Name: Sun Code Convention and Documentation Comments Style Guide
 
 **Skills required**: basic Java
 
 **Project type**: new feature implementation
 
-**Project goal**: make well-known quality practices to be publicly available
+**Project goal**: to make well-known quality practices publicly available
 
 **Description**:
-[Sun Code Convention](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) and [Documentation Comments Style Guide](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) were one of the first guidelines on how to write a java code, one of document is marked as outdated by date (of last update in it) but best practices described there does not have expiration date.
+[Sun Code Convention](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) and [Documentation Comments Style Guide](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) were one of the first guidelines on how to write a java code. Sun Code Convention is marked as outdated because of date of last update made in it but best practices described there does not have an expiration date.
 
-That code convention is partly covered by Checkstyle, we need to recheck it in detail and publicly show that we covered all possible points in the same way as we did that with [Goolge Style Guide](http://checkstyle.sourceforge.net/reports/google-style/guava/). A lot was added and changed in Checkstyle from time when Sun's configuration was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)). Detailed
+Sun Code Convention is already partly covered by Checkstyle, we need to review it in more details and show publicly that we have covered all possible guidelines in the same way as we did it in [Goolge Style Guide](http://checkstyle.sourceforge.net/reports/google-style/guava/). A lot was added and changed in Checkstyle from the time when Sun's configuration was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)). Detailed
 
-Main development focus will be on JavaDoc part of practices as it was major improvement in Checkstyle during GSoC 2014, that allow to validate documentation comments in precise way.
+Development will mainly be focused on Documentation Comments (javadoc) part of guidelines as it was a major improvement in Checkstyle during GSoC 2014.
 
-Result of project should be updated configuration with maximal possible coverage of Sun convention and Comment style guide and detailed report at page [Sun's Style](http://checkstyle.sourceforge.net/sun_style.html) to make it looks like [Google's Style](http://checkstyle.sourceforge.net/google_style.html).
+The result of this project should be an updated configuration with the maximum possible coverage of Sun convention and Comment style guide coupled with detailed report at [Sun's Style](http://checkstyle.sourceforge.net/sun_style.html) page to make it look like [Google's Style](http://checkstyle.sourceforge.net/google_style.html).
 
 
 **Prove of necessity**: [javadoc bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc); [javadoc feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc); [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
