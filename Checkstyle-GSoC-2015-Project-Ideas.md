@@ -16,19 +16,19 @@
 
 **Project type**: new feature implementation
 
-**Project goal**: improve performance of validation by special multi-threading mode for java file processing.
+**Project goal**: to improve performance of validation by introducing special multi-threading mode for java file processing.
 
 **Description**:
 
-Validation for big projects could take a long time that could force users to not use Checkstyle during on-commit builds, or stop using in IDEs as it could slow down IDE significantly.
-Fixing validations issues just before release or ones in a week is not a good idea as it could result in major refactoring and could take significantly more time than during writing a code.
-Validation for compliance to [Google Java Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html) over whole [Guava project](https://code.google.com/p/guava-libraries) (1700 files) takes about 3 min, over [openjdk](http://openjdk.java.net/projects/jdk9/) (16400 files) sources takes 2 hours 30 min. Improving performance of validation will make Checkstyle more desirable tool to use by users. 
+The validation in big projects can take a long time which can force users to stop using Checkstyle during on-commit builds, or stop using it in IDEs as it could slow down IDE significantly.
+Fixing validation issues right before the release or ones in a week is not a good idea as it can result in major refactoring and can take significantly more time than it could during writing a code.
+Validation in compliance with [Google Java Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html) on whole [Guava project](https://code.google.com/p/guava-libraries) (1700 files) takes about 3 min, validation on [openjdk](http://openjdk.java.net/projects/jdk9/) (16400 files) sources takes 2 hours 30 min. Improving performance of validation will make Checkstyle more desirable tool to be used by users. 
 
-Tasks that are required to be done during project:
-- analyze the whole set of Rules and find candidates that already comply multi-thread requirements by special annotation to let Checkstyle run them in multi-thread mode;
-- Use standard Java threads or use lightweight threads ([Quasar](http://docs.paralleluniverse.co/quasar/), [Akka](http://akka.io/), ... ) to process java files;
-- provide detailed report of performance improvement and how to use new mode and how to design Rule implementation to be multi-thread compliant;
-- provide report on how performance could improve after rewriting Rule to multi-thread compliant algorithm;
+Tasks to be done during project:
+- analyze the whole set of Rules and find Rules that already comply with multi-thread requirements by special annotation to run them in multi-thread mode;
+- use standard Java threads or use lightweight threads ([Quasar](http://docs.paralleluniverse.co/quasar/), [Akka](http://akka.io/), ... ) to process java files;
+- provide detailed report of performance improvement and recommendations on how to design Rule implementation to be multi-thread compliant;
+- provide report on how performance can improve after rewriting Rule to multi-thread compliant algorithm;
 - extensive testing on bunch of open-source projects.
 
 **Prove of necessity**: [issue138](https://github.com/checkstyle/checkstyle/issues/138); [issue600](https://sourceforge.net/p/checkstyle/feature-requests/600/); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
