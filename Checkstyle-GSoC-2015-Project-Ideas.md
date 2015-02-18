@@ -151,7 +151,7 @@ New features of ANTLR4 that we need:
 **Description**:
 [Sun Code Convention](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) and [Documentation Comments Style Guide](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) were one of the first guidelines on how to write a java code. Sun Code Convention is marked as outdated because of date of last update made in it but best practices described there does not have an expiration date.
 
-Sun Code Convention is already partly covered by Checkstyle, we need to review it in more details and show publicly that we have covered all possible guidelines in the same way as we did it in [Goolge Style Guide](http://checkstyle.sourceforge.net/reports/google-style/guava/). A lot was added and changed in Checkstyle from the time when Sun's configuration was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)). Detailed
+Sun Code Convention is already partly covered by Checkstyle, we need to review it in more details and show publicly that we have covered all possible guidelines in the same way as we did it in [Goolge Style Guide](http://checkstyle.sourceforge.net/reports/google-style/guava/). A lot was added and changed in Checkstyle from the time when Sun's configuration was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)).
 
 Development will mainly be focused on Documentation Comments (javadoc) part of guidelines as it was a major improvement in Checkstyle during GSoC 2014.
 
