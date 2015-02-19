@@ -112,7 +112,7 @@ Additionally in scope of this project we need to resolve all validation problems
 Adjust Checkstyle build to fail on any FindBug, PMD, Sonar violation. That will speedup process of patch acceptance as first part of code review will be done automatically by that tools.
 
 
-**Prove of necessity**: [issue on github pull request with long code-review](https://github.com/checkstyle/checkstyle/issues/--); [mail-list that show how much code review stages we do before accept new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle); 
+**Prove of necessity**: [example of proposed changes to Rule that were rejected on moment of applying new behavior to Checkstyle code](https://github.com/checkstyle/checkstyle/pull/648), [issue on github pull request with long code-review](https://github.com/checkstyle/checkstyle/issues/--); [mail-list that show how much code review stages we do before accept new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle); 
 [bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc); [feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc); [issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 
 ====================================
