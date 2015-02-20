@@ -50,10 +50,10 @@ To start using Checkstyle in big projects is a big challenge:
 - developers are overloaded with functional issues that cause problems to users, so functional problems are always a priority;
 - all Checkstyle fixes have to be applied gradually and without postponing releases, but current  [Suppression model](http://checkstyle.sourceforge.net/config.html#SuppressionFilter) is not able to allow to do this easily;
 
-The only thing that made think of Checkstyle as not easy tool to start to use is that is requires huge and unavoidable code refactoring at the beginning.
+The only thing that prevents users from using Checkstyle is that it requires huge and unavoidable code refactoring at the beginning.
 
-We need to provide users and ability to enforce Rules on newly created code lines and suppress violations on old/legacy code till engineers are ready for clean-up.
-We need to invent new Suppression model that is flexible to code changes. This will allow user to have legacy code and new code in the same file and not suffer from updating suppression configuration on any code changes. Unlike of suppression base on line number in file, new model should be based on [Abstract Syntax Tree (AST) ](http://en.wikipedia.org
+Checkstyle need to provide users the ability to enforce Rules on newly created code lines and suppress violations on old/legacy code till engineers are ready for clean-up.
+We need to invent new Suppression model that is flexible to code changes. This will allow user to have legacy code and new code in the same file and not suffer from updating suppression configuration on any code changes. Unlike of suppression based on lines' numbers in file, new model should be based on [Abstract Syntax Tree (AST) ](http://en.wikipedia.org
 /wiki/Abstract_syntax_tree) structure.
 
 We need to create Suppression file generator to ease suppression configuration creation for legacy code.
