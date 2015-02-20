@@ -149,13 +149,13 @@ New features of ANTLR4 that we need:
 **Project goal**: to make well-known quality practices publicly available.
 
 **Description**:
-[Sun Code Convention](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) and [Documentation Comments Style Guide](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) were one of the first guidelines on how to write a Java code. Sun Code Convention is marked as outdated because of date of last update made in it but best practices described there does not have an expiration date.
+[Sun Code Convention](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) and [Documentation Comments Style Guide](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) were one of the first guidelines on how to write a Java code. Sun Code Convention is marked as outdated (because of date of last update made in it) but best practices described there do not have an expiration date.
 
-Sun Code Convention is already partly covered by Checkstyle, we need to review it in more details and show publicly that we have covered all possible guidelines in the same way as we did it in [Goolge Style Guide](http://checkstyle.sourceforge.net/reports/google-style/guava/). A lot was added and changed in Checkstyle from the time when Sun's configuration was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)).
+Sun Code Convention is already partly covered by Checkstyle. A lot of validation Rules were added and changed in Checkstyle from the time when Sun's configuration was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)). During project it is required to review it in more details and show publicly that we have covered all possible guidelines in the same way as we did it in [Google Style Guide](http://checkstyle.sourceforge.net/reports/google-style/guava/).
 
-Development will mainly be focused on Documentation Comments (javadoc) part of guidelines as it was a major improvement in Checkstyle during GSoC 2014.
+Project will mainly be focused on automation of Documentation Comments (javadoc) guidelines as it was a major improvement in Checkstyle during GSoC 2014.
 
-The result of this project should be an updated configuration with the maximum possible coverage of Sun convention and Comment style guide coupled with detailed report at [Sun's Style](http://checkstyle.sourceforge.net/sun_style.html) page to make it look like [Google's Style](http://checkstyle.sourceforge.net/google_style.html).
+The result of this project will be an updated configuration with the maximum possible coverage of Sun convention and Comment style guide, coupled with detailed report at [Sun's Style](http://checkstyle.sourceforge.net/sun_style.html) page to make it look like [Google's Style](http://checkstyle.sourceforge.net/google_style.html).
 
 
 **Prove of necessity**: [javadoc bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc); [javadoc feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc); [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
