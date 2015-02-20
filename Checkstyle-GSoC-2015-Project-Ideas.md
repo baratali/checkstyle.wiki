@@ -77,17 +77,17 @@ We need to create Suppression file generator to ease suppression configuration c
 
 Regression testing tool:
 
-Checkstyle need tool that will do regression testing on all existing Rules. Tool needs to ensure that after fixing an issue new problems are not introduced. That will help us to assure quality of Rules that belong to Google and old Sun convention. Tool should simply generate reports on specified open-source projects and compare them with previously generated report.
+Checkstyle needs tool that will do regression testing on all existing Rules. Tool needs to ensure that after fixing an issue new problems are not introduced. That will help us to assure quality of Rules that belong to Google and old Sun convention. Tool should simply generate reports on specified open-source projects and compare them with previously generated report.
 
 Detailed HTML report generator:
 
-Because of simplicity of writing validation Rules, Checkstyle become more and more popular. More and more generic and organization specific Rules are appearing. There already are several projects (see links below) that represent extensions to Checkstyle, so a lot of Rules are waiting to be integrated to main project and being used in main distribution package by the whole Java community.
+Because of simplicity of writing validation Rules, Checkstyle becomes more and more popular. More and more generic and organization specific Rules are appearing. There already are several projects (see links below) that represent extensions to Checkstyle. So a lot of Rules are waiting to be integrated to main project and being used in main distribution package by the whole Java community.
 
-Introduction of new Rule is not an easy process, since it requires not only Unit Tests but also extensive testing on several open-source projects.
+Introduction of new Rule is not an easy process since it requires not only Unit Tests but also extensive testing on several open-source projects.
 
-We need a tool that will help us to generate an easy to review validation report to test new Rules on several big projects and ensure that the most of cases are covered and there are no crashes. Report should be easily hosted in web to allow involved engineers review it at any place and at any time, [example of possible view](http://checkstyle.sourceforge.net/reports/google-style/guava/).
+We need tool that will help us to generate an easy to review validation report to test new Rules on several big projects and ensure that the most of cases are covered and there are no crashes. Report should be easily hosted on web to allow involved engineers review it at any place and at any time, [example of possible view](http://checkstyle.sourceforge.net/reports/google-style/guava/).
 
-**Prove of necessity**: [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22); [mail-list thread that describe reason of temporal moratorium on new Rules in Checkstyle](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ); 
+**Prove of necessity**: [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22); [mail-list thread that describes reason of temporal moratorium on new Rules in Checkstyle](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ); 
 [official sandbox prject with about 40 additional Rules](https://github.com/sevntu-checkstyle/sevntu.checkstyle) ; [validation ideas that would be good to borrow from Groovy experience](https://github.com/checkstyle/checkstyle/wiki/CodeNark-vs-Checkstyle-checks); just another custom Rules for Checkstyle: [1](https://github.com/sschaef/checkstyle-teaching), [2](https://github.com/Adobe-Consulting-Services/checkstyle-osgi-checks), [3](https://github.com/sschaef/checkstyle-teaching), [3](https://github.com/jboss-soa-qa/checkstyle-extension), [4](https://github.com/shyiko/checkstyle-nonstandard), [5](https://github.com/uw-loci/loci-checkstyle), [6](https://github.com/hornetq/hornetq-checkstyle-checks), ... ; [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 
 ====================================
