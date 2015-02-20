@@ -20,16 +20,16 @@
 
 **Description**:
 
-The validation in big projects can take a long time which can force users to stop using Checkstyle during on-commit builds, or stop using it in IDEs as it could slow down IDE significantly.
+The validation in big projects can take a long time which can force users to stop using Checkstyle during on-commit builds or stop using it in IDEs as it can slow down IDE significantly.
 Fixing validation issues right before the release or ones in a week is not a good idea as it can result in major refactoring and can take significantly more time than it could during writing a code.
 Validation in compliance with [Google Java Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html) on whole [Guava project](https://code.google.com/p/guava-libraries) (1700 files) takes about 3 min, validation on [openjdk](http://openjdk.java.net/projects/jdk9/) (16400 files) sources takes 2 hours 30 min. Improving performance of validation will make Checkstyle more desirable tool to be used by users. 
 
 Tasks to be done during project:
-- analyze the whole set of Rules and find Rules that already comply with multi-thread requirements by special annotation to run them in multi-thread mode;
+- analyze the whole set of Rules and find Rules that already comply with multi-thread requirements and mark them by special annotation and run them in multi-thread mode;
 - use standard Java threads or use lightweight threads ([Quasar](http://docs.paralleluniverse.co/quasar/), [Akka](http://akka.io/), ... ) to process Java files;
 - provide detailed report of performance improvement and recommendations on how to design Rule implementation to be multi-thread compliant;
 - provide report on how performance can improve after rewriting Rule to multi-thread compliant algorithm;
-- extensive testing on bunch of open-source projects.
+- extensive testing on a variety of open-source projects.
 
 **Prove of necessity**: [issue138](https://github.com/checkstyle/checkstyle/issues/138); [issue600](https://sourceforge.net/p/checkstyle/feature-requests/600/); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 
