@@ -128,12 +128,12 @@ Adjust Checkstyle build to fail on any FindBug, PMD, Sonar violation. That will 
 
 **Description**:
 Checkstyle needs to have new Java grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
-This task is very difficult, but it is kind of critical for Checkstyle as [ANTLR2 library](http://www.antlr2.org/)  is not supported (from 2006) and is far less efficient. Old version has a bunch of syntax analysis limitations that have already been resolved in ANTLR4.
-Our team is already have experiencing difficulties to support current grammar as it is too complicated due to limited parsing abilities of ANTLR2.
+This task is very difficult but it is kind of critical for Checkstyle as [ANTLR2 library](http://www.antlr2.org/)  is not supported (from 2006) and is far less efficient. Old version has a bunch of syntax analysis limitations that have already been resolved in ANTLR4.
+Our team is already experiencing difficulties with support of current grammar as it is too complicated due to limited parsing abilities of ANTLR2.
 
 New features of ANTLR4 that we need:
-- Antlr4 have bunch of UI tool to debug grammar and see how parser will work - [IDE plugins](http://www.antlr.org/tools.html), Parse Tree Inspector UI application from ANTLR distribution package.
-- Antlr4 got a support of [direct left recursion](https://theantlrguy.atlassian.net/wiki/pages/viewpage.action?pageId=1900596) that will simplify grammar significantly. We already have a lot warnings of non-deterministic behaviour that is not possible to resolve in ANTLR2, [example](https://travis-ci.org/checkstyle/checkstyle/jobs/48954009#L617).
+- Antlr4 have bunch of UI tools that helps user to debug grammar and see how parser will work: [IDE plugins](http://www.antlr.org/tools.html), Parse Tree Inspector UI application from ANTLR distribution package.
+- Antlr4 got support of [direct left recursion](https://theantlrguy.atlassian.net/wiki/pages/viewpage.action?pageId=1900596) that will simplify grammar significantly. We already have a lot warnings of non-deterministic behaviour that is not possible to resolve in ANTLR2, [example](https://travis-ci.org/checkstyle/checkstyle/jobs/48954009#L617).
 
 
 **Prove of necessity**:  [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
