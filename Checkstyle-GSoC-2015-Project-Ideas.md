@@ -14,7 +14,7 @@
 
 **Skills required**: intermediate Java, knowledge of Checkstyle code base.
 
-**Project type**: new feature implementation
+**Project type**: new feature implementation.
 
 **Project goal**: to improve performance of validation by introducing special multi-threading mode for Java file processing.
 
@@ -37,9 +37,9 @@ Tasks to be done during project:
 
 ### Project Name: Flexible Suppression model 
 
-**Skills required**: intermediate Java
+**Skills required**: intermediate Java.
 
-**Project type**: new feature implementation
+**Project type**: new feature implementation.
 
 **Project goal**: to ease user experience in introducing Checkstyle to a project.
 
@@ -67,9 +67,9 @@ We need to create Suppression file generator to ease suppression configuration c
 ### Project Name: Regression Testing Tool and HTML Report Generator
 
 
-**Skills required**: basic Java or Shell or Groovy or Scala, basic understanding of testing principles
+**Skills required**: basic Java or Shell or Groovy or Scala, basic understanding of testing principles.
 
-**Project type**: creation of testing tools
+**Project type**: creation of testing tools.
 
 **Project goal**: to enforce quality and ease new Rule acceptance to project.
 
@@ -95,9 +95,9 @@ We need a tool that will help us to generate an easy to review validation report
 ### Project Name: Practice What You Preach
 
 
-**Skills required**: intermediate Java
+**Skills required**: intermediate Java.
 
-**Project type**: infrastructure update, code refactoring
+**Project type**: infrastructure update, code refactoring.
 
 **Project goal**: to assure quality and prove the idea that following to standards is possible and beneficial.
 
@@ -120,11 +120,11 @@ Adjust Checkstyle build to fail on any FindBug, PMD, Sonar violation. That will 
 ### Project Name: Upgrade Java Grammar from ANTLR2 to ANTLR4
 
 
-**Skills required**: basic Java and experience with syntax analysis
+**Skills required**: basic Java and experience with syntax analysis.
 
-**Project type**: new feature implementation
+**Project type**: new feature implementation.
 
-**Project goal**: to update core library to the latest version in order to simplify Java grammar support
+**Project goal**: to update core library to the latest version in order to simplify Java grammar support.
 
 **Description**:
 Checkstyle needs to have new Java grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
@@ -142,11 +142,11 @@ New features of ANTLR4 that we need:
 
 ### Project Name: Sun Code Convention and Documentation Comments Style Guide
 
-**Skills required**: basic Java
+**Skills required**: basic Java.
 
-**Project type**: new feature implementation
+**Project type**: new feature implementation.
 
-**Project goal**: to make well-known quality practices publicly available
+**Project goal**: to make well-known quality practices publicly available.
 
 **Description**:
 [Sun Code Convention](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) and [Documentation Comments Style Guide](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) were one of the first guidelines on how to write a Java code. Sun Code Convention is marked as outdated because of date of last update made in it but best practices described there does not have an expiration date.
