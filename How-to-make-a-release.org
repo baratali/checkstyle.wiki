@@ -74,7 +74,7 @@ git log --pretty=format:"%s . Author: %an" checkstyle-5.8..HEAD \
 * Test against a large code base
  To verify that nothing is broken. E.g. the Checkstyle, JDK source code and Guava. 
 
-Restart build at [[https://travis-ci.org/checkstyle/google-style-config-test][Travis]]
+Restart build for Google style test project by any changes at [[https://github.com/checkstyle/google-style-config-test/blob/master/README.md][README.md]]
 to test Google style tests and make sure it is green.
 
 Test over Checkstyle:
