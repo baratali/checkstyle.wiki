@@ -2,6 +2,7 @@
 - [[#pre-reqs][Pre-reqs]]
 - [[#before-starting][Before starting]]
 - [[#test-against-a-large-code-base][Test against a large code]]
+- [[#recheck-sourceforge-credentials][Recheck Sourceforge credentials]]
 - [[#next-version][Next version]]
 - [[#perform-build][Perform build]]
 - [[#build-from-a-tag][Build from a tag]]
@@ -81,6 +82,8 @@ Test over Checkstyle/Guava/OpenJdk:
 run "./test-no-exceptions.sh" from https://github.com/checkstyle/resources/blob/master/test-no-exceptions.sh
 
 Attention: google_checks.xml for jdk is running 2h30min on Latitude 6550.
+
+Recheck Sourceforge credentials
 
 - Setup a SourceForge shell for deployment
   : ssh -t romanivanov,checkstyle@shell.sourceforge.net create
