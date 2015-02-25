@@ -13,5 +13,5 @@ It will located is in the directory "target/site/index.html"
 
 **To quickly generate all binaries:**
 ```
-mvn clean -Passembly package
+mvn clean package -Passembly
 ```
