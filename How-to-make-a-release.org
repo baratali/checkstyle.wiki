@@ -83,7 +83,7 @@ run "./test-no-exceptions.sh" from https://github.com/checkstyle/resources/blob/
 
 Attention: google_checks.xml for jdk is running 2h30min on Latitude 6550.
 
-Recheck Sourceforge credentials
+* Recheck Sourceforge credentials
 
 - Setup a SourceForge shell for deployment
   : ssh -t romanivanov,checkstyle@shell.sourceforge.net create
