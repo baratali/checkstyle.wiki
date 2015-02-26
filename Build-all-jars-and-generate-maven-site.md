@@ -1,6 +1,11 @@
-**Building all maven binaries (not a "-all" jar) and web site:**
+**To quickly validate your changes for Uts and Chekstyle style compiance:**
 ```
-mvn clean site
+mvn clean verify
+```
+
+**To quickly generate all binaries (and ".......-all.jar"  too):**
+```
+mvn clean package -Passembly
 ```
 
 **To make the site only:**
@@ -10,8 +15,3 @@ mvn clean site [-Dlinkcheck.skip=true]
 It will located is in the directory "target/site/index.html"
 
 
-
-**To quickly generate all binaries:**
-```
-mvn clean package -Passembly
-```
