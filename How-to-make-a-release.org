@@ -32,11 +32,11 @@
             <password>password</password>
         </server>
         <server>
-            <id>sourceforge-snapshot-site</id>
+            <id>sourceforge-new-site</id>
             <username>romanivanov</username>
             <password>password</password>
         </server>
-        <server>
+        <server> <!-- TODO: what for that config ??? -->
             <id>sourceforge-site</id>
             <username>romanivanov</username>
             <password>password</password>
@@ -147,16 +147,16 @@ drwxr-xr-x    5 oburn    apache       4096 Sep 18  2012 htdocs-5.6
 - Do a release version change/bump in git repository. It will ask for passphrase. TODO: we do not need run of all reports on that stage,as all of them will be launched on release:perform, we need to skip all reports.
   : mvn release:prepare
 - Verify all is Okay in web - [[https://github.com/checkstyle/checkstyle/commits/master][https://github.com/checkstyle/checkstyle/commits/master]] .
-- Push the artefacts to the SonaType *staging* repository, site will be on [[http://checkstyle.sourceforge.net/snapshot/][http://checkstyle.sourceforge.net/snapshot/]] . It will ask passphrase from your gpg key.
+- Push the artefacts to the SonaType *staging* repository, site will be on [[http://checkstyle.sourceforge.net/new-site/][http://checkstyle.sourceforge.net/new-site/]] . It will ask passphrase from your gpg key.
   : mvn release:perform
 - Login [[https://oss.sonatype.org/#stagingRepositories][https://oss.sonatype.org/#stagingRepositories]] and select our package and press "Close" and then after a while "Release".
-- Move [[http://checkstyle.sourceforge.net/snapshot/][http://checkstyle.sourceforge.net/snapshot/]] site area to live area. Make sure that "reports" folder inside htdocs is is linked shown below:
+- Move [[http://checkstyle.sourceforge.net/new-site/][http://checkstyle.sourceforge.net/new-site/]] site area to live area. Make sure that "reports" folder inside htdocs is is linked shown below:
 ```
 ssh romanivanov,checkstyle@shell.sourceforge.net
 [romanivanov@sh ~]$ cd /home/project-web/checkstyle
-[romanivanov@sh checkstyle]$ mv htdocs/snapshot/ .
+[romanivanov@sh checkstyle]$ mv htdocs/new-site/ .
 [romanivanov@sh checkstyle]$ mv htdocs htdocs-5.8
-[romanivanov@sh checkstyle]$ mv snapshot htdocs
+[romanivanov@sh checkstyle]$ mv new-site htdocs
 [romanivanov@sh checkstyle]$ cd htdocs
 [romanivanov@sh checkstyle]$ ln -s /home/project-web/checkstyle/reports reports
 # RECHECK THAT WEBSITE IS LOOKS FINE , after that remove old non zipped files
@@ -220,5 +220,5 @@ curl "http://search.maven.org/solrsearch/select/?q=com.puppycrawl.tools&a=checks
        mvn release:perform -Dtag=checkstyle-5.8 \
           -DconnectionUrl=scm:git:git@github.com:checkstyle/checkstyle.git
 ```
-- Following could be used to share web site at http://checkstyle.sourceforge.net/snapshot/
+- Following could be used to share web site at http://checkstyle.sourceforge.net/new-site/
   : mvn site:deploy
