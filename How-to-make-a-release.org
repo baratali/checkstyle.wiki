@@ -36,11 +36,6 @@
             <username>romanivanov</username>
             <password>password</password>
         </server>
-        <server> <!-- TODO: what for that config ??? -->
-            <id>sourceforge-site</id>
-            <username>romanivanov</username>
-            <password>password</password>
-        </server>
     </servers>
 .....
  <settings>
@@ -160,12 +155,13 @@ ssh romanivanov,checkstyle@shell.sourceforge.net
 [romanivanov@sh checkstyle]$ cd htdocs
 [romanivanov@sh checkstyle]$ ln -s /home/project-web/checkstyle/reports reports
 # RECHECK THAT WEBSITE IS LOOKS FINE , after that remove old non zipped files
+[romanivanov@sh checkstyle]$ cd ../
 [romanivanov@sh checkstyle]$ rm -rf htdocs-5.8/
 ```
 
 - Generate the distribution files.
   : git checkout checkstyle-5.8
-  : mvn -Passembly clean install
+  : mvn -Passembly clean package
 - Update work space to master:
   : git checkout master
 
