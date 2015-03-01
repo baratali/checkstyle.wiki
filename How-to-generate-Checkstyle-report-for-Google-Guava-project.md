@@ -7,7 +7,7 @@ git clone https://github.com/google/guava.git
 ```
     <pluginManagement>
       <plugins>
-
+.......
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
           <artifactId>maven-checkstyle-plugin</artifactId>
