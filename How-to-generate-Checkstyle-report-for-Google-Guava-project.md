@@ -36,7 +36,13 @@ Run:
 mvn clean jxr:aggregate checkstyle:checkstyle-aggregate
 ```
 
-4) To make report looks good , copy "target/site/css" folder from generation of site of checkstyle itself
+4) To make report looks good, use css : 
+```
+mkdir target/site/css
+wget http://checkstyle.sourceforge.net/reports/google-style/guava/css/maven-base.css -O target/site/css/maven-base.css
+wget http://checkstyle.sourceforge.net/reports/google-style/guava/css/maven-theme.css  -O target/site/css/maven-theme.css
+```
+
 
 5) Deploy to http://checkstyle.sourceforge.net/reports/google-style/guava/
 ```
