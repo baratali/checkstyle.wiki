@@ -37,3 +37,20 @@ mvn clean jxr:aggregate checkstyle:checkstyle-aggregate
 ```
 
 4) To make report looks good , copy "target/site/css" folder from generation of site of checkstyle itself
+
+5) Deploy to http://checkstyle.sourceforge.net/reports/google-style/guava/
+```
+tar cvfz guava-report-6.4.tar.gz target/site/
+ssh -t romanivanov,checkstyle@shell.sourceforge.net create
+logout
+scp guava-report-6.4.tar.gz romanivanov,checkstyle@shell.sourceforge.net:/home/project-web/checkstyle
+ssh romanivanov,checkstyle@shell.sourceforge.net
+cd /home/project-web/checkstyle
+tar -xvf guava-report-6.4.tar.gz 
+rm -rf reports/google-style/guava/*
+mv target/site/* reports/google-style/guava/
+cd reports/google-style/guava/
+ln -s checkstyle-aggregate.html index.html
+cd ../../../
+rm -rf target/
+```
