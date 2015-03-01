@@ -35,3 +35,5 @@ Run:
 ```
 mvn clean jxr:aggregate checkstyle:checkstyle-aggregate
 ```
+
+4) To make report looks good , copy "target/site/css" folder from generation of site of checkstyle itself
