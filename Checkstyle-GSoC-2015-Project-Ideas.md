@@ -1,5 +1,5 @@
 * [Multi-thread mode for Java files processing ](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-multi-thread-mode-for-java-files-processing)
-* [Flexible Suppression model](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-flexible-suppression-model)
+* [Flexible Suppression model](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2015-Project-Ideas#project-name-flexible-suppression-model)
 * [Regression Testing Tool and HTML Report Generator](hthttp://checkstyle.sourceforge.net/dsm/index.htmltps://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-regression-testing-tool-and-html-report-generator)
 * [Practice What You Preach](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2015-Project-Ideas#project-name-practice-what-you-preach)
 * [Upgrade Java Grammar from ANTLR2 to ANTLR4](https://github.com/checkstyle/checkstyle/wiki/Plan-for-2015-year#project-name-upgrade-java-grammar-from-antlr2-to-antlr4)
