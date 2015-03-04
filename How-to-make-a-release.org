@@ -80,7 +80,7 @@ Attention: google_checks.xml for jdk is running 2h30min on Latitude 6550.
 
 * Recheck Sourceforge credentials
 
-- Setup a SourceForge shell for deployment
+- MANDATORY!!! Setup a SourceForge shell for deployment
   : ssh -t romanivanov,checkstyle@shell.sourceforge.net create
 - Make a backup of previous website in ssh shell on hosting, "htdocs" is current version:
 
