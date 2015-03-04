@@ -160,7 +160,10 @@ logout
 
 * Update for test project
 
-update [[google-style-config-test/.travis.yml][https://github.com/checkstyle/google-style-config-test/blob/master/.travis.yml]] to point to new version of Checkstyle.
+update to point to new version of Checkstyle: 
+ - [[https://github.com/checkstyle/google-style-config-test/blob/master/pom.xml#L31][google-style-config-test/pom.xml]]
+
+- [[https://github.com/checkstyle/resources/blob/master/test-no-exceptions.sh#L3][resources/test-no-exceptions.sh]] .
 
 * Final Checks
 
