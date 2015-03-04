@@ -135,11 +135,11 @@ git add pom.xml && git commit -m "update to 6.0.1-SNAPSHOT" && git push
 - Move [[http://checkstyle.sourceforge.net/new-site/][http://checkstyle.sourceforge.net/new-site/]] site area to live area. Make sure that "reports" folder inside htdocs is is linked shown below:
 ```
 ssh romanivanov,checkstyle@shell.sourceforge.net
-[romanivanov@sh ~]$ cd /home/project-web/checkstyle
-[romanivanov@sh checkstyle]$ mv htdocs/new-site/ .
-[romanivanov@sh checkstyle]$ mv htdocs htdocs-5.8
-[romanivanov@sh checkstyle]$ mv new-site htdocs
-[romanivanov@sh checkstyle]$ ln -s /home/project-web/checkstyle/reports htdocs/reports
+[ri@sh ~]$ cd /home/project-web/checkstyle
+[ri@sh checkstyle]$ mv htdocs/new-site/ .
+[ri@sh checkstyle]$ mv htdocs htdocs-5.8
+[ri@sh checkstyle]$ mv new-site htdocs
+[ri@sh checkstyle]$ ln -s /home/project-web/checkstyle/reports htdocs/reports
 # RECHECK THAT WEBSITE IS LOOKS FINE , after that remove old non zipped files
 [romanivanov@sh checkstyle]$ rm -rf htdocs-5.8/
 logout
