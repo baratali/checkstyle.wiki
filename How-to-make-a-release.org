@@ -47,7 +47,7 @@ Note how the id element in the server element in settings.xml is identical to th
 - Email the Dev mailing list to confirm all OK to release (3 day notice).
 - Ensure your work space is in sync with Git.
 - Complete code freeze should be announced.
-- Recheck that copyright is updated:
+- Recheck that copyright is updated to recent year:
 ```
 find . -type f \( -name *.java -o -name *.header \) -exec sed -i  \
   "s/\/\/ Copyright (C) 2001-2015 the original author or authors./\/\/ Copyright (C) 2001-2016 the original author or authors./g" \
@@ -58,7 +58,7 @@ find . -type f \( -name *.java -o -name *.header \) -exec sed -i  \
 git log --pretty=format:"%s . Author: %an" checkstyle-5.8..HEAD \
      | grep -Ev "(Roman Ivanov)|(\[maven-release-plugin\])" | sort | uniq
 ```
-- Ensure the copyright year in the =java.header= is up to date. (TODO: make a script to do massive update)
+
 - Ensure that after all changes are done, nothing is left un-pushed.
   : git status
 - Ensure the system can be packaged (that is tested by Travis CI).
