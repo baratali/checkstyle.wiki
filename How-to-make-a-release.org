@@ -53,7 +53,7 @@ find . -type f \( -name *.java -o -name *.header \) -exec sed -i  \
   "s/\/\/ Copyright (C) 2001-2015 the original author or authors./\/\/ Copyright (C) 2001-2016 the original author or authors./g" \
   {} +
 ```
-- Admin need to prepare Release notes at [[https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/releasenotes.xml][web site template]]. Following command helps to collect changes:
+- Admin need tomvn versions:set -DnewVersion=6.0.1-SNAPSHOT prepare Release notes at [[https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/releasenotes.xml][web site template]]. Following command helps to collect changes:
 ```
 git log --pretty=format:"%s . Author: %an" checkstyle-5.8..HEAD \
      | grep -Ev "(Roman Ivanov)|(\[maven-release-plugin\])" | sort | uniq
@@ -121,7 +121,10 @@ drwxr-xr-x    5 oburn    apache       4096 Sep 18  2012 htdocs-5.6
 
 * Next version
 - review all changes and if where is no new Checks or new options in Checks or any new functionality that might require updated in some Checkstyle plugins and integrations - please bump only 3rd digit of release number:
-  : mvn versions:set -DnewVersion=6.0.1-SNAPSHOT
+```
+mvn versions:set -DnewVersion=6.0.1-SNAPSHOT
+git add pom.xml && git commit -m "update to 6.0.1-SNAPSHOT" && git push
+```
 
 * Perform build
 - clone repository by shh
@@ -143,7 +146,7 @@ drwxr-xr-x    5 oburn    apache       4096 Sep 18  2012 htdocs-5.6
   : mvn release:prepare -Darguments=-Dgpg.passphrase=thephrase
 - Verify all is Okay in web - [[https://github.com/checkstyle/checkstyle/commits/master][https://github.com/checkstyle/checkstyle/commits/master]] .
 - Push the artefacts to the SonaType *staging* repository, site will be on [[http://checkstyle.sourceforge.net/new-site/][http://checkstyle.sourceforge.net/new-site/]] . It will ask passphrase from your gpg key.
-  : mvn release:perform -Darguments=-Dgpg.passphrase=thephrase
+  : mvn release:perform 6.0.1-SNAPSHOT-Darguments=-Dgpg.passphrase=thephrase
 - Login [[https://oss.sonatype.org/#stagingRepositories][https://oss.sonatype.org/#stagingRepositories]] and select our package and press "Close" and then after a while "Release".
 - Move [[http://checkstyle.sourceforge.net/new-site/][http://checkstyle.sourceforge.net/new-site/]] site area to live area. Make sure that "reports" folder inside htdocs is is linked shown below:
 ```
