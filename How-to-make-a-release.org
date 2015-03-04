@@ -174,8 +174,7 @@ curl "http://search.maven.org/solrsearch/select/?q=com.puppycrawl.tools&a=checks
 
 * Announcements
 
-- Send email announcement to the Checkstyle [[https://groups.google.com/forum/#!forum/checkstyle-announce][Announce]], [[https://groups.google.com/forum/#!forum/checkstyle][User]] and [[https://groups.google.com/forum/#!forum/checkstyle-devel][Dev]]
-  mailing lists.
+- Send email announcement to the Checkstyle [[https://groups.google.com/forum/#!forum/checkstyle-announce][Announce]] mailing list.
 
 - Submit SourceForge [[https://sourceforge.net/p/checkstyle/news/][news]].
 
