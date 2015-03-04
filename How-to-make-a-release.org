@@ -139,10 +139,8 @@ ssh romanivanov,checkstyle@shell.sourceforge.net
 [romanivanov@sh checkstyle]$ mv htdocs/new-site/ .
 [romanivanov@sh checkstyle]$ mv htdocs htdocs-5.8
 [romanivanov@sh checkstyle]$ mv new-site htdocs
-[romanivanov@sh checkstyle]$ cd htdocs
-[romanivanov@sh checkstyle]$ ln -s /home/project-web/checkstyle/reports reports
+[romanivanov@sh checkstyle]$ ln -s /home/project-web/checkstyle/reports htdocs/reports
 # RECHECK THAT WEBSITE IS LOOKS FINE , after that remove old non zipped files
-[romanivanov@sh checkstyle]$ cd ../
 [romanivanov@sh checkstyle]$ rm -rf htdocs-5.8/
 ```
 
