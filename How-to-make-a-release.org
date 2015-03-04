@@ -126,8 +126,8 @@ git add pom.xml && git commit -m "update to 6.0.1-SNAPSHOT" && git push
   : mvn release:clean
 - Being paranoid, check that nothing is modified
   : git status
-- Do a release version change/bump in git repository. It will ask for passphrase. TODO: we do not need run of all reports on that stage,as all of them will be launched on release:perform, we need to skip all reports.
-  : mvn release:prepare -Darguments=-Dgpg.passphrase=thephrase
+- Do a release version change/bump in git repository. It will ask for passphrase.
+  : mvn release:prepare -B -Darguments=-Dgpg.passphrase=thephrase
 - Verify all is Okay in web - [[https://github.com/checkstyle/checkstyle/commits/master][https://github.com/checkstyle/checkstyle/commits/master]] .
 - Do "Release Perform". That will push the artefacts to the SonaType *staging* repository, new site will be on [[http://checkstyle.sourceforge.net/new-site/][http://checkstyle.sourceforge.net/new-site/]] .
   : mvn release:perform 6.0.1-SNAPSHOT-Darguments=-Dgpg.passphrase=thephrase
