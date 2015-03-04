@@ -53,9 +53,9 @@ find . -type f \( -name *.java -o -name *.header \) -exec sed -i  \
   "s/\/\/ Copyright (C) 2001-2015 the original author or authors./\/\/ Copyright (C) 2001-2016 the original author or authors./g" \
   {} +
 ```
-- Admin need tomvn versions:set -DnewVersion=6.0.1-SNAPSHOT prepare Release notes at [[https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/releasenotes.xml][web site template]]. Following command helps to collect changes:
+- Admin need to prepare Release notes at [[https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/releasenotes.xml][web site template]]. Following command helps to collect changes:
 ```
-git log --pretty=format:"%s . Author: %an" checkstyle-5.8..HEAD \
+git log --pretty=format:"%s . Author: %an" checkstyle-6.4..HEAD \
      | grep -Ev "(Roman Ivanov)|(\[maven-release-plugin\])" | sort | uniq
 ```
 
@@ -86,9 +86,9 @@ Attention: google_checks.xml for jdk is running 2h30min on Latitude 6550.
 
 ```
 [romanivanov@shell-23005 checkstyle]$ cd /home/project-web/checkstyle
-[romanivanov@shell-23005 checkstyle]$ cp -r htdocs htdocs-5.8
-[romanivanov@shell-23005 checkstyle]$ tar cvfz htdocs-5.8.tar.gz htdocs-5.8/
-[romanivanov@shell-23005 checkstyle]$ rm -rf htdocs-5.8/
+[romanivanov@shell-23005 checkstyle]$ cp -r htdocs htdocs-6.4
+[romanivanov@shell-23005 checkstyle]$ tar cvfz htdocs-6.4.tar.gz htdocs-6.4/
+[romanivanov@shell-23005 checkstyle]$ rm -rf htdocs-6.4/
 [romanivanov@shell-23005 checkstyle]$ ls -la 
 total 30452
 drwxr-x--x 11 dummy         48     4096 Oct  2 18:26 .
@@ -106,8 +106,8 @@ drwxr-x--x  5 romanivanov   48     4096 Sep  9 02:58 reports
 * Next version
 - review all changes and if where is no new Checks or new options in Checks or any new functionality that might require updated in some Checkstyle plugins and integrations - please bump only 3rd digit of release number:
 ```
-mvn versions:set -DnewVersion=6.0.1-SNAPSHOT
-git add pom.xml && git commit -m "update to 6.0.1-SNAPSHOT" && git push
+mvn versions:set -DnewVersion=6.4.1-SNAPSHOT
+git add pom.xml && git commit -m "update to 6.4.1-SNAPSHOT" && git push
 ```
 
 * Perform build
@@ -120,7 +120,7 @@ git add pom.xml && git commit -m "update to 6.0.1-SNAPSHOT" && git push
 - Check have the latest
   : git pull
 - Do a test release and verify it all passes OK. Note, release tag
-  should be something like =checkstyle-5.8=. It will ask for passphrase. 
+  should be something like =checkstyle-6.4=. It will ask for passphrase. 
   : mvn release:prepare -DdryRun=true -Darguments=-Dgpg.passphrase=thephrase
 - Reset the workspace
   : mvn release:clean
@@ -137,16 +137,16 @@ git add pom.xml && git commit -m "update to 6.0.1-SNAPSHOT" && git push
 ssh romanivanov,checkstyle@shell.sourceforge.net
 [ri@sh ~]$ cd /home/project-web/checkstyle
 [ri@sh checkstyle]$ mv htdocs/new-site/ .
-[ri@sh checkstyle]$ mv htdocs htdocs-5.8
+[ri@sh checkstyle]$ mv htdocs htdocs-6.4
 [ri@sh checkstyle]$ mv new-site htdocs
 [ri@sh checkstyle]$ ln -s /home/project-web/checkstyle/reports htdocs/reports
 # RECHECK THAT WEBSITE IS LOOKS FINE , after that remove old non zipped files
-[romanivanov@sh checkstyle]$ rm -rf htdocs-5.8/
+[romanivanov@sh checkstyle]$ rm -rf htdocs-6.4/
 logout
 ```
 
 - Generate the distribution files.
-  : git checkout checkstyle-5.8
+  : git checkout checkstyle-6.4
   : mvn -Passembly clean package
 - Update work space to master:
   : git checkout master
@@ -187,7 +187,7 @@ curl "http://search.maven.org/solrsearch/select/?q=com.puppycrawl.tools&a=checks
   : git status
 - Update the work space is on the freshly created tag (use
   appropriate tag).
-  : git checkout checkstyle-5.8
+  : git checkout checkstyle-6.4
 - Build the site from scratch
   : mvn clean install site
 
@@ -198,7 +198,7 @@ curl "http://search.maven.org/solrsearch/select/?q=com.puppycrawl.tools&a=checks
 
 * Build from a tag
 ``` 
-       mvn release:perform -Dtag=checkstyle-5.8 \
+       mvn release:perform -Dtag=checkstyle-6.4 \
           -DconnectionUrl=scm:git:git@github.com:checkstyle/checkstyle.git
 ```
 - Following could be used to share web site at http://checkstyle.sourceforge.net/new-site/
