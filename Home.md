@@ -2,7 +2,7 @@ Welcome to the checkstyle wiki!
 
 [[Support by Mail Lists]]
 
-[[How create UT coverage report]]
+[[How generate UT coverage report]]
 
 [[Build all jars and generate maven site]]
 
