@@ -6,3 +6,8 @@ review report in browser:
 ```
 firefox target/site/cobertura/index.html
 ```
+
+Please verify that your sources conform with minimal coverage level:
+```
+mvn verify
+```
