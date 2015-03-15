@@ -1,3 +1,4 @@
+Generate HTML report (it takes about 2 min to generate):
 ```
 mvn clean cobertura:cobertura
 ```
