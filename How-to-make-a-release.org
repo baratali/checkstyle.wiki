@@ -56,7 +56,7 @@ find . -type f \( -name *.java -o -name *.header \) -exec sed -i  \
 - Admin need to prepare Release notes at [[https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/releasenotes.xml][web site template]]. Following command helps to collect changes:
 ```
 git log --pretty=format:"%s . Author: %an" checkstyle-6.4..HEAD \
-     | grep -Ev "(Roman Ivanov)|(\[maven-release-plugin\])" | sort | uniq
+     | grep -Ev "(Roman Ivanov)|(\[maven-release-plugin\])" 
 ```
 
 - Ensure that after all changes are done, nothing is left un-pushed.
