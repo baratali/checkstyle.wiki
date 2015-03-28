@@ -59,4 +59,6 @@ cd reports/google-style/guava/
 ln -s checkstyle-aggregate.html index.html
 cd ../../../
 rm -rf target/
+logout
 ```
+6) Recheck that content is updated http://checkstyle.sourceforge.net/reports/google-style/guava/
