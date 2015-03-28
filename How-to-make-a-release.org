@@ -182,6 +182,8 @@ curl "http://search.maven.org/solrsearch/select/?q=com.puppycrawl.tools&a=checks
 
 - put news in twitter: [[https://twitter.com/checkstyle_java][@checkstyle_java]], or from any other account with tag [[https://twitter.com/search?q=%23checkstyle&src=typd][#checkstyle]] .
 
+- put news to checkstyle account of Google+ 
+
 - put news in private social networks accounts to spread the news.
 
 * Old steps to do deploy of the site (not used right now)
