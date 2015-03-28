@@ -165,6 +165,8 @@ update to point to new version of Checkstyle:
 
 - [[https://github.com/checkstyle/resources/blob/master/test-no-exceptions.sh#L3][resources/test-no-exceptions.sh]] .
 
+- if [[https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml][Google's config]] is changed or some Check are updated that are referenced in [[http://checkstyle.sourceforge.net/google_style.html][Google Style Guide] , [[http://checkstyle.sourceforge.net/reports/google-style/guava/][report]] against Guava project need to be regenerated.  
+
 * Final Checks
 
 - Verify that the artifacts are automatically synchronized to the
