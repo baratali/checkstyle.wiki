@@ -13,6 +13,7 @@ It will be a build failure as PR number is know only after PR is sent.!!!!!)
 
 4) if issue is valid we ignore commit message and use issue tittle (as issue state what is wrong and commit message is tending to have what was fixed and how). Release notes need "what was wrong".
 We can always change message of issue to make release notes looks good.
+We can change PRs title and description at any time so we are OK to treat PR as Issue. So contributor can do PR, got a failure , update a commit and push in the same PR.
 
 What to do with commit that reference few issues? - rare case we could use commit message and change it manually if required (complete automation does make sense for now).
 
