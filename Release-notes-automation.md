@@ -5,23 +5,24 @@ We need a tool that generate UL-LI content of sections tag at [example](https://
 
 2) format: "^.* \. Issue #\d*$"
 WE NEED to treat ID of PR as Issue, as for github it is the same - they share number set.
-We have to expect commit without reference to issue number - minor updates ( that does not make sense to create issue to).
+We have to expect commit without reference to issue number - minor updates ( that does not make sense to create issue to and creation of PR is equivalent of Issue creation).
 
 3) issue have to exists on github (Do we need to check for open state ???? 
 Some changes are done with reference to already closed issues as minor update but author still want to let others know context,
-It will be a build failure as PR number is know only after PR is sent.!!!!!)
+It will be a build failure as PR number is know only after PR is sent and far after commit is created.!!!!!)
+Can we grab close date from Github API for certain issue? (if yes - that will help us to ignore referencing to closed issues during 1 week)
 
-4) if issue is valid we ignore commit message and use issue tittle (as issue state what is wrong and commit message is tending to have what was fixed and how). Release notes need "what was wrong".
-We can always change message of issue to make release notes looks good.
+4) if issue is valid we ignore commit message and use Issue/PR tittle (as issue state what is wrong and commit message is tending to have what was fixed and how). Release notes need "what was wrong".
+We can always change message of Issue/PR to make release notes looks good.
 We can change PRs title and description at any time so we are OK to treat PR as Issue. So contributor can do PR, got a failure , update a commit and push in the same PR.
 
 What to do with commit that reference few issues? - rare case we could use commit message and change it manually if required (complete automation does make sense for now).
 
-We do not analyse/use PR description at all, we skip commit message if issue number is reference (as we will use issue title).
+We do not analyse/use PR description at all, we skip commit message if issue number is referenced (as we will use Issue/PR title).
 
 we could enforce commit message format by UT on travis, we will validate commit by running "mvn verify" or all Uts. if commit is created on local that will force user to make message as we require. Validation could be done by special UT that use JGit to analyse repo.
 
-5) We need an option to ignore certain user from release notes created, I do that with my commits, as I usually help other to finish their changes and rarely do fixes myself (I hope that will change one day when we have more admins with RW access to repo).
+5) We need an option to ignore certain user from release notes, I do that with my commits, as I usually help other to finish their changes and rarely do fixes myself (I hope that will change one day when we have more admins with RW access to repo).
 
 6)user need to specify tag from which to start ReleaseNotes creation, here is how I do that now - https://github.com/checkstyle/checkstyle/wiki/How-to-make-a-release#before-starting
 
