@@ -74,7 +74,7 @@ Restart build for Google style test project by any changes at [[https://github.c
 to test Google style tests and make sure it is green.
 
 Test over Checkstyle/Guava/OpenJdk:
-run "./test-no-exceptions.sh" from https://github.com/checkstyle/resources/blob/master/test-no-exceptions.sh
+run "./test-no-exceptions.sh" from https://github.com/checkstyle/contribution/blob/master/checkstyle-tester/test-no-exceptions.sh
 
 Attention: google_checks.xml for jdk is running 2h30min on Latitude 6550.
 
@@ -163,7 +163,7 @@ logout
 update to point to new version of Checkstyle: 
  - [[https://github.com/checkstyle/google-style-config-test/blob/master/pom.xml#L31][google-style-config-test/pom.xml]]
 
-- [[https://github.com/checkstyle/resources/blob/master/test-no-exceptions.sh#L3][resources/test-no-exceptions.sh]] .
+- [[https://github.com/checkstyle/contribution/blob/master/checkstyle-tester/test-no-exceptions.sh]] .
 
 - if [[https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml][Google's config]] is changed or some Check are updated that are referenced in [[http://checkstyle.sourceforge.net/google_style.html][Google Style Guide]] , [[http://checkstyle.sourceforge.net/reports/google-style/guava/][report]] against Guava project need to be regenerated.  Follow [[https://github.com/checkstyle/checkstyle/wiki/How-to-generate-Checkstyle-report-for-Google-Guava-project][instructions]] on how to generate Chekcstyle report for Guava. 
 
