@@ -1,7 +1,10 @@
 Release notes automation is set of tasks:
 1) Validation of last commit message to reference issue number
+
 2) Creation and usage of new tags: "braking compatibility", "new feature", "bug" , "misc"
+
 3) Generator of XML section content for releasenotes.xml file
+
 
 Release notes creation could automated process, if admins mark issues by special tags during issue management, have to group events by 3 categories manually : "Breaking backward compatibility", "New", "Bug fixes", "Notes" (corresponding tags: "braking compatibility", "new feature", "bug" , "misc").
 We need a tool that generate UL-LI content of sections tag at [example](https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/releasenotes.xml#L20).
@@ -11,6 +14,8 @@ We need a tool that generate UL-LI content of sections tag at [example](https://
 2) format: "^.* \. Issue #\d*$"
 WE NEED to treat ID of PR as Issue, as for github it is the same - they share number set.
 We have to expect commit without reference to issue number - minor updates ( that does not make sense to create issue to and creation of PR is equivalent of Issue creation).
+We should validate only last commit, as on travis there will be no "non-pushed" commits.
+We need to do suppression for commit messages by RegExp, default is "^minor\: .*" to let contributors avoid issue creation for minor changes lik private method rename or .... .
 
 3) issue have to exists on github (Do we need to check for open state ???? 
 Some changes are done with reference to already closed issues as minor update but author still want to let others know context,
