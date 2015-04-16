@@ -50,7 +50,9 @@ We can change PRs title and description at any time so we are OK to treat PR as 
 7) no category tag on issue - generate error and force admin to update issue with a tag.
 
 
-###Use-cases - we have PR from:
+###Use-cases
+
+We have PR from:
 
 1) from Issue - the simplest case, we just demand issue number to be present in all commits.
 
