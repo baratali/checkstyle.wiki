@@ -1,4 +1,5 @@
 Release notes automation is set of tasks:
+
 1) Validation of last commit message to reference issue number
 
 2) Creation and usage of new tags: "braking compatibility", "new feature", "bug" , "misc"
