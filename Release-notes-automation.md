@@ -1,4 +1,9 @@
-Release notes creation will be half-automated process, admin have to group events by 3 categories manually : "Breaking backward compatibility", "New", "Bug fixes", "Notes" .
+Release notes automation is set of tasks:
+1) Validation of last commit message to reference issue number
+2) Creation and usage of new tags: "braking compatibility", "new feature", "bug" , "misc"
+3) Generator of XML section content for releasenotes.xml file
+
+Release notes creation could automated process, if admins mark issues by special tags during issue management, have to group events by 3 categories manually : "Breaking backward compatibility", "New", "Bug fixes", "Notes" (corresponding tags: "braking compatibility", "new feature", "bug" , "misc").
 We need a tool that generate UL-LI content of sections tag at [example](https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/releasenotes.xml#L20).
 
 1) We always grab changes to Release notes from GIT commit messages, as we reflect actual changes, all other approach is error prone
@@ -40,6 +45,9 @@ we have PR from:
 3.2) for problems in design - that will be ok , as it will force to pay attention problem and write UTs too, and state a reason of update.
 3.3) for functional changes - UTs changes required so it is not a just throwing code at us , it do need UTs to keep 100% and even more extension of UTs even coverage is 100%. Any functional changes have to be UTed.
 
+Generator: 
+1) need to squash multiple events that reference the same issue to one.
+2) no category tag on issue - generate error and force admin to update issue with a tag.
 
 Examples from other projects:
 
