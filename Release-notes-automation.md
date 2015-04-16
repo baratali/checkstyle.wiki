@@ -1,5 +1,5 @@
-Release notes creation could automated process, if admins mark issues by special tags during issue management, have to group events by 3 categories manually : "Breaking backward compatibility", "New", "Bug fixes", "Notes" (corresponding tags: "braking compatibility", "new feature", "bug" , "misc").
-We need a tool that generate UL-LI content of sections tag at [example](https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/releasenotes.xml#L20).
+Release notes creation could automated process, if admins mark issues by special labels during issue management, have to group events by 3 categories manually : "Breaking backward compatibility", "New", "Bug fixes", "Notes" (corresponding labels: "braking compatibility", "new feature", "bug" , "misc").
+We need a tool that generate UL-LI content of sections label at [example](https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/releasenotes.xml#L20).
 
 Release notes automation is set of tasks:
 
@@ -47,7 +47,7 @@ We can change PRs title and description at any time so we are OK to treat PR as 
 
 6) need to squash multiple events that reference the same issue to one.
 
-7) no category tag on issue - generate error and force admin to update issue with a tag.
+7) no category label on issue - generate error and force admin to update issue with a lavel.
 
 
 ###Use-cases
