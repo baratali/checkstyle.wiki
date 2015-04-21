@@ -15,3 +15,10 @@ mvn clean site [-Dlinkcheck.skip=true]
 It will located is in the directory "target/site/index.html"
 
 
+**To generate pmd report:**
+```
+mvn pmd:check
+``` 
+It will printed in terminal output
+
+
