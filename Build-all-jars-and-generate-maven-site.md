@@ -19,6 +19,14 @@ It will located is in the directory "target/site/index.html"
 ```
 mvn pmd:check
 ``` 
-It will printed in terminal output
+Report will printed in terminal output
+
+
+**To generate findbugs report:**
+```
+mvn findbugs:check
+``` 
+Report will printed in terminal output
+
 
 
