@@ -75,7 +75,7 @@ We have PR from:
 ## Future plans (not required for first implementation):
 
 1) issue have to exists on github (Do we need to check for open state ???? 
-Some changes are done with reference to already closed issues as minor update but author still want to let others know context,
+Some changes are done with reference to already closed issues as minor update but author still want to let others know context, or missed configuration changes or suppressions removal or ....
 It will be a build failure as PR number is know only after PR is sent and far after commit is created.!!!!!)
 Can we grab close date from Github API for certain issue? (if yes - that will help us to ignore referencing to closed issues during 1 week)
 
