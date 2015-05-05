@@ -1,6 +1,6 @@
-Generate HTML report (it takes about 2 min to generate):
+Generate HTML report ( by generating whole web site):
 ```
-mvn clean cobertura:cobertura
+mvn clean site -Dlinkcheck.skip=true
 ```
 
 review report in browser:
