@@ -24,7 +24,7 @@ Report will printed in terminal output
 
 **To generate findbugs report:**
 ```
-mvn findbugs:check
+mvn clean compile findbugs:check
 ``` 
 Report will printed in terminal output
 
