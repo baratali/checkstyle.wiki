@@ -2,7 +2,7 @@ FindBug: http://findbugs.sourceforge.net/
 
 PMD: http://pmd.sourceforge.net/
 
-Java code validation at compile time: https://code.google.com/p/error-prone/
+Java code validation at compile time: https://github.com/google/error-prone
 
 Extension to Checkstyle: https://github.com/sschaef/checkstyle-teaching
 
