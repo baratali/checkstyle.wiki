@@ -1,6 +1,6 @@
 Generate HTML report ( by generating whole web site):
 ```
-mvn clean site -Dlinkcheck.skip=true
+mvn cobertura:cobertura
 ```
 
 review report in browser:
