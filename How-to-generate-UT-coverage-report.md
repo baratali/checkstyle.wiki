@@ -1,6 +1,6 @@
-Generate HTML report ( by generating whole web site):
+Generate HTML report ( "clean" is required to avoid strange reports):
 ```
-mvn cobertura:cobertura
+mvn clean compile cobertura:cobertura
 ```
 
 review report in browser:
