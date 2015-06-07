@@ -158,6 +158,13 @@ logout
 update to point to new version of Checkstyle: 
  - [[https://github.com/checkstyle/google-style-config-test/blob/master/pom.xml#L31][google-style-config-test/pom.xml]]
 
+- [[https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/ant-project/ivy.xml][checkstyle-samples/ant-project/ivy.xml]]
+
+- [[https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/maven-project/pom.xml][checkstyle-samples/maven-project/pom.xml]]
+
+
+- [[https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/gradle-project/build.gradle#L33][checkstyle-samples/gradle-project/build.gradle]]
+
 - [[https://github.com/checkstyle/contribution/blob/master/checkstyle-tester/test-no-exceptions.sh]] , 
 [[https://github.com/checkstyle/contribution/blob/master/checkstyle-tester/pom.xml]] .
 
