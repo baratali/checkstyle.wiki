@@ -1,4 +1,4 @@
-Generate HTML report ( "clean" is required to avoid strange reports):
+Generate HTML report (ATTENTION: "clean" is required to avoid strange reports !!! always do it!):
 ```
 mvn clean compile cobertura:cobertura
 ```
