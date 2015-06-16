@@ -12,6 +12,8 @@ Design Wizzard: https://sites.google.com/site/designwizardhomepage/description
 
 Open JavaDoc Check: https://github.com/egonw/ojdcheck
 
+Binary code analyzer: https://github.com/policeman-tools/forbidden-apis/
+
 Deprecated Sun dockcheck tool(no official sources, only some fork)
 http://dev.project.net/trac/pnet-community/browser/trunk/tools/doccheck?rev=6613&order=name
 
