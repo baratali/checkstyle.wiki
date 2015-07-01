@@ -146,7 +146,7 @@ logout
 ```
 
 - Generate the distribution files.
-  : git checkout checkstyle-6.4
+  : git checkout checkstyle-6.5
   : mvn -Passembly clean package
 - - SourceForge: Upload the distribution files (new binaries) to [[https://sourceforge.net/projects/checkstyle/files/checkstyle/][https://sourceforge.net/projects/checkstyle/files/checkstyle/]]
 - Update work space to master:
