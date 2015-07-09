@@ -121,7 +121,7 @@ git add pom.xml && git commit -m "update to 6.4.1-SNAPSHOT" && git push
   : git pull
 - Do a test release and verify it all passes OK. Note, release tag
   should be something like =checkstyle-6.4=. It will ask for passphrase. 
-  : mvn release:prepare -DdryRun=true -Darguments=-Dgpg.passphrase=thephrase
+  : mvn release:prepare -DdryRun=true -Darguments='-DskipTests -DskipITs -Dpmd.skip=true -Dfindbugs.skip=true -Dcobertura.skip=true -Dcheckstyle.ant.skip=true -Dgpg.passphrase=xxxxxxxxxxxx'
 - Reset the workspace
   : mvn release:clean
 - Being paranoid, check that nothing is modified
