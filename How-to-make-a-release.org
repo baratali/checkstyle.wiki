@@ -130,9 +130,9 @@ git add pom.xml && git commit -m "update to 6.4.1-SNAPSHOT" && git push
   : mvn release:prepare -B -Darguments="-DskipTests -DskipITs -Dpmd.skip=true -Dfindbugs.skip=true -Dcobertura.skip=true -Dcheckstyle.ant.skip=true -Dgpg.passphrase=xxxxxxxxxx"
 - Verify all is Okay in web - [[https://github.com/checkstyle/checkstyle/commits/master][https://github.com/checkstyle/checkstyle/commits/master]] .
 - Do "Release Perform". That will push the artefacts to the SonaType *staging* repository, new site will be on [[http://checkstyle.sourceforge.net/new-site/][http://checkstyle.sourceforge.net/new-site/]] .
-  : ```mvn release:perform -Darguments='-Dgpg.passphrase=thephrase'```
+  : mvn release:perform -Darguments='-Dgpg.passphrase=thephrase'
 on java7 
-  : ```MAVEN_OPTS="-XX:MaxPermSize=512m" && mvn release:perform -Darguments='-DskipTests -DskipITs -Dcobertura.skip=true -Dgpg.passphrase=devforce'```
+  : MAVEN_OPTS="-XX:MaxPermSize=512m" && mvn release:perform -Darguments='-DskipTests -DskipITs -Dcobertura.skip=true -Dgpg.passphrase=devforce'
 - Login [[https://oss.sonatype.org/#stagingRepositories][https://oss.sonatype.org/#stagingRepositories]] and select our package and press "Close" and then after a while "Release".
 - Move [[http://checkstyle.sourceforge.net/new-site/][http://checkstyle.sourceforge.net/new-site/]] site area to live area. Make sure that "reports" folder inside htdocs is is linked shown below:
 ```
