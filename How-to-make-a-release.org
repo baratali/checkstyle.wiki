@@ -121,7 +121,7 @@ git add pom.xml && git commit -m "update to 6.4.1-SNAPSHOT" && git push
   : git pull
 - Do a test release and verify it all passes OK. Note, release tag
   should be something like =checkstyle-6.4=. It will ask for passphrase. 
-  : mvn release:prepare -DdryRun=true -Darguments='-DskipTests -DskipITs -Dpmd.skip=true -Dfindbugs.skip=true -Dcobertura.skip=true -Dcheckstyle.ant.skip=true -Dgpg.passphrase=xxxxxxxxxxxx'
+  : mvn release:prepare -DdryRun=true -Darguments='-DskipTests -DskipITs -Dcobertura.skip=true  -Dpmd.skip=true -Dfindbugs.skip=true -Dcheckstyle.ant.skip=true -Dgpg.passphrase=xxxxxxxxxxxx'
 - Reset the workspace
   : mvn release:clean
 - Being paranoid, check that nothing is modified
@@ -130,7 +130,7 @@ git add pom.xml && git commit -m "update to 6.4.1-SNAPSHOT" && git push
   : mvn release:prepare -B -Darguments="-DskipTests -DskipITs -Dpmd.skip=true -Dfindbugs.skip=true -Dcobertura.skip=true -Dcheckstyle.ant.skip=true -Dgpg.passphrase=xxxxxxxxxx"
 - Verify all is Okay in web - [[https://github.com/checkstyle/checkstyle/commits/master][https://github.com/checkstyle/checkstyle/commits/master]] .
 - Do "Release Perform". That will push the artefacts to the SonaType *staging* repository, new site will be on [[http://checkstyle.sourceforge.net/new-site/][http://checkstyle.sourceforge.net/new-site/]] .
-  : mvn release:perform -Darguments=-Dgpg.passphrase=thephrase
+  : mvn release:perform -Darguments='-Dgpg.passphrase=thephrase'
 - Login [[https://oss.sonatype.org/#stagingRepositories][https://oss.sonatype.org/#stagingRepositories]] and select our package and press "Close" and then after a while "Release".
 - Move [[http://checkstyle.sourceforge.net/new-site/][http://checkstyle.sourceforge.net/new-site/]] site area to live area. Make sure that "reports" folder inside htdocs is is linked shown below:
 ```
