@@ -11,12 +11,12 @@ git clone https://github.com/google/guava.git
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
           <artifactId>maven-checkstyle-plugin</artifactId>
-          <version>2.14</version>
+          <version>2.16</version>
           <dependencies>
             <dependency>
               <groupId>com.puppycrawl.tools</groupId>
               <artifactId>checkstyle</artifactId>
-              <version>6.4</version>
+              <version>6.9</version>
             </dependency>
           </dependencies>
 		  <configuration>
@@ -46,19 +46,20 @@ wget http://checkstyle.sourceforge.net/reports/google-style/guava/css/maven-them
 
 5) Deploy to http://checkstyle.sourceforge.net/reports/google-style/guava/
 ```
-tar cvfz guava-report-6.4.tar.gz target/site/
+CS_VERSION="6.9"
+tar cvfz guava-report-$CS_VERSION.tar.gz target/site/
 ssh -t romanivanov,checkstyle@shell.sourceforge.net create
-logout
-scp guava-report-6.4.tar.gz romanivanov,checkstyle@shell.sourceforge.net:/home/project-web/checkstyle
+exit
+scp guava-report-$CS_VERSION.tar.gz romanivanov,checkstyle@shell.sourceforge.net:/home/project-web/checkstyle
 ssh romanivanov,checkstyle@shell.sourceforge.net
 cd /home/project-web/checkstyle
-tar -xvf guava-report-6.4.tar.gz 
+tar -xvf guava-report-$CS_VERSION.tar.gz 
 rm -rf reports/google-style/guava/*
 mv target/site/* reports/google-style/guava/
 cd reports/google-style/guava/
 ln -s checkstyle-aggregate.html index.html
 cd ../../../
 rm -rf target/
-logout
+exit
 ```
 6) Recheck that content is updated http://checkstyle.sourceforge.net/reports/google-style/guava/
