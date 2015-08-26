@@ -1,4 +1,4 @@
-Release notes creation could automated process, if admins mark issues by special labels during issue management, have to group events by 3 categories manually : "Breaking backward compatibility", "New", "Bug fixes", "Notes" (corresponding labels: "braking compatibility", "new feature", "bug" , "misc").
+Release notes creation could automated process, if admins mark issues by special labels during issue management, have to group events by 3 categories manually : "Breaking backward compatibility", "New", "Bug fixes", "Misc" (corresponding labels: "braking compatibility", "new feature", "bug" , "misc").
 We need a tool that generate UL-LI content of sections label at [example](https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/releasenotes.xml#L20).
 
 Release notes automation is set of tasks:
@@ -18,17 +18,20 @@ That is ease step, and could be done at github
 
 We could enforce commit message format by UT on travis, we will validate commit by running "mvn verify" or all Uts. if commit is created on local that will force user to make message as we require. Validation could be done by special UT that use JGit to analyse repo.
 
-1) format: ```^.* \. Issue #\d*$``` , ```^.* \. Pull #\d*$```
+1) format: ```^Issue #\d*. .* \$``` , ```^Pull #\d*$. .* \```
 
 2) WE NEED to treat ID of PR as Issue, as for github it is the same - they share number set.
 We have to expect commit without reference to issue number - minor updates ( that does not make sense to create issue to and creation of PR is equivalent of Issue creation).
 We should validate only last commit, as on travis there will be no "non-pushed" commits.
-We need to do suppression for commit messages by RegExp, default is "^minor\: .*" to let contributors avoid issue creation for minor changes lik private method rename or .... .
+We need to do suppression for commit messages by RegExp, default is "^(minor|config|infra|doc|spelling)\: .*" to let contributors avoid issue creation for minor changes lik private method rename or .... .
 
 3) Enforce single line comment
 
-4) We need an option to ignore certain user from release notes, I do that with my commits, as I usually help other to finish their changes and rarely do fixes myself (I hope that will change one day when we have more admins with RW access to repo).
+4) We need an option to ignore certain user from validation, user names of them should be hardcoded in UTs - that will be a list of users who can commit with any message. It is required as some time admins has to resolve problem quickly without wasting time on issue creation and version bump (during release) also done without following to format described above.
 
+5) On test failure we should print to user all rules for message formats to let him fix message easily.
+
+6) enhancement: we need to recheck that issue number exists on github and it is open or closed no more then 1 month ago.
 
 
 ## Generator of XML section content for releasenotes.xml file
