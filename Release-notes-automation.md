@@ -18,7 +18,7 @@ That is ease step, and could be done at github
 
 We could enforce commit message format by UT on travis, we will validate commit by running "mvn verify" or all Uts. if commit is created on local that will force user to make message as we require. Validation could be done by special UT that use JGit to analyse repo.
 
-1) format: ```^Issue #\d*. .* \$``` , ```^Pull #\d*$. .* \```
+1) format: ```^Issue #\d*. .* \$``` , ```^Pull #\d*. .* \$```
 
 2) WE NEED to treat ID of PR as Issue, as for github it is the same - they share number set.
 We have to expect commit without reference to issue number - minor updates ( that does not make sense to create issue to and creation of PR is equivalent of Issue creation).
