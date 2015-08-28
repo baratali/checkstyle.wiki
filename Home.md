@@ -8,4 +8,4 @@ Welcome to the checkstyle wiki!
 
 [[How to make a release]]
 
-[[CodeNark vs Checkstyle checks]]
+[[CodeNarc vs Checkstyle checks]]
