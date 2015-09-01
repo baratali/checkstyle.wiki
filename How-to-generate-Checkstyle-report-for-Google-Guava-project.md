@@ -53,6 +53,7 @@ exit
 scp guava-report-$CS_VERSION.tar.gz romanivanov,checkstyle@shell.sourceforge.net:/home/project-web/checkstyle
 ssh romanivanov,checkstyle@shell.sourceforge.net
 cd /home/project-web/checkstyle
+CS_VERSION="6.9"
 tar -xvf guava-report-$CS_VERSION.tar.gz 
 rm -rf reports/google-style/guava/*
 mv target/site/* reports/google-style/guava/
