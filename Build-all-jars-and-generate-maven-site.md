@@ -5,7 +5,7 @@ mvn clean verify
 
 **To quickly generate all binaries (and ".......-all.jar"  too):**
 ```
-mvn clean package -Passembly -DskipTests
+mvn clean package -Passembly
 ```
 
 **To make the site only:**
