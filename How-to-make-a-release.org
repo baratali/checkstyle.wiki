@@ -85,7 +85,7 @@ Attention: google_checks.xml for jdk is running 2h30min on Latitude 6550.
 [romanivanov@shell-23005 checkstyle]$ PREV_RELEASE=6.4
 [romanivanov@shell-23005 checkstyle]$ cd /home/project-web/checkstyle
 [romanivanov@shell-23005 checkstyle]$ cp -r htdocs htdocs-$PREV_RELEASE
-[romanivanov@shell-23005 checkstyle]$ tar cvfz htdocs-$PREV_RELEASE.tar.gz htdocs-6.4/
+[romanivanov@shell-23005 checkstyle]$ tar cvfz htdocs-$PREV_RELEASE.tar.gz htdocs-$PREV_RELEASE/
 [romanivanov@shell-23005 checkstyle]$ rm -rf htdocs-$PREV_RELEASE/
 [romanivanov@shell-23005 checkstyle]$ ls -la 
 total 30452
