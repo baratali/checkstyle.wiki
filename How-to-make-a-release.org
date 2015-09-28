@@ -158,12 +158,12 @@ logout
 update to point to new version of Checkstyle: 
 - [[https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/ant-project/ivy.xml][checkstyle-samples/ant-project/ivy.xml]]
 - [[https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/maven-project/pom.xml][checkstyle-samples/maven-project/pom.xml]]
-- [[https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/gradle-project/build.gradle#L33][checkstyle-samples/gradle-project/build.gradle]]
+- [[https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/gradle-project/build.gradle#L15][checkstyle-samples/gradle-project/build.gradle]]
 
 - [[https://github.com/checkstyle/contribution/blob/master/checkstyle-tester/test-no-exceptions.sh]] , 
 [[https://github.com/checkstyle/contribution/blob/master/checkstyle-tester/pom.xml]] .
 
-- update all reference of SNANPSHOT at [[https://github.com/checkstyle/checkstyle/blob/master/.travis.yml]]
+- update all reference of SNANPSHOT at [[https://github.com/checkstyle/checkstyle/blob/master/.travis.yml#L69][https://github.com/checkstyle/checkstyle/blob/master/.travis.yml]]
 
 - if [[https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml][Google's config]] is changed or some Check are updated that are referenced in [[http://checkstyle.sourceforge.net/google_style.html][Google Style Guide]] , [[http://checkstyle.sourceforge.net/reports/google-style/guava/][report]] against Guava project need to be regenerated.  Follow [[https://github.com/checkstyle/checkstyle/wiki/How-to-generate-Checkstyle-report-for-Google-Guava-project][instructions]] on how to generate Chekcstyle report for Guava. 
 
