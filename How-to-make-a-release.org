@@ -137,11 +137,11 @@ on java7
 ssh romanivanov,checkstyle@shell.sourceforge.net
 [ri@sh ~]$ cd /home/project-web/checkstyle
 [ri@sh checkstyle]$ mv htdocs/new-site/ .
-[ri@sh checkstyle]$ mv htdocs htdocs-6.4
+[ri@sh checkstyle]$ mv htdocs htdocs-$PREV_RELEASE
 [ri@sh checkstyle]$ mv new-site htdocs
 [ri@sh checkstyle]$ ln -s /home/project-web/checkstyle/reports htdocs/reports
 # RECHECK THAT WEBSITE IS LOOKS FINE , after that remove old non zipped files
-[romanivanov@sh checkstyle]$ rm -rf htdocs-6.4/
+[romanivanov@sh checkstyle]$ rm -rf htdocs-$PREV_RELEASE/
 logout
 ```
 
