@@ -17,7 +17,7 @@ Binary code analyzer: https://github.com/policeman-tools/forbidden-apis/
 Jlint(written in c++, binaries anly for windows):
 http://jlint.sourceforge.net
 
-Lint4j(a lot of plugins):
+Lint4j(a lot of plugins but last update 2007 year - dead project):
 http://www.jutils.com/index.html
 
 Deprecated Sun dockcheck tool(no official sources, only some fork)
