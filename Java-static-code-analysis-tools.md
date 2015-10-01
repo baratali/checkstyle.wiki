@@ -14,6 +14,12 @@ Open JavaDoc Check: https://github.com/egonw/ojdcheck
 
 Binary code analyzer: https://github.com/policeman-tools/forbidden-apis/
 
+Jlint(written in c++, binaries anly for windows):
+http://jlint.sourceforge.net
+
+Lint4j(a lot of plugins):
+http://www.jutils.com/index.html
+
 Deprecated Sun dockcheck tool(no official sources, only some fork)
 http://dev.project.net/trac/pnet-community/browser/trunk/tools/doccheck?rev=6613&order=name
 
