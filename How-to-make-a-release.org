@@ -58,6 +58,8 @@ find . -type f \( -name *.java -o -name *.header \) -exec sed -i  \
 git log --pretty=format:"%s . Author: %an" checkstyle-6.4..HEAD \
      | grep -Ev "(\[maven-release-plugin\])" 
 ```
+Output should be copied to https://github.com/checkstyle/contribution/blob/master/releasenotes-builder/input.txt , launch 
+https://github.com/checkstyle/contribution/blob/master/releasenotes-builder/launcher.sh , output copy to releasenotes, group fixes by Braking compatibility , Bugs, New, Notes.
 
 - Ensure that after all changes are done, nothing is left un-pushed.
   : git status
