@@ -119,7 +119,7 @@ git add pom.xml && git commit -m "update to 6.4.1-SNAPSHOT" && git push
   : git status
 - Check have the latest
   : git pull
-- Verify that test release works fine on Travis: [[https://travis-ci.org/checkstyle/checkstyle/builds][https://travis-ci.org/checkstyle/checkstyle/builds], search for "release dry run"
+- Verify that test release works fine on Travis: [[https://travis-ci.org/checkstyle/checkstyle/builds][https://travis-ci.org/checkstyle/checkstyle/builds]], search for "release dry run"
 
 - Do a release version change/bump in git repository. It will ask for passphrase.
   : mvn release:prepare -B -Darguments="-DskipTests -DskipITs -Dpmd.skip=true -Dfindbugs.skip=true -Dcobertura.skip=true -Dcheckstyle.ant.skip=true -Dgpg.passphrase=xxxxxxxxxx"
