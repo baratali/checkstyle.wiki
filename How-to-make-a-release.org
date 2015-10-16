@@ -9,7 +9,7 @@
 - [[#update-artifacts][Update artifacts]]
 - [[#final-checks][Final Checks]]
 - [[#announcements][Announcements]]
-
+- [[hot-fix-old-version][Hot-fix release for old version]]
 
 * Pre-reqs
 [[http://central.sonatype.org/pages/ossrh-guide.html][Follow Sonatype setup]], this includes :
@@ -186,6 +186,13 @@ TODO: automate by https://developer.github.com/v3/repos/releases/#edit-a-release
 - put news to [[https://plus.google.com/108692338295483568100][Google+ checkstyle account]] 
 
 - put news in private social networks accounts to spread the news.
+
+* Hot-fix release for old version
+
+- checkout to tag 
+- make a hotfix branch, cherry pick changes from master (bugfix and releasenotes)
+- bump version in 3rd number, just follow all release procedure except for (copy from "new-site" to htdocs, Update for test project)
+- copy releasenotes section to active site
 
 * Old steps to do deploy of the site (not used right now)
 
