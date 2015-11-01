@@ -11,12 +11,12 @@ git clone https://github.com/google/guava.git
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
           <artifactId>maven-checkstyle-plugin</artifactId>
-          <version>2.16</version>
+          <version>RELEASE</version>
           <dependencies>
             <dependency>
               <groupId>com.puppycrawl.tools</groupId>
               <artifactId>checkstyle</artifactId>
-              <version>6.9</version>
+              <version>RELEASE</version>
             </dependency>
           </dependencies>
 		  <configuration>
