@@ -174,7 +174,7 @@ curl "http://search.maven.org/solrsearch/select/?q=com.puppycrawl.tools&a=checks
 ```
 
 * Announcements
-- update Description for release https://github.com/checkstyle/checkstyle/releases/ , select tag, press "Edit Tag" put a link to release notes.
+- update Description for release [[https://github.com/checkstyle/checkstyle/releases/][https://github.com/checkstyle/checkstyle/releases/]] , select tag, press "Edit Tag" put a link to release notes.
 TODO: automate by https://developer.github.com/v3/repos/releases/#edit-a-release
 
 - Send email announcement to the Checkstyle [[https://groups.google.com/forum/#!forum/checkstyle-announce][Announce]] mailing list.
