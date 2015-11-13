@@ -69,14 +69,6 @@ https://github.com/checkstyle/contribution/blob/master/releasenotes-builder/laun
   : mvn clean site [-Dlinkcheck.skip=true]
 
 
-* Test against a large code base
- To verify that nothing is broken. E.g. the Checkstyle, JDK source code and Guava. 
-
-Test over Checkstyle/Guava/OpenJdk:
-run "./test-no-exceptions.sh" from https://github.com/checkstyle/contribution/blob/master/checkstyle-tester/test-no-exceptions.sh
-
-Attention: google_checks.xml for jdk is running 2h30min on Latitude 6550.
-
 * Recheck Sourceforge credentials
 
 - MANDATORY!!! Setup a SourceForge shell for deployment
@@ -158,9 +150,7 @@ update to point to new version of Checkstyle:
 - [[https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/ant-project/ivy.xml][checkstyle-samples/ant-project/ivy.xml]]
 - [[https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/maven-project/pom.xml][checkstyle-samples/maven-project/pom.xml]]
 - [[https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/gradle-project/build.gradle#L15][checkstyle-samples/gradle-project/build.gradle]]
-
-- [[https://github.com/checkstyle/contribution/blob/master/checkstyle-tester/test-no-exceptions.sh]] , 
-[[https://github.com/checkstyle/contribution/blob/master/checkstyle-tester/pom.xml]] .
+- [[https://github.com/checkstyle/contribution/blob/master/checkstyle-tester/pom.xml]] .
 
 - if [[https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml][Google's config]] is changed or some Check are updated that are referenced in [[http://checkstyle.sourceforge.net/google_style.html][Google Style Guide]] , [[http://checkstyle.sourceforge.net/reports/google-style/guava/][report]] against Guava project need to be regenerated.  Follow [[https://github.com/checkstyle/checkstyle/wiki/How-to-generate-Checkstyle-report-for-Google-Guava-project][instructions]] on how to generate Chekcstyle report for Guava. 
 
