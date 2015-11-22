@@ -98,7 +98,7 @@ drwxr-x--x  5 romanivanov   48     4096 Sep  9 02:58 reports
 * Next version
 - review all changes and if where is no new Checks or new options in Checks or any new functionality that might require updated in some Checkstyle plugins and integrations - please bump only 3rd digit of release number:
 ```
-mvn versions:set -DnewVersion=6.4.1-SNAPSHOT
+mvn versions:set -DnewVersion=6.4.1-SNAPSHOT && mvn versions:commit
 git add pom.xml && git commit -m "update to 6.4.1-SNAPSHOT" && git push
 ```
 
