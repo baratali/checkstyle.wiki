@@ -1,4 +1,4 @@
-**To quickly validate your changes for Uts and Chekstyle style compiance:**
+**To quickly validate your changes for Uts and Checkstyle style compliance:**
 ```
 mvn clean verify
 ```
