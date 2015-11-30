@@ -53,13 +53,7 @@ find . -type f \( -name *.java -o -name *.header \) -exec sed -i  \
   "s/\/\/ Copyright (C) 2001-2015 the original author or authors./\/\/ Copyright (C) 2001-2016 the original author or authors./g" \
   {} +
 ```
-- Admin need to prepare Release notes at [[https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/releasenotes.xml][web site template]]. Following command helps to collect changes:
-```
-git log --pretty=format:"%s . Author: %an" checkstyle-6.4..HEAD \
-     | grep -Ev "(\[maven-release-plugin\])" 
-```
-Output should be copied to https://github.com/checkstyle/contribution/blob/master/releasenotes-builder/input.txt , launch 
-https://github.com/checkstyle/contribution/blob/master/releasenotes-builder/launcher.sh , output copy to releasenotes, group fixes by Braking compatibility , Bugs, New, Notes.
+- Admin need to prepare Release notes at [[https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/releasenotes.xml][web site template]]. Following commands at [[https://github.com/checkstyle/contribution/tree/master/releasenotes-xdoc-builder][releasenotes-xdoc-builder]]
 
 - Ensure that after all changes are done, nothing is left un-pushed.
   : git status
@@ -226,3 +220,11 @@ drwxr-x--x    5 oburn    apache       4096 Nov  5  2011 htdocs-5.5
 drwxr-xr-x    5 oburn    apache       4096 Sep 18  2012 htdocs-5.6
 ```
 
+* Old steps to generate releasenotes (not used right now)
+- Admin need to prepare Release notes at [[https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/releasenotes.xml][web site template]]. Following command helps to collect changes:
+```
+git log --pretty=format:"%s . Author: %an" checkstyle-6.4..HEAD \
+     | grep -Ev "(\[maven-release-plugin\])" 
+```
+Output should be copied to https://github.com/checkstyle/contribution/blob/master/releasenotes-builder/input.txt , launch 
+https://github.com/checkstyle/contribution/blob/master/releasenotes-builder/launcher.sh , output copy to releasenotes, group fixes by Braking compatibility , Bugs, New, Notes.
