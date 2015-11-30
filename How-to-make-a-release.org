@@ -53,6 +53,12 @@ find . -type f \( -name *.java -o -name *.header \) -exec sed -i  \
   "s/\/\/ Copyright (C) 2001-2015 the original author or authors./\/\/ Copyright (C) 2001-2016 the original author or authors./g" \
   {} +
 ```
+- Next version. Review all changes and if where is no new Checks or new options in Checks or any new functionality that might require updated in some Checkstyle plugins and integrations - please bump only 3rd digit of release number:
+```
+mvn versions:set -DnewVersion=6.4.1-SNAPSHOT && mvn versions:commit
+git add pom.xml && git commit -m "update to 6.4.1-SNAPSHOT" && git push
+```
+
 - Admin need to prepare Release notes at [[https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/releasenotes.xml][web site template]]. Following commands at [[https://github.com/checkstyle/contribution/tree/master/releasenotes-xdoc-builder][releasenotes-xdoc-builder]]
 
 - Ensure that after all changes are done, nothing is left un-pushed.
@@ -64,12 +70,6 @@ find . -type f \( -name *.java -o -name *.header \) -exec sed -i  \
 - *MANDATORY!!!* Setup a SourceForge shell for deployment of site content
   : ssh -t romanivanov,checkstyle@shell.sourceforge.net create
 
-* Next version
-- review all changes and if where is no new Checks or new options in Checks or any new functionality that might require updated in some Checkstyle plugins and integrations - please bump only 3rd digit of release number:
-```
-mvn versions:set -DnewVersion=6.4.1-SNAPSHOT && mvn versions:commit
-git add pom.xml && git commit -m "update to 6.4.1-SNAPSHOT" && git push
-```
 
 * Perform release build
 
