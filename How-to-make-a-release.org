@@ -4,7 +4,7 @@
 - [[#test-against-a-large-code-base][Test against a large code]]
 - [[#recheck-sourceforge-credentials][Recheck Sourceforge credentials]]
 - [[#next-version][Next version]]
-- [[#perform-build][Perform build]]
+- [[#perform-release-build][Perform release build]]
 - [[#build-from-a-tag][Build from a tag]]
 - [[#update-artifacts][Update artifacts]]
 - [[#final-checks][Final Checks]]
@@ -44,8 +44,9 @@ Note how the id element in the server element in settings.xml is identical to th
 
 
 * Before starting
-- Make sure that [[https://travis-ci.org/checkstyle/checkstyle/builds][Travis-CI]] is passed.
+- Verify that test release works fine on Travis: [[https://travis-ci.org/checkstyle/checkstyle/builds][https://travis-ci.org/checkstyle/checkstyle/builds]], search for "release dry run".
 - Ensure your work space is in sync with Git.
+- Ensure that repository is cloned by ssh protocol.
 - Recheck that copyright is updated to recent year:
 ```
 find . -type f \( -name *.java -o -name *.header \) -exec sed -i  \
@@ -91,16 +92,7 @@ mvn versions:set -DnewVersion=6.4.1-SNAPSHOT && mvn versions:commit
 git add pom.xml && git commit -m "update to 6.4.1-SNAPSHOT" && git push
 ```
 
-* Perform build
-- clone repository by shh
-  : git clone git@github.com:checkstyle/checkstyle.git
-- Start from scratch
-  : mvn clean
-- Check nothing is modified
-  : git status
-- Check have the latest
-  : git pull
-- Verify that test release works fine on Travis: [[https://travis-ci.org/checkstyle/checkstyle/builds][https://travis-ci.org/checkstyle/checkstyle/builds]], search for "release dry run"
+* Perform release build
 
 - Do a release version change/bump in git repository. It will ask for passphrase.
   : mvn release:prepare -B -Darguments="-DskipTests -DskipITs -Dpmd.skip=true -Dfindbugs.skip=true -Dcobertura.skip=true -Dcheckstyle.ant.skip=true -Dgpg.passphrase=xxxxxxxxxx"
