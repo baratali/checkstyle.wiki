@@ -74,10 +74,11 @@ git add pom.xml && git commit -m "update to 6.4.1-SNAPSHOT" && git push
 * Perform release build
 
 - Do a release version change/bump in git repository. It will ask for passphrase.
-  : mvn release:prepare -B -Darguments="-DskipTests -DskipITs -Dpmd.skip=true -Dfindbugs.skip=true -Dcobertura.skip=true -Dcheckstyle.ant.skip=true -Dgpg.passphrase=xxxxxxxxxx"
+  : mvn release:prepare -B \
+-Darguments="-DskipTests -DskipITs -Dpmd.skip=true -Dfindbugs.skip=true -Dcobertura.skip=true -Dcheckstyle.ant.skip=true -Dgpg.passphrase=xxxxxxxxxx"
 - Verify all is Okay in web - [[https://github.com/checkstyle/checkstyle/commits/master][https://github.com/checkstyle/checkstyle/commits/master]] .
 - Do "Release Perform". That will push the artefacts to the SonaType *staging* repository, new site will be on [[http://checkstyle.sourceforge.net/new-site/][http://checkstyle.sourceforge.net/new-site/]] .
-  : mvn release:perform -Darguments='-Dcheckstyle.ant.skip=true -Dgpg.passphrase=thephrase'
+  : mvn release:perform -Darguments='-Dcheckstyle.ant.skip=true -Dgpg.passphrase=xxxxxxxxxx'
 on java7 
   : MAVEN_OPTS="-XX:MaxPermSize=1024m" && mvn release:perform -Darguments='-DskipTests -DskipITs -Dcobertura.skip=true -Djdepend.skip=true -Dcheckstyle.ant.skip=true -Dgpg.passphrase=thephrase'
 - Login [[https://oss.sonatype.org/#stagingRepositories][https://oss.sonatype.org/#stagingRepositories]] and select our package and press "Close" and then after a while "Release".
