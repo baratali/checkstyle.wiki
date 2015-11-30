@@ -61,29 +61,8 @@ find . -type f \( -name *.java -o -name *.header \) -exec sed -i  \
 
 * Recheck Sourceforge credentials
 
-- MANDATORY!!! Setup a SourceForge shell for deployment
+- *MANDATORY!!!* Setup a SourceForge shell for deployment of site content
   : ssh -t romanivanov,checkstyle@shell.sourceforge.net create
-- Make a backup of previous website in ssh shell on hosting, "htdocs" is current version:
-
-```
-[romanivanov@shell-23005 checkstyle]$ PREV_RELEASE=6.4
-[romanivanov@shell-23005 checkstyle]$ cd /home/project-web/checkstyle
-[romanivanov@shell-23005 checkstyle]$ cp -r htdocs htdocs-$PREV_RELEASE
-[romanivanov@shell-23005 checkstyle]$ tar cvfz htdocs-$PREV_RELEASE.tar.gz htdocs-$PREV_RELEASE/
-[romanivanov@shell-23005 checkstyle]$ rm -rf htdocs-$PREV_RELEASE/
-[romanivanov@shell-23005 checkstyle]$ ls -la 
-total 30452
-drwxr-x--x 11 dummy         48     4096 Oct  2 18:26 .
-drwxr-xr-x  5 root        root     4096 Oct  2 16:04 ..
-drwxr-x--x  7       56300   48     4096 Oct  2 18:30 htdocs
-drwxr-xr-x  6       56300   48     4096 Mar 22  2009 htdocs-4.4.tar.gz
-drwxr-x--x  5       56300   48     4096 Nov  5  2011 htdocs-5.5.tar.gz
-drwxr-xr-x  5       56300   48     4096 Sep 18  2012 htdocs-5.6.tar.gz
-drwxr-x--x  8 romanivanov   48     4096 Oct  2 05:39 htdocs-5.7.tar.gz
-...
-drwxr-x--x  5 romanivanov   48     4096 Sep  9 02:58 reports
-
-```
 
 * Next version
 - review all changes and if where is no new Checks or new options in Checks or any new functionality that might require updated in some Checkstyle plugins and integrations - please bump only 3rd digit of release number:
@@ -105,13 +84,18 @@ on java7
 - Move [[http://checkstyle.sourceforge.net/new-site/][http://checkstyle.sourceforge.net/new-site/]] site area to live area. Make sure that "reports" folder inside htdocs is is linked shown below:
 ```
 ssh romanivanov,checkstyle@shell.sourceforge.net
-[ri@sh ~]$ cd /home/project-web/checkstyle
-[ri@sh checkstyle]$ mv htdocs/new-site/ .
-[ri@sh checkstyle]$ mv htdocs htdocs-$PREV_RELEASE
-[ri@sh checkstyle]$ mv new-site htdocs
-[ri@sh checkstyle]$ ln -s /home/project-web/checkstyle/reports htdocs/reports
-# RECHECK THAT WEBSITE IS LOOKS FINE , after that remove old non zipped files
-[romanivanov@sh checkstyle]$ rm -rf htdocs-$PREV_RELEASE/
+PREV_RELEASE=6.4
+
+#Swap html content
+cd /home/project-web/checkstyle
+mv htdocs/new-site/ .
+mv htdocs htdocs-$PREV_RELEASE
+mv new-site htdocs
+ln -s /home/project-web/checkstyle/reports htdocs/reports
+
+#Archiving
+tar cvfz htdocs-$PREV_RELEASE.tar.gz htdocs-$PREV_RELEASE/
+rm -rf htdocs-$PREV_RELEASE/
 logout
 ```
 
