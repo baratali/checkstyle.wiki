@@ -44,9 +44,8 @@ Note how the id element in the server element in settings.xml is identical to th
 
 
 * Before starting
-- Email the Dev mailing list to confirm all OK to release (3 day notice).
+- Make sure that [[https://travis-ci.org/checkstyle/checkstyle/builds][Travis-CI]] is passed.
 - Ensure your work space is in sync with Git.
-- Complete code freeze should be announced.
 - Recheck that copyright is updated to recent year:
 ```
 find . -type f \( -name *.java -o -name *.header \) -exec sed -i  \
@@ -57,10 +56,6 @@ find . -type f \( -name *.java -o -name *.header \) -exec sed -i  \
 
 - Ensure that after all changes are done, nothing is left un-pushed.
   : git status
-- Ensure the system can be packaged (that is tested by Travis CI).
-  : mvn clean verify
-- Ensure the system can generate the distributions and web site (that is not tested by Travis CI)
-  : mvn clean site [-Dlinkcheck.skip=true]
 
 
 * Recheck Sourceforge credentials
