@@ -23,3 +23,9 @@ put result folder(s) to public location for users to browse.
 
 new folder need to be clearly named to let user know where is his report (old reports should be removed).
 
+
+Possible hosting:
+https://aws.amazon.com/ec2/pricing/
+
+Free hack:
+we do Dummy project under checkstyle organization, Travis do push to this repository https://gist.github.com/domenic/ec8b0fc8ab45f39403dd with commit message that contains PR number, openshift do deploy of this project https://www.openshift.com/web-hosting/java.html?sc_cid=70160000000UJArAAO&gclid=CMyb25vH0ckCFUNhfgod2JoHdA that in reality will do what we need see description above (need to be investigated how we can manage deployment process, reports could take a lot of space).
