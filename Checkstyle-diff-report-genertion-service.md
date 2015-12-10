@@ -23,6 +23,7 @@ put result folder(s) to public location for users to browse.
 
 new folder need to be clearly named to let user know where is his report (old reports should be removed).
 
+**Attention: implementation should be done in such away to allow reuse diff generation on local PC (offline mode), but yes, all argument should be provided by user.**
 
 Possible hosting:
 https://aws.amazon.com/ec2/pricing/
