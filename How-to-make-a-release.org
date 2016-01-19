@@ -74,7 +74,7 @@ git add pom.xml && git commit -m "update to 6.4.1-SNAPSHOT" && git push
 * Perform release build
 
 - Do a release version change/bump in git repository. It will ask for passphrase.
-  : mvn release:prepare -B -Darguments="-DskipTests -DskipITs -Dpmd.skip=true -Dfindbugs.skip=true -Dcobertura.skip=true -Dcheckstyle.ant.skip=true -Dgpg.passphrase=xxxx"
+  : mvn release:prepare -B -Darguments="-DskipTests -DskipITs -Dpmd.skip=true -Dfindbugs.skip=true -Dcobertura.skip=true -Dcheckstyle.ant.skip=true -Dcheckstyle.skip=true -Dxml.skip=true -Dgpg.passphrase=xxxx"
 - Verify all is Okay in web - [[https://github.com/checkstyle/checkstyle/commits/master][https://github.com/checkstyle/checkstyle/commits/master]] .
 - Do "Release Perform". That *will* push the artefacts to the SonaType *staging* repository, new site *will* be on new-site folder at website.
   : mvn release:perform -Darguments='-Dcheckstyle.ant.skip=true -Dgpg.passphrase=xxxx'
