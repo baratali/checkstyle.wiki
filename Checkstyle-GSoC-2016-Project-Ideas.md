@@ -4,6 +4,8 @@
 * [Practice What You Preach](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2015-Project-Ideas#project-name-practice-what-you-preach)
 * [Upgrade Java Grammar from ANTLR2 to ANTLR4](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2015-Project-Ideas#project-name-upgrade-java-grammar-from-antlr2-to-antlr4)
 * [Sun Code Convention and Documentation Comments Style Guide](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2015-Project-Ideas#project-name-sun-code-convention-and-documentation-comments-style-guide)
+* Optimization of distance between methods in Java class
+* Reconcile Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config
 
 
 ***
@@ -66,6 +68,7 @@ In scope of the project it isrequired to create Suppression file generator to ea
 
 ### Project Name: Regression Testing Tool and HTML Report Generator
 
+NEED TO BE UPDATED!!!!!
 
 **Skills required**: basic Java or Shell or Groovy or Scala, basic understanding of testing principles.
 
@@ -94,6 +97,7 @@ We need tool that will help us to generate an easy to review validation report t
 
 ### Project Name: Practice What You Preach
 
+NEED TO BE UPDATED!!!!!
 
 **Skills required**: intermediate Java.
 
@@ -160,3 +164,14 @@ The result of this project will be an updated configuration with the maximum pos
 
 
 **Prove of necessity**: [javadoc bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc); [javadoc feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc); [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
+
+
+### Project Name: Optimization of distance between methods in Java class
+
+TODO..........
+
+### Project Name: Reconcile Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config.
+
+make it possible to use the same Checkstyle config to work in any IDE wihtout conflicts with IDEs internal formatters.
+
+
