@@ -98,6 +98,8 @@ We need tool that will help us to generate an easy to review validation report t
 ### Project Name: Practice What You Preach
 
 NEED TO BE UPDATED!!!!!
+apply PMD/findBug/Chekstyle/IntelijIdea to test code
+Make sure that all PMD/findBug/Chekstyle/IntelijIdea/Sonarqube rules are active and fixed.
 
 **Skills required**: intermediate Java.
 
