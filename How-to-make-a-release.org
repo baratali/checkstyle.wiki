@@ -44,6 +44,7 @@ Note how the id element in the server element in settings.xml is identical to th
 
 
 * Before starting
+- verify that all CI are green, all CI badges should be green - [[https://github.com/checkstyle/checkstyle]]
 - Verify that test release works fine on Travis: [[https://travis-ci.org/checkstyle/checkstyle/builds][https://travis-ci.org/checkstyle/checkstyle/builds]], search for "release dry run".
 - Ensure your work space is in sync with Git.
 - Ensure that repository is cloned by ssh protocol.
