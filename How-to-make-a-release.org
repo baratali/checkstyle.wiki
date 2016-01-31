@@ -126,7 +126,7 @@ logout
 
 * Update for test project
 
-update to point to new version of Checkstyle: 
+update to point to new version of Checkstyle (WE need to recheck why "RELEASE" as version does not help us): 
 - [[https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/ant-project/ivy.xml][checkstyle-samples/ant-project/ivy.xml]]
 - [[https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/maven-project/pom.xml][checkstyle-samples/maven-project/pom.xml]]
 - [[https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/gradle-project/build.gradle#L15][checkstyle-samples/gradle-project/build.gradle]]
