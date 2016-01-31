@@ -47,20 +47,23 @@ wget http://checkstyle.sourceforge.net/reports/google-style/guava/css/maven-them
 5) Deploy to http://checkstyle.sourceforge.net/reports/google-style/guava/
 ```
 CS_VERSION="6.12"
-tar cvfz guava-report-$CS_VERSION.tar.gz target/site/
-ssh -t romanivanov,checkstyle@shell.sourceforge.net create
-exit
+tar cfz guava-report-$CS_VERSION.tar.gz target/site/
+
+echo "exit" | ssh -t romanivanov,checkstyle@shell.sourceforge.net create
+
 scp guava-report-$CS_VERSION.tar.gz romanivanov,checkstyle@shell.sourceforge.net:/home/project-web/checkstyle
-ssh romanivanov,checkstyle@shell.sourceforge.net
+
+ssh romanivanov,checkstyle@shell.sourceforge.net << EOF
 cd /home/project-web/checkstyle
 CS_VERSION="6.12"
-tar -xvf guava-report-$CS_VERSION.tar.gz 
+tar -xf guava-report-$CS_VERSION.tar.gz 
 rm -rf reports/google-style/guava/*
 mv target/site/* reports/google-style/guava/
 cd reports/google-style/guava/
 ln -s checkstyle-aggregate.html index.html
 cd ../../../
 rm -rf target/
-exit
+
+EOF
 ```
 6) Recheck that content is updated http://checkstyle.sourceforge.net/reports/google-style/guava/
