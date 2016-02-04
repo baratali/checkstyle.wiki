@@ -67,8 +67,32 @@ In scope of the project it is required to create Suppression file generator to e
 **Prove of necessity**: [discussion with Google Guava team](https://github.com/google/guava/issues/1891); [discussion with openjdk team](http://mail.openjdk.java.net/pipermail/discuss/2015-January/003626.html); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 
 
+====================================
+
+### Project Name: Upgrade Java Grammar from ANTLR2 to ANTLR4
+
+
+**Skills required**: basic Java and experience with syntax analysis.
+
+**Project type**: new feature implementation.
+
+**Project goal**: to update core library to the latest version in order to simplify Java grammar support.
+
+**Description**:
+Checkstyle needs to have new Java grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
+This task is very difficult but it is kind of critical for Checkstyle as [ANTLR2 library](http://www.antlr2.org/)  is not supported (from 2006) and is far less efficient. Old version has a bunch of syntax analysis limitations that have already been resolved in ANTLR4.
+Our team is already experiencing difficulties with support of current grammar as it is too complicated due to limited parsing abilities of ANTLR2.
+
+New features of ANTLR4 that we need:
+- Antlr4 got support of [direct left recursion](https://theantlrguy.atlassian.net/wiki/pages/viewpage.action?pageId=1900596) that will simplify grammar significantly. We already have a lot warnings of non-deterministic behaviour that is not possible to resolve in ANTLR2, [example](https://travis-ci.org/checkstyle/checkstyle/jobs/48954009#L617).
+- Antlr4 have bunch of UI tools that helps user to debug grammar and see how parser will work: [IDE plugins](http://www.antlr.org/tools.html), Parse Tree Inspector UI application from ANTLR distribution package.
+
+
+
+**Prove of necessity**:  [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/) , [Example of annoying warnings during the build](https://travis-ci.org/checkstyle/checkstyle/jobs/106983812#L152)
 
 ====================================
+
 
 ### Project Name: Regression Testing Tool and HTML Report Generator
 
@@ -120,30 +144,6 @@ Adjust Checkstyle build and PullRequest validation build to fail on any violatio
 
 ====================================
 
-### Project Name: Upgrade Java Grammar from ANTLR2 to ANTLR4
-
-
-**Skills required**: basic Java and experience with syntax analysis.
-
-**Project type**: new feature implementation.
-
-**Project goal**: to update core library to the latest version in order to simplify Java grammar support.
-
-**Description**:
-Checkstyle needs to have new Java grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
-This task is very difficult but it is kind of critical for Checkstyle as [ANTLR2 library](http://www.antlr2.org/)  is not supported (from 2006) and is far less efficient. Old version has a bunch of syntax analysis limitations that have already been resolved in ANTLR4.
-Our team is already experiencing difficulties with support of current grammar as it is too complicated due to limited parsing abilities of ANTLR2.
-
-New features of ANTLR4 that we need:
-- Antlr4 got support of [direct left recursion](https://theantlrguy.atlassian.net/wiki/pages/viewpage.action?pageId=1900596) that will simplify grammar significantly. We already have a lot warnings of non-deterministic behaviour that is not possible to resolve in ANTLR2, [example](https://travis-ci.org/checkstyle/checkstyle/jobs/48954009#L617).
-- Antlr4 have bunch of UI tools that helps user to debug grammar and see how parser will work: [IDE plugins](http://www.antlr.org/tools.html), Parse Tree Inspector UI application from ANTLR distribution package.
-
-
-
-**Prove of necessity**:  [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/) , [Example of annoying warnings during the build](https://travis-ci.org/checkstyle/checkstyle/jobs/106983812#L152)
-
-====================================
-
 ### Project Name: Coverage of Documentation Comments Style Guide and performance optimization of Javadoc parser
 
 **Skills required**: basic Java.
@@ -154,25 +154,33 @@ New features of ANTLR4 that we need:
 
 **Description**:
 
-Project will mainly be focused on automation of Documentation Comments (javadoc) guidelines as reliable comments parsing was a major improvement in Checkstyle during GSoC 2014.
+Project will mainly be focused on automation of Documentation Comments (javadoc) guidelines by Checkstyle Checks. Reliable comments parsing  was a major improvement in Checkstyle during GSoC 2014 , archived results need to be reused further.
 
-The result of this project will be an updated configuration with the maximum possible coverage of Sun convention and Comment style guide, coupled with detailed report at [Sun's Style](http://checkstyle.sourceforge.net/sun_style.html) page to make it look like [Google's Style](http://checkstyle.sourceforge.net/google_style.html).
+Separate configuration file for best practices make sense as not all projects care about Javadoc validation, but right now javadoc parsing take significant amount of time.
+
+Performance optimization of javadoc parsing is required to be done to make javadoc validation as desirable for each change validation as java code validation.
+
+The result of this project will be an updated configuration with the maximum possible coverage of Comment style guide, report should looks like [Google's Style](http://checkstyle.sourceforge.net/google_style.html).
 
 
 **Prove of necessity**: [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 
 
-### Project Name: Optimization of distance between methods in Java class
+### Project Name: Optimization of distance between methods in single Java class
 
-This tasks is ambitious attempt to improve code read-ability by minimizing user jump/scrolls in source file to look at details of method usage of it he see in code.
+This tasks is ambitious attempt to improve code read-ability by minimizing user jump/scrolls in source file to look at details of method implementation whe user look at it first usage.
 
-It will be required to analyse a lot of code and find a model to minimize distance between methods first usage and declaration in the same file and respect users preferences to keep grouped overloaded and overridden methods.
+It is required to draw graph/matrix of method calls in single file.
 
-As first step distance need to be analysed manually to see layout patterns that people do right now and draw pictures of distance graph (DOT file format could be used and as it supported by number of tools to render as pretty-view)
+It will be required to analyse a lot of code and find a model to minimize distance between methods first usage and declaration in the same file and respect users preferences to keep grouped overloaded and overridden methods. Some other preferences may appear during investigation of opensource projects.
 
-As second step it is required to make a matrix of distances and optimize it base in found algorithm.
+As first step distance need to be analysed manually to see layout patterns that people do right now and draw pictures of distance graph ([DOT](https://en.wikipedia.org/wiki/DOT_%28graph_description_language%29) file format could be used and as it supported by number of tools to render as pretty-view)
 
- 
+As second step it is required to make a graph/matrix of distances and optimize it by some algorithm.
+
+Result of projects is:
+- article with all details of analysis and algorithm details
+- Special Checkstyle Check with optimization algorith to enforce order in whole Checkstyle code
 
 ### Project Name: Reconcile Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config.
 
@@ -186,9 +194,7 @@ create Chekcstyle config that follows default Eclispe formatting + inspections r
 create Chekcstyle config that follows default IntelijIdea formatting + inspections rules
 create Chekcstyle config that follows default NetBeans formatting + inspections rules
 
-### Project Name: Generation of web site content for validation rules from Javadoc
-
-TODO..........
+Prove of necessity: TODO links from mail-list
 
 ### Project Name: Sun and Open JDK Code convention coverage
 
@@ -205,3 +211,6 @@ Sun Code Convention is already partly covered by Checkstyle. A lot of validation
 TODO..........
 
 
+### Project Name: Generation of web site content for validation rules from Javadoc
+
+TODO..........
