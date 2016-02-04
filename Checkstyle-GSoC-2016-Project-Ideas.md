@@ -28,7 +28,7 @@
 
 The source code validation in big projects can take a long time which can force users to stop using Checkstyle during on-commit builds or stop using it in [IDEs](http://en.wikipedia.org/wiki/Integrated_development_environment) as it can slow down IDE significantly.
 Fixing validation issues right before the release or ones in a week is not a good idea as it can result in major refactoring and can take significantly more time than it could during writing a code.
-Validation in compliance with [Google Java Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html) on whole [Guava project](https://code.google.com/p/guava-libraries) (1700 files) takes about 3 min, validation on [openjdk](http://openjdk.java.net/projects/jdk9/) (16400 files) sources takes 2 hours 30 min. Improving performance of validation will make Checkstyle more desirable tool to be used by users. 
+Validation in compliance with [Google Java Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html) on whole [Guava project](https://code.google.com/p/guava-libraries) (~1700 files) takes about 3 min, validation on [openjdk](http://openjdk.java.net/projects/jdk9/) (~16400 files) sources takes 2 hours 30 min. Improving performance of validation will make Checkstyle more desirable tool to be used by users in IDEs and in continuous integration systems (validation of each commit). 
 
 Tasks to be done during project:
 - analyze the whole set of Rules and find Rules that already comply with multi-thread requirements and mark them by special annotation and run them in multi-thread mode;
@@ -62,7 +62,7 @@ Checkstyle need to provide users the ability to enforce Rules on newly created c
 We need to invent new Suppression model that is flexible to code changes. This will allow user to have legacy code and new code in the same file and not suffer from updating suppression configuration on any code changes. Unlike of suppression based on lines' numbers in file, new model should be based on [Abstract Syntax Tree (AST) ](http://en.wikipedia.org
 /wiki/Abstract_syntax_tree) structure.
 
-In scope of the project it isrequired to create Suppression file generator to ease suppression configuration creation for legacy code.
+In scope of the project it is required to create Suppression file generator to ease suppression configuration creation for legacy code.
 
 **Prove of necessity**: [discussion with Google Guava team](https://github.com/google/guava/issues/1891); [discussion with openjdk team](http://mail.openjdk.java.net/pipermail/discuss/2015-January/003626.html); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 
@@ -84,7 +84,7 @@ NEED TO BE UPDATED!!!!!
 
 Regression testing tool:
 
-Checkstyle needs a tool that will do regression testing on all existing Rules. Tool needs to ensure that after fixing an issue new problems are not introduced. That will help us to assure quality of Rules that belong to Google and old Sun convention. Tool should simply generate reports on specified open-source projects and compare them with previously generated report.
+Checkstyle needs a tool that will do regression testing base on proposed patch (PullRequest). Tool needs to ensure that after fixing an issue new problems are not introduced. That will help us to assure quality of Rules that belong to Google and old Sun convention. Tool should simply generate reports on specified open-source projects and compare them with previously generated report.
 
 Detailed HTML report generator:
 
