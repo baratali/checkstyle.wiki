@@ -3,11 +3,11 @@
 * [Regression Testing Tool and HTML Report Generator](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2015-Project-Ideas#project-name-regression-testing-tool-and-html-report-generator)
 * [Practice What You Preach](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2015-Project-Ideas#project-name-practice-what-you-preach)
 * [Upgrade Java Grammar from ANTLR2 to ANTLR4](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2015-Project-Ideas#project-name-upgrade-java-grammar-from-antlr2-to-antlr4)
-* [Sun Code Convention and Documentation Comments Style Guide](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2015-Project-Ideas#project-name-sun-code-convention-and-documentation-comments-style-guide)
+* [Coverage of Documentation Comments Style Guide and performance optimization of Javadoc parser](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2015-Project-Ideas#project-name-sun-code-convention-and-documentation-comments-style-guide)
 * Optimization of distance between methods in Java class
 * Reconcile Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config
 * Generation of web site content for validation rules from Javadoc
-* Sun Code convention coverage
+* Sun and Open JDK Code convention coverage
 * Validation of Identifiers by English grammar 
 
 
@@ -184,7 +184,7 @@ make it possible to use the same Checkstyle config to work in any IDE wihtout co
 
 TODO..........
 
-### Project Name: Sun Code convention coverage
+### Project Name: Sun and Open JDK Code convention coverage
 
 TODO..........
 
