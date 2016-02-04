@@ -6,6 +6,10 @@
 * [Sun Code Convention and Documentation Comments Style Guide](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2015-Project-Ideas#project-name-sun-code-convention-and-documentation-comments-style-guide)
 * Optimization of distance between methods in Java class
 * Reconcile Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config
+* Generation of web site content for validation rules from Javadoc
+* Sun Code convention coverage
+* Validation of Identifiers by English grammar 
+
 
 
 ***
@@ -175,5 +179,18 @@ TODO..........
 ### Project Name: Reconcile Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config.
 
 make it possible to use the same Checkstyle config to work in any IDE wihtout conflicts with IDEs internal formatters.
+
+### Project Name: Generation of web site content for validation rules from Javadoc
+
+TODO..........
+
+### Project Name: Sun Code convention coverage
+
+TODO..........
+
+
+### Project Name: Validation of Identifiers by English grammar 
+
+TODO..........
 
 
