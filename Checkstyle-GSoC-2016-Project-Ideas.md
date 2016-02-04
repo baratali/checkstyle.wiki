@@ -109,17 +109,15 @@ Make sure that all PMD/findBug/Chekstyle/IntelijIdea/Sonarqube rules are active 
 
 **Project type**: infrastructure update, code refactoring.
 
-**Project goal**: to assure quality and prove the idea that following to standards is possible and beneficial.
+**Project goal**: to assure quality and prove the idea that following to style-guides and most best-practices is possible and beneficial.
 
 **Description**:
-The main principle to assure quality is to use your own tool. All Rules that Checkstyle has should be applied to its own code and proved that all best practices that the tool proposes are reasonable and possible to follow. It is also required that the build fails if Rule is present in Checkstyle code repository and missed in configuration that validate the whole Checkstyle code.
+The main principle to assure quality is to use your own tool and we already do this. But our project is not the only tool that enforce quality over source code. We need to reuse well known static analysis tool to check our code in automatic way for each PullRequest.
 
-Usage of newly introduced Rule in own code helps to understand how many problems/refactoring it will entail. This helps to propose to a user not only the detection of a problem but also a solution for gradual code update or half-automated code update, to make code compliant with the new Rule.
+Additional reason is to minimize time of code reviewer to let all minor issues to be reported automatically to let human discuss design and performance improvements. 
 
-A contributor who introduces a Rule will have in the same time to upgrade the whole Checkstyle code in order to follow that Rule. Contributor also needs to persuade the whole Checkstyle team not only in necessity of Rule but also in necessity of updating the whole Checkstyle code base. Such approach will definitely result in quality of Rules as acceptance will be done by few engineers and first project that completely follow new Rule will be Checkstyle itself.
-
-Additionally in scope of this project we need to resolve all validation problems that other tools found - [Findbug](http://checkstyle.sourceforge.net/findbugs.html), [PMD](http://checkstyle.sourceforge.net/pmd.html), [Sonar](http://nemo.sonarqube.org/dashboard/index/com.puppycrawl.tools:checkstyle), [DSM](http://checkstyle.sourceforge.net/dsm/index.html).
-Adjust Checkstyle build to fail on any FindBug, PMD, Sonar violation. That will speedup process of patch acceptance as first part of code review will be done automatically by these tools.
+In scope of this project we need to use as much as possible and reasonable rules and resolve all validation problems that such tools found in both main code and test code - [Findbug](http://checkstyle.sourceforge.net/findbugs.html), [PMD](http://checkstyle.sourceforge.net/pmd.html), [Sonar](http://nemo.sonarqube.org/dashboard/index/com.puppycrawl.tools:checkstyle), [Eclipse](http://stackoverflow.com/questions/14198977/using-eclipse-compiler-in-jenkins-to-get-compiler-warnings-errors), [IntelliJ IDEA Inspection](https://www.jetbrains.com/idea/help/code-inspection.html).
+Adjust Checkstyle build and PullRequest validation build to fail on any violation found. That will speedup process of patch acceptance as first part of code review will be done automatically by these tools.
 
 
 **Prove of necessity**: [example of proposed changes to Rule that were rejected on moment of applying new behavior to Checkstyle code](https://github.com/checkstyle/checkstyle/pull/648#issuecomment-75140522), [issue on github pull request with long code-review](https://github.com/checkstyle/checkstyle/issues/--); [mail-list that show how much code review stages we do before accepting new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle); 
