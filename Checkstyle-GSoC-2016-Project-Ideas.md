@@ -164,7 +164,15 @@ The result of this project will be an updated configuration with the maximum pos
 
 ### Project Name: Optimization of distance between methods in Java class
 
-TODO..........
+This tasks is ambitious attempt to improve code read-ability by minimizing user jump/scrolls in source file to look at details of method usage of it he see in code.
+
+It will be required to analyse a lot of code and find a model to minimize distance between methods first usage and declaration in the same file and respect users preferences to keep grouped overloaded and overridden methods.
+
+As first step distance need to be analysed manually to see layout patterns that people do right now and draw pictures of distance graph (DOT file format could be used and as it supported by number of tools to render as pretty-view)
+
+As second step it is required to make a matrix of distances and optimize it base in found algorithm.
+
+ 
 
 ### Project Name: Reconcile Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config.
 
