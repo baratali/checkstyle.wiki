@@ -140,11 +140,11 @@ New features of ANTLR4 that we need:
 
 
 
-**Prove of necessity**:  [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
+**Prove of necessity**:  [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/) , [Example of annoying warnings during the build](https://travis-ci.org/checkstyle/checkstyle/jobs/106983812#L152)
 
 ====================================
 
-### Project Name: Sun Code Convention and Documentation Comments Style Guide
+### Project Name: Coverage of Documentation Comments Style Guide and performance optimization of Javadoc parser
 
 **Skills required**: basic Java.
 
@@ -153,16 +153,13 @@ New features of ANTLR4 that we need:
 **Project goal**: to make well-known quality practices publicly available.
 
 **Description**:
-[Sun Code Convention](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) and [Documentation Comments Style Guide](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) were one of the first guidelines on how to write a Java code. Sun Code Convention is marked as outdated (because of date of last update made in it) but best practices described there do not have an expiration date.
-
-Sun Code Convention is already partly covered by Checkstyle. A lot of validation Rules were added and changed in Checkstyle from the time when Sun's configuration was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)). During project it is required to review both documents in more details and show publicly that we have covered all possible guidelines in the same way as we did it in [Google Style Guide](http://checkstyle.sourceforge.net/reports/google-style/guava/).
 
 Project will mainly be focused on automation of Documentation Comments (javadoc) guidelines as reliable comments parsing was a major improvement in Checkstyle during GSoC 2014.
 
 The result of this project will be an updated configuration with the maximum possible coverage of Sun convention and Comment style guide, coupled with detailed report at [Sun's Style](http://checkstyle.sourceforge.net/sun_style.html) page to make it look like [Google's Style](http://checkstyle.sourceforge.net/google_style.html).
 
 
-**Prove of necessity**: [javadoc bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc); [javadoc feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc); [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
+**Prove of necessity**: [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 
 
 ### Project Name: Optimization of distance between methods in Java class
@@ -172,6 +169,14 @@ TODO..........
 ### Project Name: Reconcile Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config.
 
 make it possible to use the same Checkstyle config to work in any IDE wihtout conflicts with IDEs internal formatters.
+That will help team members be independent on IDE choice but in the same time keep the same code style in team.
+
+Main focus is analysis of formatting abilities of that IDEs (indentation , imports order, declaration order, separator/operator wrap, .....) . Update existing Chekcstyle Rules to be able to work in the same way.
+
+create config for that IDEs for Checkstyle project to let Checkstyle team use it and auto-format code to conform with checkstyle_check.xml file that is used by Continuous Integration.
+create Chekcstyle config that follows default Eclispe formatting + inspections rules
+create Chekcstyle config that follows default IntelijIdea formatting + inspections rules
+create Chekcstyle config that follows default NetBeans formatting + inspections rules
 
 ### Project Name: Generation of web site content for validation rules from Javadoc
 
@@ -179,7 +184,12 @@ TODO..........
 
 ### Project Name: Sun and Open JDK Code convention coverage
 
-TODO..........
+[Sun Code Convention](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) were one of the first guidelines on how to write a Java code. Sun Code Convention is marked as outdated (because of date of last update made in it) but best practices described there do not have an expiration date. [OpenJDK Java Style Guidelines] (http://cr.openjdk.java.net/~alundblad/styleguide/) is close to final version and most likely will be successor of Sun convention but number of projects in Apache still following Sun rules so both configurations are in need by community.
+
+Sun Code Convention is already partly covered by Checkstyle. A lot of validation Rules were added and changed in Checkstyle from the time when Sun's configuration was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)). During project it is required to review both documents in more details and show publicly that we have covered all possible guidelines in the same way as we did it in [Google Style Guide](http://checkstyle.sourceforge.net/reports/google-style/guava/).
+
+
+**Prove of necessity**: [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 
 
 ### Project Name: Validation of Identifiers by English grammar 
