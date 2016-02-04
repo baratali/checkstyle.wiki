@@ -101,10 +101,6 @@ We need tool that will help us to generate an easy to review validation report t
 
 ### Project Name: Practice What You Preach
 
-NEED TO BE UPDATED!!!!!
-apply PMD/findBug/Chekstyle/IntelijIdea to test code
-Make sure that all PMD/findBug/Chekstyle/IntelijIdea/Sonarqube rules are active and fixed.
-
 **Skills required**: intermediate Java.
 
 **Project type**: infrastructure update, code refactoring.
@@ -117,11 +113,10 @@ The main principle to assure quality is to use your own tool and we already do t
 Additional reason is to minimize time of code reviewer to let all minor issues to be reported automatically to let human discuss design and performance improvements. 
 
 In scope of this project we need to use as much as possible and reasonable rules and resolve all validation problems that such tools found in both main code and test code - [Findbug](http://checkstyle.sourceforge.net/findbugs.html), [PMD](http://checkstyle.sourceforge.net/pmd.html), [Sonar](http://nemo.sonarqube.org/dashboard/index/com.puppycrawl.tools:checkstyle), [Eclipse](http://stackoverflow.com/questions/14198977/using-eclipse-compiler-in-jenkins-to-get-compiler-warnings-errors), [IntelliJ IDEA Inspection](https://www.jetbrains.com/idea/help/code-inspection.html).
-Adjust Checkstyle build and PullRequest validation build to fail on any violation found. That will speedup process of patch acceptance as first part of code review will be done automatically by these tools.
+Adjust Checkstyle build and PullRequest validation build to fail on any violation found. That will speed-up process of patch acceptance as first part of code review will be done automatically by these tools.
 
 
-**Prove of necessity**: [example of proposed changes to Rule that were rejected on moment of applying new behavior to Checkstyle code](https://github.com/checkstyle/checkstyle/pull/648#issuecomment-75140522), [issue on github pull request with long code-review](https://github.com/checkstyle/checkstyle/issues/--); [mail-list that show how much code review stages we do before accepting new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle); 
-[bugs on SourceForge](https://sourceforge.net/p/checkstyle/bugs/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc); [feature request on SourceForge](https://sourceforge.net/p/checkstyle/feature-requests/search/?q=!status%3Awont-fix+%26%26+!status%3Aclosed+%26%26+labels%3AJavaDoc); [issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
+**Prove of necessity**: [example of proposed changes to Rule that were rejected on moment of applying new behavior to Checkstyle code](https://github.com/checkstyle/checkstyle/pull/648#issuecomment-75140522), [issue on github pull request with long code-review](https://github.com/checkstyle/checkstyle/issues/--); [mail-list that show how much code review stages we do before accepting new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 
 ====================================
 
