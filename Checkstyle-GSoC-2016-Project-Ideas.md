@@ -94,7 +94,7 @@ New features of ANTLR4 that we need:
 ====================================
 
 
-### Project Name: Regression Testing Tool and HTML Report Generator
+### Project Name: Regression Testing Tool and HTML Report Generator for Pull Request
 
 NEED TO BE UPDATED!!!!!
 
@@ -108,15 +108,10 @@ NEED TO BE UPDATED!!!!!
 
 Regression testing tool:
 
-Checkstyle needs a tool that will do regression testing base on proposed patch (PullRequest). Tool needs to ensure that after fixing an issue new problems are not introduced. That will help us to assure quality of Rules that belong to Google and old Sun convention. Tool should simply generate reports on specified open-source projects and compare them with previously generated report.
+Checkstyle needs a tool that will do regression testing base on proposed patch (PullRequest). Tool needs to ensure that after fixing an issue new problems are not introduced. It is required to parse git changes and figure out changes modules. Base on list of changed modules generate testing configurations(checkstyle configuration files) and run them with binaries before code change and with proposed change. Diff report(differences of violations) need to be generated and ready to be shared in web.
 
-Detailed HTML report generator:
-
-Because of simplicity of writing validation Rules, Checkstyle becomes more and more popular. More and more generic and organization specific Rules are appearing. There already are several projects (see links below) that represent extensions to Checkstyle. So a lot of Rules are waiting to be integrated to main project and being used in main distribution package by the whole Java community.
-
-Introduction of new Rule is not an easy process since it requires not only Unit Tests but also extensive testing on several open-source projects.
-
-We need tool that will help us to generate an easy to review validation report to test new Rules on several big projects and ensure that the most of cases are covered and there are no crashes. Report should be easily hosted on web to allow involved engineers review it at any place and at any time, [example of possible view](http://checkstyle.sourceforge.net/reports/google-style/guava/).
+Each module could have set of manually prepared configuration chunks that should be used if that module was changed.
+But full automation of highly desirable.
 
 **Prove of necessity**: [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22); [mail-list thread that describes reason of temporal moratorium on new Rules in Checkstyle](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ); 
 [official sandbox prject with about 40 additional Rules](https://github.com/sevntu-checkstyle/sevntu.checkstyle) ; [validation ideas that would be good to borrow from Groovy experience](https://github.com/checkstyle/checkstyle/wiki/CodeNark-vs-Checkstyle-checks); just another custom Rules for Checkstyle: [1](https://github.com/sschaef/checkstyle-teaching), [2](https://github.com/Adobe-Consulting-Services/checkstyle-osgi-checks), [3](https://github.com/sschaef/checkstyle-teaching), [3](https://github.com/jboss-soa-qa/checkstyle-extension), [4](https://github.com/shyiko/checkstyle-nonstandard), [5](https://github.com/uw-loci/loci-checkstyle), [6](https://github.com/hornetq/hornetq-checkstyle-checks), ... ; [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/), [wiki page with ideas](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-diff-report-genertion-service), [link to issues that are created base on discussions in the team](https://github.com/checkstyle/contribution/issues).
@@ -132,12 +127,12 @@ We need tool that will help us to generate an easy to review validation report t
 **Project goal**: to assure quality and prove the idea that following to style-guides and most best-practices is possible and beneficial.
 
 **Description**:
-The main principle to assure quality is to use your own tool and we already do this. But our project is not the only tool that enforce quality over source code. We need to reuse well known static analysis tool to check our code in automatic way for each PullRequest.
+The main principle to assure quality is to use your own tool. We already do this for main part of our source code. But our project is not the only tool that enforce quality over source code. We need to reuse well known static analysis tool to check our code in automatic way for each PullRequest.
 
-Additional reason is to minimize time of code reviewer to let all minor issues to be reported automatically to let human discuss design and performance improvements. 
+This will help us to minimize time of code reviewer. All minor issues need to be caught and reported automatically to author of changes and let author and code-reviewer discuss design and performance improvements. That will speed-up process of patch acceptance as first part of code review will be done automatically by such tools.
 
-In scope of this project we need to use as much as possible and reasonable rules and resolve all validation problems that such tools found in both main code and test code - [Findbug](http://checkstyle.sourceforge.net/findbugs.html), [PMD](http://checkstyle.sourceforge.net/pmd.html), [Sonar](http://nemo.sonarqube.org/dashboard/index/com.puppycrawl.tools:checkstyle), [Eclipse](http://stackoverflow.com/questions/14198977/using-eclipse-compiler-in-jenkins-to-get-compiler-warnings-errors), [IntelliJ IDEA Inspection](https://www.jetbrains.com/idea/help/code-inspection.html).
-Adjust Checkstyle build and PullRequest validation build to fail on any violation found. That will speed-up process of patch acceptance as first part of code review will be done automatically by these tools.
+In scope of this project we need to use all(as much as reasonable) rules and resolve all validation problems that such tools found in both main code and test code of Checkstyle code. Tools: [Findbug](http://checkstyle.sourceforge.net/findbugs.html), [PMD](http://checkstyle.sourceforge.net/pmd.html), [Sonar](http://nemo.sonarqube.org/dashboard/index/com.puppycrawl.tools:checkstyle), [Eclipse](http://stackoverflow.com/questions/14198977/using-eclipse-compiler-in-jenkins-to-get-compiler-warnings-errors), [IntelliJ IDEA Inspection](https://www.jetbrains.com/idea/help/code-inspection.html).
+Checkstyle build(PullRequest validation) need to be updated to fail if any violation found.
 
 
 **Prove of necessity**: [example of proposed changes to Rule that were rejected on moment of applying new behavior to Checkstyle code](https://github.com/checkstyle/checkstyle/pull/648#issuecomment-75140522), [issue on github pull request with long code-review](https://github.com/checkstyle/checkstyle/issues/--); [mail-list that show how much code review stages we do before accepting new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
@@ -154,11 +149,11 @@ Adjust Checkstyle build and PullRequest validation build to fail on any violatio
 
 **Description**:
 
-Project will mainly be focused on automation of Documentation Comments (javadoc) guidelines by Checkstyle Checks. Reliable comments parsing  was a major improvement in Checkstyle during GSoC 2014 , archived results need to be reused further.
+Project will mainly be focused on automation of Documentation Comments (javadoc) guidelines by Checkstyle Checks. Reliable comments parsing  was a major improvement in Checkstyle during GSoC 2014 , archived results need to be reused to reliably implement automation of Javadoc best practices.
 
-Separate configuration file for best practices make sense as not all projects care about Javadoc validation, but right now javadoc parsing take significant amount of time.
+Separate configuration file with newly created Checks need to be created. Best practices in documentation make sense not for all projects. Javadoc validation and quality is matter only in library projects that need to expose online documentation in web publicly.
 
-Performance optimization of javadoc parsing is required to be done to make javadoc validation as desirable for each change validation as java code validation.
+Second part of optimization is to do performance optimization of javadoc parsing to make javadoc validation as desirable for each change validation as java code validation. Right now activation of any Javadoc Check increase validation time in 10 times.
 
 The result of this project will be an updated configuration with the maximum possible coverage of Comment style guide, report should looks like [Google's Style](http://checkstyle.sourceforge.net/google_style.html).
 
