@@ -96,8 +96,6 @@ New features of ANTLR4 that we need:
 
 ### Project Name: Regression Testing Tool and HTML Report Generator for Pull Request
 
-NEED TO BE UPDATED!!!!!
-
 **Skills required**: basic Java or Shell or Groovy or Scala, basic understanding of testing principles.
 
 **Project type**: creation of testing tools.
@@ -105,8 +103,6 @@ NEED TO BE UPDATED!!!!!
 **Project goal**: to enforce quality and ease new Rule acceptance to project.
 
 **Description**:
-
-Regression testing tool:
 
 Checkstyle needs a tool that will do regression testing base on proposed patch (PullRequest). Tool needs to ensure that after fixing an issue new problems are not introduced. It is required to parse git changes and figure out changes modules. Base on list of changed modules generate testing configurations(checkstyle configuration files) and run them with binaries before code change and with proposed change. Diff report(differences of violations) need to be generated and ready to be shared in web.
 
@@ -127,11 +123,11 @@ But full automation of highly desirable.
 **Project goal**: to assure quality and prove the idea that following to style-guides and most best-practices is possible and beneficial.
 
 **Description**:
-The main principle to assure quality is to use your own tool. We already do this for main part of our source code. But our project is not the only tool that enforce quality over source code. We need to reuse well known static analysis tool to check our code in automatic way for each PullRequest.
+The main principle to assure quality is to use your own tool. We already do this for main part of our source code. But our project is not the only tools that enforce quality over source code. We need to reuse well known static analysis tool to check our code in automatic way for each PullRequest.
 
-This will help us to minimize time of code reviewer. All minor issues need to be caught and reported automatically to author of changes and let author and code-reviewer discuss design and performance improvements. That will speed-up process of patch acceptance as first part of code review will be done automatically by such tools.
+All minor issues need to be caught and reported automatically to author of changes. This will help us to minimize time of code reviewer and let author and code-reviewer discuss design and performance improvements. That will speed-up process of patch acceptance as first part of code review will be done automatically by such tools.
 
-In scope of this project we need to use all(as much as reasonable) rules and resolve all validation problems that such tools found in both main code and test code of Checkstyle code. Tools: [Findbug](http://checkstyle.sourceforge.net/findbugs.html), [PMD](http://checkstyle.sourceforge.net/pmd.html), [Sonar](http://nemo.sonarqube.org/dashboard/index/com.puppycrawl.tools:checkstyle), [Eclipse](http://stackoverflow.com/questions/14198977/using-eclipse-compiler-in-jenkins-to-get-compiler-warnings-errors), [IntelliJ IDEA Inspection](https://www.jetbrains.com/idea/help/code-inspection.html).
+In scope of this project we need to use all(as much as reasonable) rules and resolve all validation problems that such tools found in both main and test of Checkstyle code. Tools: [Findbug](http://checkstyle.sourceforge.net/findbugs.html), [PMD](http://checkstyle.sourceforge.net/pmd.html), [Sonar](http://nemo.sonarqube.org/dashboard/index/com.puppycrawl.tools:checkstyle), [Eclipse](http://stackoverflow.com/questions/14198977/using-eclipse-compiler-in-jenkins-to-get-compiler-warnings-errors), [IntelliJ IDEA Inspection](https://www.jetbrains.com/idea/help/code-inspection.html).
 Checkstyle build(PullRequest validation) need to be updated to fail if any violation found.
 
 
@@ -149,11 +145,11 @@ Checkstyle build(PullRequest validation) need to be updated to fail if any viola
 
 **Description**:
 
-Project will mainly be focused on automation of Documentation Comments (javadoc) guidelines by Checkstyle Checks. Reliable comments parsing  was a major improvement in Checkstyle during GSoC 2014 , archived results need to be reused to reliably implement automation of Javadoc best practices.
+Project will mainly be focused on automation of [Documentation Comments (javadoc) guidelines][http://www.oracle.com/technetwork/articles/java/index-137868.html] by Checkstyle Checks. Reliable comments parsing  was a major improvement in Checkstyle during GSoC 2014 , archived results need to be reused to reliably implement automation of Javadoc best practices.
 
-Separate configuration file with newly created Checks need to be created. Best practices in documentation make sense not for all projects. Javadoc validation and quality is matter only in library projects that need to expose online documentation in web publicly.
+Separate configuration file with newly created Checks need to be created. Best practices in documentation make sense not for all projects. Javadoc validation matters only in library projects that need to expose online documentation in web publicly.
 
-Second part of optimization is to do performance optimization of javadoc parsing to make javadoc validation as desirable for each change validation as java code validation. Right now activation of any Javadoc Check increase validation time in 10 times.
+Second part of project is to do performance optimization of javadoc parsing to make javadoc validation as desirable for each change validation as java code validation. Right now activation of any Javadoc Check increase overall validation time in 5 times.
 
 The result of this project will be an updated configuration with the maximum possible coverage of Comment style guide, report should looks like [Google's Style](http://checkstyle.sourceforge.net/google_style.html).
 
