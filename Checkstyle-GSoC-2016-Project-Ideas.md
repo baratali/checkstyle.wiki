@@ -159,26 +159,26 @@ The result of this project will be an updated configuration with the maximum pos
 
 ### Project Name: Optimization of distance between methods in single Java class
 
-This tasks is ambitious attempt to improve code read-ability by minimizing user jump/scrolls in source file to look at details of method implementation whe user look at it first usage.
+This tasks is ambitious attempt to improve code read-ability by minimizing user jump/scrolls in source file to look at details of method implementation when user look at it first usage.
 
-It is required to draw graph/matrix of method calls in single file.
+It is required to draw graph/matrix of method calls in single java file.
 
-It will be required to analyse a lot of code and find a model to minimize distance between methods first usage and declaration in the same file and respect users preferences to keep grouped overloaded and overridden methods. Some other preferences may appear during investigation of opensource projects.
+It is required to analyse a lot of code and find a model to minimize distance between methods first usage and declaration in the same file and respect users preferences to keep grouped overloaded and overridden methods. Some other preferences may appear during investigation of opensource projects.
 
-As first step distance need to be analysed manually to see layout patterns that people do right now and draw pictures of distance graph ([DOT](https://en.wikipedia.org/wiki/DOT_%28graph_description_language%29) file format could be used and as it supported by number of tools to render as pretty-view)
+As first step distance need to be analysed manually to see layout patterns that people do right now and how to change code layout to improve readability . It will be useful to draw pictures of distance graph ([DOT](https://en.wikipedia.org/wiki/DOT_%28graph_description_language%29) file format could be used and as it supported by number of tools to render as pretty-view)
 
-As second step it is required to make a graph/matrix of distances and optimize it by some algorithm.
+As second step it is required to make a matrix of distances between methods and optimize it by some empiric algorithm that need to defined in first step.
 
 Result of projects is:
 - article with all details of analysis and algorithm details
-- Special Checkstyle Check with optimization algorith to enforce order in whole Checkstyle code
+- Special Checkstyle Check with optimization algorithm to enforce order in whole Checkstyle code and share the algorithm with whole java community.
 
 ### Project Name: Reconcile Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config.
 
-make it possible to use the same Checkstyle config to work in any IDE wihtout conflicts with IDEs internal formatters.
+Make it possible to use the same Checkstyle config to work in any IDE wihtout conflicts with IDEs internal formatters.
 That will help team members be independent on IDE choice but in the same time keep the same code style in team.
 
-Main focus is analysis of formatting abilities of that IDEs (indentation , imports order, declaration order, separator/operator wrap, .....) . Update existing Chekcstyle Rules to be able to work in the same way.
+Main focus is analysis of formatting abilities of that IDEs (indentation , imports order, declaration order, separator/operator wrap, .....) . Update existing Checkstyle Rules to be able to work in the similar way.
 
 create config for that IDEs for Checkstyle project to let Checkstyle team use it and auto-format code to conform with checkstyle_check.xml file that is used by Continuous Integration.
 create Chekcstyle config that follows default Eclispe formatting + inspections rules
