@@ -169,7 +169,7 @@ The result of this project will be an updated configuration with the maximum pos
 
 ### Project Name: Optimization of distance between methods in single Java class
 
-**Skills required**: basic Java.
+**Skills required**: basic Java , good analytical abilities, good mathematics background.
 
 **Project type**: new feature implementation.
 
