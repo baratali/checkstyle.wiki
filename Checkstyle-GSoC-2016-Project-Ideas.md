@@ -211,12 +211,13 @@ That will help team members be independent on IDE choice but in the same time ke
 
 Main focus is analysis of formatting abilities of that IDEs (indentation , imports order, declaration order, separator/operator wrap, .....) . Update existing Checkstyle Rules to be able to work in the similar way.
 
-create config for that IDEs for Checkstyle project to let Checkstyle team use it and auto-format code to conform with checkstyle_check.xml file that is used by Continuous Integration.
-create Chekcstyle config that follows default Eclispe formatting + inspections rules
-create Chekcstyle config that follows default IntelijIdea formatting + inspections rules
-create Chekcstyle config that follows default NetBeans formatting + inspections rules
+Result of project:
+- create config for that IDEs for Checkstyle project to let Checkstyle team use it and auto-format code to conform with checkstyle_check.xml file that is used by Continuous Integration.
+- create Chekcstyle config that follows default Eclispe formatting + inspections rules
+- create Chekcstyle config that follows default IntelijIdea formatting + inspections rules
+- create Chekcstyle config that follows default NetBeans formatting + inspections rules
 
-Prove of necessity: TODO links from mail-list
+Prove of necessity: [mail-list post #1](https://groups.google.com/forum/#!searchin/sevntu-checkstyle/formatter/sevntu-checkstyle/tl7ZKsk-Lss/UK0IAvb-j7oJ), [mail-list post #2](http://checkstyle.2069334.n4.nabble.com/CheckStyle-to-Eclipse-formatter-td2070054.html), [mail-list post #3](https://groups.google.com/forum/#!searchin/checkstyle/Idea/checkstyle/7zJ4drblSd8/fu1kyJHMGpAJ) , [discussion #1](https://github.com/google/styleguide/issues/27#issuecomment-104002872) 
 
 
 ***
