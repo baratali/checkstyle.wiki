@@ -200,8 +200,6 @@ Result of projects is:
 
 ### Project Name: Reconcile formatters of Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config.
 
-Make it possible to use the same Checkstyle config to work in any IDE wihtout conflicts with IDEs internal formatters.
-
 **Skills required**: basic Java.
 
 **Project type**: new feature implementation, analysis of existing IDE features.
@@ -210,7 +208,10 @@ Make it possible to use the same Checkstyle config to work in any IDE wihtout co
 
 **Description**:
 
-That will help team members be independent on IDE choice but in the same time keep the same code style in team.
+Usage of different IDEs in the same team already a serious problem as different IDEs format code base on their own rules and configurations. Unwanted formatting changes happens to code that complicate code-review process. Problem become more acute if project desire to use static analysis tool like Checkstyle that has wide range of Checks on how code should look like (formatting).
+ 
+Make it possible to use the same Checkstyle config to work in any IDE wihtout conflicts with IDEs internal formatters.
+That will help team members be independent on IDE choice but in the same time keep the same code style in the team.
 
 Main focus is analysis of formatting abilities of that IDEs (indentation , imports order, declaration order, separator/operator wrap, .....) . Update existing Checkstyle Rules to be able to work in the similar way.
 
@@ -260,9 +261,12 @@ During project it is required to review both documents in detail and show public
 
 **Description**:
 
-Spelling correctly words is in demand as .....
-
-**Prove of necessity**: 
+Spelling correctly words is in demand as a typo in name of method that is part of API could be serious problem.
+Mistakes in names also make reading a code frustrating and misleading , especially when typo in one letter change a meaning of method.
+Two major IDEs have such ability, but community need support of this in a tool that could be used in any Continuous Integration system by command line interface with wide range of options to customize to own needs.
+[IntelliJ IDEA Spellchecking](https://www.jetbrains.com/idea/help/spellchecking.html)
+[Eclipse Spelling] (http://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Freference%2Fref-36.htm)
+There are number of open-source projects that do spelling. It is ok to reuse them if licence is compatible. Examples: https://code.google.com/archive/p/bspell/ , http://www.softcorporation.com/products/spellcheck/, ...
 
 
 ***
@@ -278,6 +282,6 @@ Spelling correctly words is in demand as .....
 
 **Description**:
 
-Right now that process is manual and boring and time consuming.
+Right now that process is manual, boring and time consuming. This lead to mistakes in documentation so users are seriously affected by missed details of Checkstyle's Checks implementation.
 
-**Prove of necessity**: 
+**Prove of necessity**: [discussion #1](https://groups.google.com/forum/#!searchin/sevntu-checkstyle/xdoc/sevntu-checkstyle/2Ga4TRCZE8k/JM4Q29mTVAsJ), in all commits author need to update javadoc and then do the same update in xdoc manually. 
