@@ -39,7 +39,9 @@ Tasks to be done during project:
 
 **Prove of necessity**: [issue138](https://github.com/checkstyle/checkstyle/issues/138); [issue600](https://sourceforge.net/p/checkstyle/feature-requests/600/); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 
-====================================
+
+***
+
 
 ### Project Name: Flexible Suppression model 
 
@@ -67,7 +69,8 @@ In scope of the project it is required to create Suppression file generator to e
 **Prove of necessity**: [discussion with Google Guava team](https://github.com/google/guava/issues/1891); [discussion with openjdk team](http://mail.openjdk.java.net/pipermail/discuss/2015-January/003626.html); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 
 
-====================================
+***
+
 
 ### Project Name: Upgrade Java Grammar from ANTLR2 to ANTLR4
 
@@ -91,7 +94,8 @@ New features of ANTLR4 that we need:
 
 **Prove of necessity**:  [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/) , [Example of annoying warnings during the build](https://travis-ci.org/checkstyle/checkstyle/jobs/106983812#L152)
 
-====================================
+
+***
 
 
 ### Project Name: Regression Testing Tool and HTML Report Generator for Pull Request
@@ -112,7 +116,9 @@ But full automation of highly desirable.
 **Prove of necessity**: [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22); [mail-list thread that describes reason of temporal moratorium on new Rules in Checkstyle](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ); 
 [official sandbox prject with about 40 additional Rules](https://github.com/sevntu-checkstyle/sevntu.checkstyle) ; [validation ideas that would be good to borrow from Groovy experience](https://github.com/checkstyle/checkstyle/wiki/CodeNark-vs-Checkstyle-checks); just another custom Rules for Checkstyle: [1](https://github.com/sschaef/checkstyle-teaching), [2](https://github.com/Adobe-Consulting-Services/checkstyle-osgi-checks), [3](https://github.com/sschaef/checkstyle-teaching), [3](https://github.com/jboss-soa-qa/checkstyle-extension), [4](https://github.com/shyiko/checkstyle-nonstandard), [5](https://github.com/uw-loci/loci-checkstyle), [6](https://github.com/hornetq/hornetq-checkstyle-checks), ... ; [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/), [wiki page with ideas](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-diff-report-genertion-service), [link to issues that are created base on discussions in the team](https://github.com/checkstyle/contribution/issues).
 
-====================================
+
+***
+
 
 ### Project Name: Practice What You Preach
 
@@ -132,7 +138,9 @@ In scope of this project we need to use all(as much as reasonable) rules and res
 
 **Prove of necessity**: [example of proposed changes to Rule that were rejected on moment of applying new behavior to Checkstyle code](https://github.com/checkstyle/checkstyle/pull/648#issuecomment-75140522), [issue on github pull request with long code-review](https://github.com/checkstyle/checkstyle/issues/--); [mail-list that show how much code review stages we do before accepting new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 
-====================================
+
+***
+
 
 ### Project Name: Coverage of Documentation Comments Style Guide and performance optimization of Javadoc parser
 
@@ -186,6 +194,7 @@ Result of projects is:
 
 ***
 
+
 ### Project Name: Reconcile formatters of Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config.
 
 Make it possible to use the same Checkstyle config to work in any IDE wihtout conflicts with IDEs internal formatters.
@@ -209,6 +218,10 @@ create Chekcstyle config that follows default NetBeans formatting + inspections 
 
 Prove of necessity: TODO links from mail-list
 
+
+***
+
+
 ### Project Name: Sun and Open JDK Code convention coverage
 
 [Sun Code Convention](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) were one of the first guidelines on how to write a Java code. Sun Code Convention is marked as outdated (because of date of last update made in it) but best practices described there do not have an expiration date. [OpenJDK Java Style Guidelines] (http://cr.openjdk.java.net/~alundblad/styleguide/) is close to final version and most likely will be successor of Sun convention but number of projects in Apache still following Sun rules so both configurations are in need by community.
@@ -219,9 +232,16 @@ Sun Code Convention is already partly covered by Checkstyle. A lot of validation
 **Prove of necessity**: [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 
 
+
+***
+
+
 ### Project Name: Validation of Identifiers by English grammar 
 
 TODO..........
+
+
+***
 
 
 ### Project Name: Generation of web site content for validation rules from Javadoc
