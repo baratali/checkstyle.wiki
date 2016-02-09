@@ -191,6 +191,8 @@ Result of projects is:
 - article with all details of analysis and algorithm details;
 - new Checkstyle's Check with optimization algorithm to share the algorithm with whole java community.
 
+**Prove of necessity**: we have number of PRs and contributors put new methods at any possible place in a class. [Example #1](https://github.com/checkstyle/checkstyle/pull/2845#issuecomment-176775813), [Example #2](https://github.com/checkstyle/checkstyle/pull/1518#issuecomment-137070056), [Example #3](https://github.com/checkstyle/checkstyle/pull/1228#issuecomment-113699926), ....
+
 
 ***
 
@@ -217,7 +219,7 @@ Result of project:
 - create Chekcstyle config that follows default IntelijIdea formatting + inspections rules
 - create Chekcstyle config that follows default NetBeans formatting + inspections rules
 
-Prove of necessity: [mail-list post #1](https://groups.google.com/forum/#!searchin/sevntu-checkstyle/formatter/sevntu-checkstyle/tl7ZKsk-Lss/UK0IAvb-j7oJ), [mail-list post #2](http://checkstyle.2069334.n4.nabble.com/CheckStyle-to-Eclipse-formatter-td2070054.html), [mail-list post #3](https://groups.google.com/forum/#!searchin/checkstyle/Idea/checkstyle/7zJ4drblSd8/fu1kyJHMGpAJ) , [discussion #1](https://github.com/google/styleguide/issues/27#issuecomment-104002872) 
+**Prove of necessity**: [mail-list post #1](https://groups.google.com/forum/#!searchin/sevntu-checkstyle/formatter/sevntu-checkstyle/tl7ZKsk-Lss/UK0IAvb-j7oJ), [mail-list post #2](http://checkstyle.2069334.n4.nabble.com/CheckStyle-to-Eclipse-formatter-td2070054.html), [mail-list post #3](https://groups.google.com/forum/#!searchin/checkstyle/Idea/checkstyle/7zJ4drblSd8/fu1kyJHMGpAJ) , [discussion #1](https://github.com/google/styleguide/issues/27#issuecomment-104002872) 
 
 
 ***
@@ -225,9 +227,19 @@ Prove of necessity: [mail-list post #1](https://groups.google.com/forum/#!search
 
 ### Project Name: Sun and Open JDK Code convention coverage
 
+**Skills required**: basic Java.
+
+**Project type**: new feature implementation.
+
+**Project goal**: to make well-known quality practices publicly available.
+
+**Description**:
+
 [Sun Code Convention](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) were one of the first guidelines on how to write a Java code. Sun Code Convention is marked as outdated (because of date of last update made in it) but best practices described there do not have an expiration date. [OpenJDK Java Style Guidelines] (http://cr.openjdk.java.net/~alundblad/styleguide/) is close to final version and most likely will be successor of Sun convention but number of projects in Apache still following Sun rules so both configurations are in need by community.
 
-Sun Code Convention is already partly covered by Checkstyle. A lot of validation Rules were added and changed in Checkstyle from the time when Sun's configuration was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)). During project it is required to review both documents in more details and show publicly that we have covered all possible guidelines in the same way as we did it in [Google Style Guide](http://checkstyle.sourceforge.net/reports/google-style/guava/).
+Sun Code Convention is already partly covered by Checkstyle. A lot of validation Rules were added and changed in Checkstyle from the time when Sun's configuration was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)). 
+
+During project it is required to review both documents in detail and show publicly that Checkstyle covered all guideline rules. Page [Sun's Java Style Checkstyle Coverage](http://checkstyle.sourceforge.net/sun_style.html) need to be updated. New page "OpenJDK's Java Style Checkstyle Coverage" need to be created. Both pages need to be formatted in the same way as we did it in [Google Style Guide](http://checkstyle.sourceforge.net/reports/google-style/guava/).
 
 
 **Prove of necessity**: [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
@@ -237,14 +249,34 @@ Sun Code Convention is already partly covered by Checkstyle. A lot of validation
 ***
 
 
-### Project Name: Validation of Identifiers by English grammar 
+### Project Name: Spellchecking of Identifiers by English dictionary 
 
-TODO..........
+**Skills required**: basic Java.
+
+**Project type**: new feature implementation.
+
+**Project goal**: implement spell checking for java code for all identifiers .
+
+**Description**:
+
+Spelling correctly words is in demand as .....
+
+**Prove of necessity**: 
 
 
 ***
 
 
-### Project Name: Generation of web site content for validation rules from Javadoc
+### Project Name: Generation of web site content for all Checkstyle Modules from Javadoc
 
-TODO..........
+**Skills required**: basic Java.
+
+**Project type**: new feature implementation.
+
+**Project goal**: simplification of development process in Checkstyle .
+
+**Description**:
+
+Right now that process is manual and boring and time consuming.
+
+**Prove of necessity**: 
