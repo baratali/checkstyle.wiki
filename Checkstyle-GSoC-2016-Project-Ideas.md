@@ -157,9 +157,9 @@ Project will mainly be focused on automation of [Documentation Comments (javadoc
 
 Separate configuration file with newly created Checks need to be created. Best practices in documentation make sense not for all projects. Javadoc validation matters only in library projects that need to expose online documentation in web publicly.
 
-Second part of project is to do performance optimization of javadoc parsing to make javadoc validation as desirable for each change validation as java code validation. Right now activation of any Javadoc Check increase overall validation time in [150 times on guava project](http://roman-ivanov.blogspot.com/2016/02/performance-problem-while-using-checks.html).
-
 The result of this project will be an updated configuration with the maximum possible coverage of Comment style guide, report should looks like [Google's Style](http://checkstyle.sourceforge.net/google_style.html).
+
+Second part of project is to do performance optimization of javadoc parsing to make javadoc validation as desirable as java code validation for each change. Right now activation of any Javadoc Check increase overall validation time significantly. For example in on guava project performance degradation is [in 150 times](http://roman-ivanov.blogspot.com/2016/02/performance-problem-while-using-checks.html).
 
 
 **Prove of necessity**: [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
