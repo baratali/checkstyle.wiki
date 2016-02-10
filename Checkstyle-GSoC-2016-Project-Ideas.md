@@ -281,6 +281,13 @@ There are number of open-source projects that do spelling. It is ok to reuse the
 
 **Description**:
 
-Right now that process is manual, boring and time consuming. This lead to mistakes in documentation so users are seriously affected by missed details of Checkstyle's Checks implementation.
+There are places in Checkstyle code base where developer need to put documentation, in javadoc and in xdoc maven files. Example for ConstantNameCheck - [javadoc in source](https://github.com/checkstyle/checkstyle/blob/master/src/main/java/com/puppycrawl/tools/checkstyle/checks/naming/ConstantNameCheck.java#L27), [generated javadoc html](http://checkstyle.sourceforge.net/apidocs/com/puppycrawl/tools/checkstyle/checks/naming/ConstantNameCheck.html), [xdoc source](https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/config_naming.xml#L426), [generated html page](http://checkstyle.sourceforge.net/config_naming.html#ConstantName).
+Synchronisation of these two files is responsibility of author of the module or author of change.
+
+Right now that process is manual, boring and time consuming and error prone. This lead to mistakes in documentation so users are seriously affected by missed details of Checkstyle's Checks implementation. This problem become even more acute when during patch acceptance(code-review) and testing process functionality is changed few times.
+
+It is required to create:
+- tool that do generation of xdoc files from javadoc comments of modules.
+- tool need to become part of Chekstyle build system to generate site content during "site" phase of build.
 
 **Prove of necessity**: [discussion #1](https://groups.google.com/forum/#!searchin/sevntu-checkstyle/xdoc/sevntu-checkstyle/2Ga4TRCZE8k/JM4Q29mTVAsJ), in all commits author need to update javadoc and then do the same update in xdoc manually. 
