@@ -162,7 +162,7 @@ The result of this project will be an updated configuration with the maximum pos
 Second part of project is to do performance optimization of javadoc parsing to make javadoc validation as desirable as java code validation for each change. Right now activation of any Javadoc Check increase overall validation time significantly. For example in on guava project performance degradation is [in 150 times](http://roman-ivanov.blogspot.com/2016/02/performance-problem-while-using-checks.html).
 
 
-**Prove of necessity**: [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
+**Prove of necessity**: [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [performance issue](https://github.com/checkstyle/checkstyle/issues/1064);  [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
 
 
 ***
@@ -174,13 +174,11 @@ Second part of project is to do performance optimization of javadoc parsing to m
 
 **Project type**: new feature implementation.
 
-**Project goal**: to make well-known quality practices publicly available.
+**Project goal**: to make quality practices be automated and publicly available.
 
 **Description**:
 
-This tasks is ambitious attempt to improve code read-ability by minimizing user jump/scrolls in source file to look at details of method implementation when user look at it first usage.
-
-It is required to draw graph/matrix of method calls in single java file.
+This tasks is ambitious attempt to improve code read-ability by minimizing user jump/scrolls in source file to look at details of method implementation when user look at method first usage.
 
 It is required to analyse a lot of code and find a model to minimize distance between methods first usage and method declaration in the same file and respect users preferences to keep grouped overloaded and overridden methods together. Some other preferences may appear during investigation of open-source projects.
 
@@ -210,16 +208,16 @@ Result of projects is:
 
 Usage of different IDEs in the same team already a serious problem as different IDEs format code base on their own rules and configurations. Unwanted formatting changes happens to code that complicate code-review process. Problem become more acute if project desire to use static analysis tool like Checkstyle that has wide range of Checks on how code should look like (formatting).
  
-Make it possible to use the same Checkstyle config to work in any IDE wihtout conflicts with IDEs internal formatters.
+It is required to make it possible to use the same Checkstyle config to work in any IDE without conflicts with IDEs internal formatters.
 That will help team members be independent on IDE choice but in the same time keep the same code style in the team.
 
-Main focus is analysis of formatting abilities of that IDEs (indentation , imports order, declaration order, separator/operator wrap, .....) . Update existing Checkstyle Rules to be able to work in the similar way.
+Main focus of this project is analysis of formatting abilities of that IDEs (indentation , imports order, declaration order, separator/operator wrap, .....) . Update existing Checkstyle Rules to be able to work in the similar way.
 
 Result of project:
-- create config for that IDEs for Checkstyle project to let Checkstyle team use it and auto-format code to conform with checkstyle_check.xml file that is used by Continuous Integration.
-- create Chekcstyle config that follows default Eclispe formatting + inspections rules
-- create Chekcstyle config that follows default IntelijIdea formatting + inspections rules
-- create Chekcstyle config that follows default NetBeans formatting + inspections rules
+- create configuration for IDEs for Checkstyle project to let Checkstyle team use it and auto-format code to conform with checkstyle_check.xml file that is used by Continuous Integration.
+- create Checkstyle config that follows default Eclispe formatting + inspections rules
+- create Checkstyle config that follows default IntelijIdea formatting + inspections rules
+- create Checkstyle config that follows default NetBeans formatting + inspections rules
 
 **Prove of necessity**: [mail-list post #1](https://groups.google.com/forum/#!searchin/sevntu-checkstyle/formatter/sevntu-checkstyle/tl7ZKsk-Lss/UK0IAvb-j7oJ), [mail-list post #2](http://checkstyle.2069334.n4.nabble.com/CheckStyle-to-Eclipse-formatter-td2070054.html), [mail-list post #3](https://groups.google.com/forum/#!searchin/checkstyle/Idea/checkstyle/7zJ4drblSd8/fu1kyJHMGpAJ) , [discussion #1](https://github.com/google/styleguide/issues/27#issuecomment-104002872) 
 
@@ -241,7 +239,7 @@ Result of project:
 
 Sun Code Convention is already partly covered by Checkstyle. A lot of validation Rules were added and changed in Checkstyle from the time when Sun's configuration was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)). 
 
-During project it is required to review both documents in detail and show publicly that Checkstyle covered all guideline rules. Page [Sun's Java Style Checkstyle Coverage](http://checkstyle.sourceforge.net/sun_style.html) need to be updated. New page "OpenJDK's Java Style Checkstyle Coverage" need to be created. Both pages need to be formatted in the same way as we did it in [Google Style Guide](http://checkstyle.sourceforge.net/reports/google-style/guava/).
+During project it is required to review both documents in detail and prove publicly that Checkstyle covered all guideline rules. Missed functionality need to be created, blocking bugs need to be fixed. Page [Sun's Java Style Checkstyle Coverage](http://checkstyle.sourceforge.net/sun_style.html) need to be updated. New page "OpenJDK's Java Style Checkstyle Coverage" need to be created. Both pages need to be formatted in the same way as we did it in [Google Style Guide](http://checkstyle.sourceforge.net/reports/google-style/guava/).
 
 
 **Prove of necessity**: [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
@@ -253,7 +251,7 @@ During project it is required to review both documents in detail and show public
 
 ### Project Name: Spellchecking of Identifiers by English dictionary 
 
-**Skills required**: basic Java.
+**Skills required**: intermediate Java.
 
 **Project type**: new feature implementation.
 
@@ -262,10 +260,11 @@ During project it is required to review both documents in detail and show public
 **Description**:
 
 Spelling correctly words is in demand as a typo in name of method that is part of API could be serious problem.
-Mistakes in names also make reading a code frustrating and misleading , especially when typo in one letter change a meaning of method.
-Two major IDEs have such ability, but community need support of this in a tool that could be used in any Continuous Integration system by command line interface with wide range of options to customize to own needs.
-[IntelliJ IDEA Spellchecking](https://www.jetbrains.com/idea/help/spellchecking.html)
-[Eclipse Spelling] (http://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Freference%2Fref-36.htm)
+Mistakes in names also make reading a code frustrating and misleading , especially when typo in one letter force developer to read javadoc or even implementation of the method.
+Two major IDEs have such ability, but community need support of this in a tool that could be used in any Continuous Integration system by command line interface or as part of build tool (maven, ant, gradle, ....) with wide range of options to customize to own needs.
+Features of existing spell-checkers need to be analysed 
+[IntelliJ IDEA Spellchecking](https://www.jetbrains.com/idea/help/spellchecking.html) , 
+[Eclipse Spelling] (http://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Freference%2Fref-36.htm). 
 There are number of open-source projects that do spelling. It is ok to reuse them if licence is compatible. Examples: https://code.google.com/archive/p/bspell/ , http://www.softcorporation.com/products/spellcheck/, ...
 
 
@@ -278,7 +277,7 @@ There are number of open-source projects that do spelling. It is ok to reuse the
 
 **Project type**: new feature implementation.
 
-**Project goal**: simplification of development process in Checkstyle .
+**Project goal**: simplification of Checkstyle development process .
 
 **Description**:
 
