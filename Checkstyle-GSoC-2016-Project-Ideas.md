@@ -29,7 +29,7 @@
 
 The source code validation in big projects can take a long time which can force users to stop using Checkstyle during on-commit builds or stop using it in [IDEs](http://en.wikipedia.org/wiki/Integrated_development_environment) as it can slow down IDE significantly.
 Fixing validation issues right before the release or ones in a week is not a good idea as it can result in major refactoring and can take significantly more time than it could during writing a code.
-Validation in compliance with [Google Java Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html) on whole [Guava project](https://code.google.com/p/guava-libraries) (~1700 files) takes about 3 min, validation on [openjdk](http://openjdk.java.net/projects/jdk9/) (~16400 files) sources takes 2 hours 30 min. Improving performance of validation will make Checkstyle more desirable tool to be used by users in IDEs and in continuous integration systems (validation of each commit). 
+Validation in compliance with [Google Java Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html) on whole [Guava project](https://code.google.com/p/guava-libraries) (~1700 files) takes about 5 min, validation on [openjdk](http://openjdk.java.net/projects/jdk9/) (~16400 files) sources takes 2 hours 30 min. Improving performance of validation will make Checkstyle more desirable tool to be used by users in IDEs and in continuous integration systems (validation of each commit). 
 
 Tasks to be done during project:
 - analyze the whole set of Rules and find Rules that already comply with multi-thread requirements and mark them by special annotation and run them in multi-thread mode;
@@ -134,7 +134,7 @@ The main principle to assure quality is to use your own tool. We already do this
 
 All minor issues need to be caught and reported automatically to author of changes. This will help us to minimize time of code reviewer and let author and code-reviewer discuss design and performance improvements. That will speed-up process of patch acceptance as first part of code review will be done automatically by such tools.
 
-In scope of this project we need to use all(as much as reasonable) rules and resolve all validation problems that such tools found in both main and test of Checkstyle code. Checkstyle build(PullRequest validation) need to be updated to fail if any violation found.
+In scope of this project we need to use all(as much as reasonable) rules and resolve all validation problems that such tools found in both main and test parts of Checkstyle code. Checkstyle build(PullRequest validation) need to be updated to fail if any violation found.
 
 
 **Prove of necessity**: [example of proposed changes to Rule that were rejected on moment of applying new behavior to Checkstyle code](https://github.com/checkstyle/checkstyle/pull/648#issuecomment-75140522), [issue on github pull request with long code-review](https://github.com/checkstyle/checkstyle/issues/--); [mail-list that show how much code review stages we do before accepting new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
@@ -155,9 +155,9 @@ In scope of this project we need to use all(as much as reasonable) rules and res
 
 Project will mainly be focused on automation of [Documentation Comments (javadoc) guidelines](http://www.oracle.com/technetwork/articles/java/index-137868.html) by Checkstyle Checks. Reliable comments parsing  was a major improvement in Checkstyle during GSoC 2014 , archived results need to be reused to reliably implement automation of Javadoc best practices.
 
-Separate configuration file with newly created Checks need to be created. Best practices in documentation make sense not for all projects. Javadoc validation matters only in library projects that need to expose online documentation in web publicly.
+Separate configuration file with newly created Checks need to be created. Best practices in documentation make sense not for all projects. Javadoc validation matters only for library projects that need to expose online documentation in web publicly.
 
-The result of this project will be an updated configuration with the maximum possible coverage of Comment style guide, report should looks like [Google's Style](http://checkstyle.sourceforge.net/google_style.html).
+The result of this project will be an configuration file with the maximum possible coverage of Comment style guide. Report should looks like [Google's Java Style Checkstyle Coverage](http://checkstyle.sourceforge.net/google_style.html).
 
 Second part of project is to do performance optimization of javadoc parsing to make javadoc validation as desirable as java code validation for each change. Right now activation of any Javadoc Check increase overall validation time significantly. For example in on guava project performance degradation is [in 150 times](http://roman-ivanov.blogspot.com/2016/02/performance-problem-while-using-checks.html).
 
@@ -182,11 +182,11 @@ This tasks is ambitious attempt to improve code read-ability by minimizing user 
 
 It is required to analyse a lot of code and find a model to minimize distance between methods first usage and method declaration in the same file and respect users preferences to keep grouped overloaded and overridden methods together. Some other preferences may appear during investigation of open-source projects.
 
-As first step distance need to be analysed manually to see layout patterns that people do right now and how to change code layout to improve readability . It will be useful to draw pictures of distance graph ([DOT](https://en.wikipedia.org/wiki/DOT_%28graph_description_language%29) file format could be used and as it supported by number of tools to render as pretty-view)
+As first step distance need to be analysed manually to see layout patterns that people do right now and how to change code layout to improve readability . It will be useful to draw pictures of distance graph ([DOT](https://en.wikipedia.org/wiki/DOT_%28graph_description_language%29) file format could be used and as it supported by number of tools to render graph pretty-view picture)
 
 As second step it is required to make a matrix of distances between methods and optimize it by some empiric algorithm that need to defined in first step.
 
-Result of projects is:
+Results of project are:
 - article with all details of analysis and algorithm details;
 - new Checkstyle's Check with optimization algorithm to share the algorithm with whole java community.
 
@@ -206,12 +206,12 @@ Result of projects is:
 
 **Description**:
 
-Usage of different IDEs in the same team already a serious problem as different IDEs format code base on their own rules and configurations. Unwanted formatting changes happens to code that complicate code-review process. Problem become more acute if project desire to use static analysis tool like Checkstyle that has wide range of Checks on how code should look like (formatting).
+Usage of different IDEs in the same team already a serious problem as different IDEs format code base on their own rules and configurations. Unwanted formatting changes happens to code that complicate code-review process. Problem become more acute when project use static analysis tool like Checkstyle that has wide range of code formatting Checks.
  
-It is required to make it possible to use the same Checkstyle config to work in any IDE without conflicts with IDEs internal formatters.
-That will help team members be independent on IDE choice but in the same time keep the same code style in the team.
+It is required to make it possible to use the same Checkstyle config to work in IDEs without conflicts with IDEs internal formatters.
+That will help team members be independent on IDE choice but in the same time keep the same format and code style in the team.
 
-Main focus of this project is analysis of formatting abilities of that IDEs (indentation , imports order, declaration order, separator/operator wrap, .....) . Update existing Checkstyle Rules to be able to work in the similar way.
+Main focus of this project is analysis of formatting abilities of IDEs (indentation , imports order, declaration order, separator/operator wrap, .....) . Update existing Checkstyle Rules to be able to work in the similar and non-conflicting way.
 
 Result of project:
 - create configuration for IDEs for Checkstyle project to let Checkstyle team use it and auto-format code to conform with checkstyle_check.xml file that is used by Continuous Integration.
@@ -239,7 +239,7 @@ Result of project:
 
 Sun Code Convention is already partly covered by Checkstyle. A lot of validation Rules were added and changed in Checkstyle from the time when Sun's configuration was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)). 
 
-During project it is required to review both documents in detail and prove publicly that Checkstyle covered all guideline rules. Missed functionality need to be created, blocking bugs need to be fixed. Page [Sun's Java Style Checkstyle Coverage](http://checkstyle.sourceforge.net/sun_style.html) need to be updated. New page "OpenJDK's Java Style Checkstyle Coverage" need to be created. Both pages need to be formatted in the same way as we did it in [Google Style Guide](http://checkstyle.sourceforge.net/reports/google-style/guava/).
+During project it is required to review both documents in detail and prove publicly that Checkstyle covers all guideline rules. Missed functionality need to be created, blocking bugs need to be fixed. Page [Sun's Java Style Checkstyle Coverage](http://checkstyle.sourceforge.net/sun_style.html) need to be updated. New page "OpenJDK's Java Style Checkstyle Coverage" need to be created. Both pages need to be formatted in the same way as it is done for [Google's Java Style Checkstyle Coverage](http://checkstyle.sourceforge.net/reports/google-style/guava/).
 
 
 **Prove of necessity**: [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
@@ -261,7 +261,7 @@ During project it is required to review both documents in detail and prove publi
 
 Spelling correctly words is in demand as a typo in name of method that is part of API could be serious problem.
 Mistakes in names also make reading a code frustrating and misleading , especially when typo in one letter force developer to read javadoc or even implementation of the method.
-Two major IDEs have such ability, but community need support of this in a tool that could be used in any Continuous Integration system by command line interface or as part of build tool (maven, ant, gradle, ....) with wide range of options to customize to own needs.
+Two most popular IDEs (Eclipse and InteliJ IDEA) already have such ability. It will be beneficial for Checkstyle to have the same functionality that could be used in any Continuous Integration system by command line interface or as part of build tool (maven, ant, gradle, ....) with wide range of options to customize to own needs.
 Features of existing spell-checkers need to be analysed 
 [IntelliJ IDEA Spellchecking](https://www.jetbrains.com/idea/help/spellchecking.html) , 
 [Eclipse Spelling] (http://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Freference%2Fref-36.htm). 
@@ -281,10 +281,10 @@ There are number of open-source projects that do spelling. It is ok to reuse the
 
 **Description**:
 
-There are places in Checkstyle code base where developer need to put documentation, in javadoc and in xdoc maven files. Example for ConstantNameCheck - [javadoc in source](https://github.com/checkstyle/checkstyle/blob/master/src/main/java/com/puppycrawl/tools/checkstyle/checks/naming/ConstantNameCheck.java#L27), [generated javadoc html](http://checkstyle.sourceforge.net/apidocs/com/puppycrawl/tools/checkstyle/checks/naming/ConstantNameCheck.html), [xdoc source](https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/config_naming.xml#L426), [generated html page](http://checkstyle.sourceforge.net/config_naming.html#ConstantName).
+There are two places in Checkstyle code base where developer need to put documentation: in javadoc and in xdoc maven files. Example for ConstantNameCheck - [javadoc in source](https://github.com/checkstyle/checkstyle/blob/master/src/main/java/com/puppycrawl/tools/checkstyle/checks/naming/ConstantNameCheck.java#L27), [xdoc source](https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/config_naming.xml#L426). After site generation is result in [generated html javadoc](http://checkstyle.sourceforge.net/apidocs/com/puppycrawl/tools/checkstyle/checks/naming/ConstantNameCheck.html), [generated html page](http://checkstyle.sourceforge.net/config_naming.html#ConstantName).
 Synchronisation of these two files is responsibility of author of the module or author of change.
 
-Right now that process is manual, boring and time consuming and error prone. This lead to mistakes in documentation so users are seriously affected by missed details of Checkstyle's Checks implementation. This problem become even more acute when during patch acceptance(code-review) and testing process functionality is changed few times.
+Right now that process is manual, time consuming and error prone. This lead to mistakes in documentation so users are seriously affected by missed details of Checkstyle's Checks implementation. This problem become even more acute when during patch acceptance(code-review) and testing process functionality is changed few times but documentation in xdoc files left outdated.
 
 It is required to create:
 - tool that do generation of xdoc files from javadoc comments of modules.
