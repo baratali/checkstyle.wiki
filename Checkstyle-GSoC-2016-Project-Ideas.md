@@ -206,18 +206,18 @@ Results of the project:
 
 **Description**:
 
-Usage of different IDEs in the same team is already a serious problem as different IDEs format code base on their own rules and configurations. Unwanted formatting changes happens to code that complicate code-review process. Problem become more acute when project use static analysis tool like Checkstyle that has wide range of code formatting Checks.
+Usage of different IDEs in the same team is already a serious problem, as different IDEs format code base on their own rules and configurations. Unwanted formatting changes happen to code which complicate code-review process. Problem become more acute when project use static analysis tool like Checkstyle that has a wide range of code formatting Checks.
  
 It is required to make it possible to use the same Checkstyle config to work in IDEs without conflicts with IDEs internal formatters.
-That will help team members be independent on IDE choice but in the same time keep the same format and code style in the team.
+This will help team members be independent on IDE choice but at the same time keep the same format and code style throughout the team.
 
-Main focus of this project is analysis of formatting abilities of IDEs (indentation , imports order, declaration order, separator/operator wrap, .....) . Update existing Checkstyle Rules to be able to work in the similar and non-conflicting way.
+Main focus of this project is the analysis of formatting abilities of IDEs (indentation, imports order, declaration order, separator/operator wrap, .....) . Update existing Checkstyle Rules to be able to work in the similar and non-conflicting way.
 
-Result of project:
+Results of the project:
 - create configuration for IDEs for Checkstyle project to let Checkstyle team use it and auto-format code to conform with checkstyle_check.xml file that is used by Continuous Integration.
-- create Checkstyle config that follows default Eclispe formatting + inspections rules
-- create Checkstyle config that follows default IntelijIdea formatting + inspections rules
-- create Checkstyle config that follows default NetBeans formatting + inspections rules
+- create Checkstyle config that follows default Eclispe formatting + inspection rules
+- create Checkstyle config that follows default IntelijIdea formatting + inspection rules
+- create Checkstyle config that follows default NetBeans formatting + inspection rules
 
 **Prove of necessity**: [mail-list post #1](https://groups.google.com/forum/#!searchin/sevntu-checkstyle/formatter/sevntu-checkstyle/tl7ZKsk-Lss/UK0IAvb-j7oJ), [mail-list post #2](http://checkstyle.2069334.n4.nabble.com/CheckStyle-to-Eclipse-formatter-td2070054.html), [mail-list post #3](https://groups.google.com/forum/#!searchin/checkstyle/Idea/checkstyle/7zJ4drblSd8/fu1kyJHMGpAJ) , [discussion #1](https://github.com/google/styleguide/issues/27#issuecomment-104002872) 
 
@@ -235,11 +235,11 @@ Result of project:
 
 **Description**:
 
-[Sun Code Convention](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) were one of the first guidelines on how to write a Java code. Sun Code Convention is marked as outdated (because of date of last update made in it) but best practices described there do not have an expiration date. [OpenJDK Java Style Guidelines] (http://cr.openjdk.java.net/~alundblad/styleguide/) is close to final version and most likely will be successor of Sun convention but number of projects in Apache still following Sun rules so both configurations are in need by community.
+[Sun Code Convention](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) was one of the first guidelines on how to write Java code. Sun Code Convention is marked as outdated (because of date of last update made in it) but best practices described there do not have an expiration date. [OpenJDK Java Style Guidelines] (http://cr.openjdk.java.net/~alundblad/styleguide/) is close to the final version and most likely will be successor of Sun Code Convention. But there is a number of projects in Apache that still follow Sun rules, so both configurations are in need by community.
 
 Sun Code Convention is already partly covered by Checkstyle. A lot of validation Rules were added and changed in Checkstyle from the time when Sun's configuration was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)). 
 
-During project it is required to review both documents in detail and prove publicly that Checkstyle covers all guideline rules. Missed functionality need to be created, blocking bugs need to be fixed. Page [Sun's Java Style Checkstyle Coverage](http://checkstyle.sourceforge.net/sun_style.html) need to be updated. New page "OpenJDK's Java Style Checkstyle Coverage" need to be created. Both pages need to be formatted in the same way as it is done for [Google's Java Style Checkstyle Coverage](http://checkstyle.sourceforge.net/reports/google-style/guava/).
+During the project it is required to review both documents in detail and prove publicly that Checkstyle covers all guideline rules. Missed functionality needs to be created, blocking bugs need to be fixed. Page [Sun's Java Style Checkstyle Coverage](http://checkstyle.sourceforge.net/sun_style.html) needs to be updated. New page "OpenJDK's Java Style Checkstyle Coverage" need to be created. Both pages need to be formatted in the same way as it is done for [Google's Java Style Checkstyle Coverage](http://checkstyle.sourceforge.net/reports/google-style/guava/).
 
 
 **Prove of necessity**: [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
@@ -249,7 +249,7 @@ During project it is required to review both documents in detail and prove publi
 ***
 
 
-### Project Name: Spellchecking of Identifiers by English dictionary 
+### Project Name: Spellcheck of Identifiers by English dictionary 
 
 **Skills required**: intermediate Java.
 
@@ -259,13 +259,13 @@ During project it is required to review both documents in detail and prove publi
 
 **Description**:
 
-Spelling correctly words is in demand as a typo in name of method that is part of API could be serious problem.
-Mistakes in names also make reading a code frustrating and misleading , especially when typo in one letter force developer to read javadoc or even implementation of the method.
-Two most popular IDEs (Eclipse and InteliJ IDEA) already have such ability. It will be beneficial for Checkstyle to have the same functionality that could be used in any Continuous Integration system by command line interface or as part of build tool (maven, ant, gradle, ....) with wide range of options to customize to own needs.
-Features of existing spell-checkers need to be analysed 
+The correct spelling of words in code is very important, since a typo in the name of method that is part of API could result in serious problem.
+Mistakes in names also make reading of code frustrating and misleading, especially when a typo in one letter makes developer to read javadoc or even implementation of the method.
+Two most popular IDEs (Eclipse and InteliJ IDEA) already have spell-check ability. It will be beneficial for Checkstyle to have the same functionality that could be used in any Continuous Integration system by Command Line Interface or as part of build tool (maven, ant, gradle, ....) with wide range of options to customize to users needs.
+Features of existing spell-checkers need to be analysed -  
 [IntelliJ IDEA Spellchecking](https://www.jetbrains.com/idea/help/spellchecking.html) , 
 [Eclipse Spelling] (http://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Freference%2Fref-36.htm). 
-There are number of open-source projects that do spelling. It is ok to reuse them if licence is compatible. Examples: https://code.google.com/archive/p/bspell/ , http://www.softcorporation.com/products/spellcheck/, ...
+There are numbers of open-source projects that do spell-check. It is ok to reuse them if licence is compatible. Examples: https://code.google.com/archive/p/bspell/ , http://www.softcorporation.com/products/spellcheck/, ...
 
 
 ***
@@ -281,13 +281,13 @@ There are number of open-source projects that do spelling. It is ok to reuse the
 
 **Description**:
 
-There are two places in Checkstyle code base where developer need to put documentation: in javadoc and in xdoc maven files. Example for ConstantNameCheck - [javadoc in source](https://github.com/checkstyle/checkstyle/blob/master/src/main/java/com/puppycrawl/tools/checkstyle/checks/naming/ConstantNameCheck.java#L27), [xdoc source](https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/config_naming.xml#L426). After site generation is result in [generated html javadoc](http://checkstyle.sourceforge.net/apidocs/com/puppycrawl/tools/checkstyle/checks/naming/ConstantNameCheck.html), [generated html page](http://checkstyle.sourceforge.net/config_naming.html#ConstantName).
-Synchronisation of these two files is responsibility of author of the module or author of change.
+There are two places in Checkstyle code base where developer put documentation in: Javadoc and Xdoc-maven files. One of the example is for ConstantNameCheck - [Javadoc in source](https://github.com/checkstyle/checkstyle/blob/master/src/main/java/com/puppycrawl/tools/checkstyle/checks/naming/ConstantNameCheck.java#L27), [Xdoc source](https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/config_naming.xml#L426). Site generation results in [generated html javadoc](http://checkstyle.sourceforge.net/apidocs/com/puppycrawl/tools/checkstyle/checks/naming/ConstantNameCheck.html), [generated html page](http://checkstyle.sourceforge.net/config_naming.html#ConstantName).
+Synchronisation of these two files is responsibility of either the author of the module or the author of change.
 
-Right now that process is manual, time consuming and error prone. This lead to mistakes in documentation so users are seriously affected by missed details of Checkstyle's Checks implementation. This problem become even more acute when during patch acceptance(code-review) and testing process functionality is changed few times but documentation in xdoc files left outdated.
+Right now that process is manual, time consuming and error prone. This leads to mistakes in documentation so users are seriously affected by missed details of Checkstyle's Checks implementation. This problem becomes even more acute when during patch acceptance(code-review) and testing process, functionality is changed a few times but documentation in Xdoc files left unchanged.
 
 It is required to create:
 - tool that do generation of xdoc files from javadoc comments of modules.
-- tool need to become part of Chekstyle build system to generate site content during "site" phase of build.
+- tool needs to become part of Chekstyle build system to generate site content during "site" phase of build.
 
 **Prove of necessity**: [discussion #1](https://groups.google.com/forum/#!searchin/sevntu-checkstyle/xdoc/sevntu-checkstyle/2Ga4TRCZE8k/JM4Q29mTVAsJ), in all commits author need to update javadoc and then do the same update in xdoc manually. 
