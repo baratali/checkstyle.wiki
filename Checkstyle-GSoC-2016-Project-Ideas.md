@@ -7,7 +7,7 @@
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
 * [Reconcile formatters of Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config](#project-name-reconcile-formatters-of-eclipse--netbeans-and-intelijidea-ides-by-checkstyle-config)
 * [Sun and Open JDK Code convention coverage](project-name-sun-and-open-jdk-code-convention-coverage)
-* [Spellchecking of Identifiers by English dictionary](#project-name-spellchecking-of-identifiers-by-english-dictionary)
+* [Spellcheck of Identifiers by English dictionary](#project-name-spellchecking-of-identifiers-by-english-dictionary)
 * [Generation of web site content for all Checkstyle Modules from Javadoc](#project-name-generation-of-web-site-content-for-all-checkstyle-modules-from-javadoc)
 
 
@@ -27,8 +27,8 @@
 
 **Description**:
 
-The source code validation in big projects can take a long time which can force users to stop using Checkstyle during on-commit builds or stop using it in [IDEs](http://en.wikipedia.org/wiki/Integrated_development_environment) as it can slow down IDE significantly.
-Fixing validation issues right before the release or ones in a week is not a good idea as it can result in major refactoring and can take significantly more time than it could during writing a code.
+Validation of source code in big projects can take a lot of time, which can force users to stop using Checkstyle during on-commit builds or stop using it in [IDEs](http://en.wikipedia.org/wiki/Integrated_development_environment) as it can slow down IDE significantly.
+Fixing validation issues right before release or ones in a week is not a good idea as it can result in major refactoring and can take significantly more time than it could during writing a code.
 Validation in compliance with [Google Java Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html) on whole [Guava project](https://code.google.com/p/guava-libraries) (~1700 files) takes about 5 min, validation on [openjdk](http://openjdk.java.net/projects/jdk9/) (~16400 files) sources takes 2 hours 30 min. Improving performance of validation will make Checkstyle more desirable tool to be used by users in IDEs and in continuous integration systems (validation of each commit). 
 
 Tasks to be done during project:
@@ -61,8 +61,8 @@ To start using Checkstyle in big projects is a big challenge:
 
 The only thing that prevents users from using Checkstyle is that it requires huge and unavoidable code refactoring at the beginning.
 
-Checkstyle need to provide users the ability to enforce Rules on newly created code lines and suppress violations on old/legacy code till engineers are ready for clean-up.
-We need to invent new Suppression model that is flexible to code changes. This will allow user to have legacy code and new code in the same file and not suffer from updating suppression configuration on any code changes. Unlike of suppression based on lines' numbers in file, new model should be based on [Abstract Syntax Tree (AST) ](http://en.wikipedia.org
+Checkstyle needs to provide users the ability to enforce Rules on newly created code lines and suppress violations on old/legacy code till engineers are ready for clean-up.
+We need to invent new Suppression model that is flexible to code changes. This will allow user to have legacy code and new code in the same file and not suffer from updating suppression configuration on any code changes. Unlike of suppression that is based on lines' numbers in file, new model should be based on [Abstract Syntax Tree (AST) ](http://en.wikipedia.org
 /wiki/Abstract_syntax_tree) structure.
 
 In scope of the project it is required to create Suppression file generator to ease suppression configuration creation for legacy code.
@@ -84,12 +84,12 @@ In scope of the project it is required to create Suppression file generator to e
 
 **Description**:
 Checkstyle needs to have new Java grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
-This task is very difficult but it is kind of critical for Checkstyle as [ANTLR2 library](http://www.antlr2.org/)  is not supported (from 2006) and is far less efficient. Old version has a bunch of syntax analysis limitations that have already been resolved in ANTLR4.
+This task is very difficult but it is critical for Checkstyle as [ANTLR2 library](http://www.antlr2.org/)  is not supported (from 2006) and is far less efficient. Old version has a bunch of syntax analysis limitations that have already been resolved in ANTLR4.
 Our team is already experiencing difficulties with support of current grammar as it is too complicated due to limited parsing abilities of ANTLR2.
 
 New features of ANTLR4 that we need:
-- Antlr4 got support of [direct left recursion](https://theantlrguy.atlassian.net/wiki/pages/viewpage.action?pageId=1900596) that will simplify grammar significantly. We already have a lot warnings of non-deterministic behaviour that is not possible to resolve in ANTLR2, [example](https://travis-ci.org/checkstyle/checkstyle/jobs/48954009#L617).
-- Antlr4 have bunch of UI tools that helps user to debug grammar and see how parser will work: [IDE plugins](http://www.antlr.org/tools.html), Parse Tree Inspector UI application from ANTLR distribution package.
+- Antlr4 got support of [direct left recursion](https://theantlrguy.atlassian.net/wiki/pages/viewpage.action?pageId=1900596) that will simplify grammar significantly. We already have a lot of warnings of non-deterministic behaviour that is not possible to resolve in ANTLR2, [example](https://travis-ci.org/checkstyle/checkstyle/jobs/48954009#L617).
+- Antlr4 has a bunch of UI tools that helps user to debug grammar and see how parser will work: [IDE plugins](http://www.antlr.org/tools.html), Parse Tree Inspector UI application from ANTLR distribution package.
 
 
 
@@ -101,21 +101,21 @@ New features of ANTLR4 that we need:
 
 ### Project Name: Regression Testing Tool and HTML Report Generator for Pull Request
 
-**Skills required**: basic Java or Shell or Groovy or Scala, basic understanding of testing principles.
+**Skills required**: basic Java, or Shell, or Groovy, or Scala; basic understanding of testing principles.
 
 **Project type**: creation of testing tools.
 
-**Project goal**: to enforce quality and ease new Rule acceptance to project.
+**Project goal**: to enforce quality and ease new Rule implementation to project.
 
 **Description**:
 
-Checkstyle needs a tool that will do regression testing base on proposed patch (PullRequest). Tool needs to ensure that after fixing an issue new problems and unexpected behaviours are not introduced. It is required to parse git changes and find changed modules. Base on list of changed modules generate testing configurations(checkstyle configuration files) and run them with binaries base on code before change and with proposed change. Diff report(differences of violations) need to be generated and ready to be shared in web.
+Checkstyle needs a tool that will do regression testing based on proposed patch (PullRequest). Tool needs to ensure that after fixing an issue new problems and unexpected behaviours are not introduced. It is required to parse git changes and find changed modules. Based on the list of changed modules, it should generate testing configurations(checkstyle configuration files) and run them with binaries based on code before change and with proposed change. Diff report(differences of violations) need to be generated and ready to be shared in web.
 
 Each module could have set of manually prepared configuration chunks that should be used if that module was changed.
-But full automation of highly desirable.
+But full automation is highly desirable.
 
 **Prove of necessity**: [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22); [mail-list thread that describes reason of temporal moratorium on new Rules in Checkstyle](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ); 
-[official sandbox prject with about 40 additional Rules](https://github.com/sevntu-checkstyle/sevntu.checkstyle) ; [validation ideas that would be good to borrow from Groovy experience](https://github.com/checkstyle/checkstyle/wiki/CodeNark-vs-Checkstyle-checks); just another custom Rules for Checkstyle: [1](https://github.com/sschaef/checkstyle-teaching), [2](https://github.com/Adobe-Consulting-Services/checkstyle-osgi-checks), [3](https://github.com/sschaef/checkstyle-teaching), [3](https://github.com/jboss-soa-qa/checkstyle-extension), [4](https://github.com/shyiko/checkstyle-nonstandard), [5](https://github.com/uw-loci/loci-checkstyle), [6](https://github.com/hornetq/hornetq-checkstyle-checks), ... ; [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/), [wiki page with ideas](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-diff-report-genertion-service), [link to issues that are created base on discussions in the team](https://github.com/checkstyle/contribution/issues).
+[official sandbox project with about 40 additional Rules](https://github.com/sevntu-checkstyle/sevntu.checkstyle) ; [validation ideas that would be good to borrow from Groovy experience](https://github.com/checkstyle/checkstyle/wiki/CodeNark-vs-Checkstyle-checks); just another custom Rules for Checkstyle: [1](https://github.com/sschaef/checkstyle-teaching), [2](https://github.com/Adobe-Consulting-Services/checkstyle-osgi-checks), [3](https://github.com/sschaef/checkstyle-teaching), [3](https://github.com/jboss-soa-qa/checkstyle-extension), [4](https://github.com/shyiko/checkstyle-nonstandard), [5](https://github.com/uw-loci/loci-checkstyle), [6](https://github.com/hornetq/hornetq-checkstyle-checks), ... ; [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/), [wiki page with ideas](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-diff-report-genertion-service), [link to issues that are created base on discussions in the team](https://github.com/checkstyle/contribution/issues).
 
 
 ***
@@ -127,14 +127,14 @@ But full automation of highly desirable.
 
 **Project type**: infrastructure update, code refactoring.
 
-**Project goal**: to assure quality and prove the idea that following to style-guides and most best-practices is possible and beneficial.
+**Project goal**: to ensure quality and prove the idea that following to style-guides and most best-practices is possible and beneficial.
 
 **Description**:
-The main principle to assure quality is to use your own tool. We already do this for main part of our source code. But our project is not the only tools that enforce quality over source code. We need to reuse well known static analysis tool to check our code in automatic way for each PullRequest. Tools: [Findbug](http://checkstyle.sourceforge.net/findbugs.html), [PMD](http://checkstyle.sourceforge.net/pmd.html), [Sonar](http://nemo.sonarqube.org/dashboard/index/com.puppycrawl.tools:checkstyle), [Eclipse](http://stackoverflow.com/questions/14198977/using-eclipse-compiler-in-jenkins-to-get-compiler-warnings-errors), [IntelliJ IDEA Inspection](https://www.jetbrains.com/idea/help/code-inspection.html).
+The main principle to ensure quality is to use your own tool. We already do this for main part of our source code. But our project is not the only tool that enforces quality of source code. We need to reuse well known static analysis tool to check our code automatically for each PullRequest. Tools: [Findbug](http://checkstyle.sourceforge.net/findbugs.html), [PMD](http://checkstyle.sourceforge.net/pmd.html), [Sonar](http://nemo.sonarqube.org/dashboard/index/com.puppycrawl.tools:checkstyle), [Eclipse](http://stackoverflow.com/questions/14198977/using-eclipse-compiler-in-jenkins-to-get-compiler-warnings-errors), [IntelliJ IDEA Inspection](https://www.jetbrains.com/idea/help/code-inspection.html).
 
-All minor issues need to be caught and reported automatically to author of changes. This will help us to minimize time of code reviewer and let author and code-reviewer discuss design and performance improvements. That will speed-up process of patch acceptance as first part of code review will be done automatically by such tools.
+All minor issues need to be caught and reported automatically to the author of changes. This will help us to minimize time of code reviewer and let author and code-reviewer discuss design and performance improvements. This will speed-up process of patch acceptance as first part of code review will be done automatically by such tools.
 
-In scope of this project we need to use all(as much as reasonable) rules and resolve all validation problems that such tools found in both main and test parts of Checkstyle code. Checkstyle build(PullRequest validation) need to be updated to fail if any violation found.
+In scope of this project we need to use all (as much as reasonable) rules and resolve all validation problems that such tools found in both main and test parts of Checkstyle code. Checkstyle build (PullRequest validation) need to be updated to fail if any violation found.
 
 
 **Prove of necessity**: [example of proposed changes to Rule that were rejected on moment of applying new behavior to Checkstyle code](https://github.com/checkstyle/checkstyle/pull/648#issuecomment-75140522), [issue on github pull request with long code-review](https://github.com/checkstyle/checkstyle/issues/--); [mail-list that show how much code review stages we do before accepting new code, see number of posts](https://groups.google.com/forum/#!forum/sevntu-checkstyle); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
@@ -153,13 +153,13 @@ In scope of this project we need to use all(as much as reasonable) rules and res
 
 **Description**:
 
-Project will mainly be focused on automation of [Documentation Comments (javadoc) guidelines](http://www.oracle.com/technetwork/articles/java/index-137868.html) by Checkstyle Checks. Reliable comments parsing  was a major improvement in Checkstyle during GSoC 2014 , archived results need to be reused to reliably implement automation of Javadoc best practices.
+Project will mainly be focusing on automation of [Documentation Comments (javadoc) guidelines](http://www.oracle.com/technetwork/articles/java/index-137868.html) by Checkstyle Checks. Reliable comments parsing  was a major improvement in Checkstyle during GSoC 2014, archived results need to be reused to reliably implement automation of Javadoc best practices.
 
 Separate configuration file with newly created Checks need to be created. Best practices in documentation make sense not for all projects. Javadoc validation matters only for library projects that need to expose online documentation in web publicly.
 
-The result of this project will be an configuration file with the maximum possible coverage of Comment style guide. Report should looks like [Google's Java Style Checkstyle Coverage](http://checkstyle.sourceforge.net/google_style.html).
+The result of this project will be an configuration file with the maximum possible coverage of Comment style guide. Report should look like [Google's Java Style Checkstyle Coverage](http://checkstyle.sourceforge.net/google_style.html).
 
-Second part of project is to do performance optimization of javadoc parsing to make javadoc validation as desirable as java code validation for each change. Right now activation of any Javadoc Check increase overall validation time significantly. For example in on guava project performance degradation is [in 150 times](http://roman-ivanov.blogspot.com/2016/02/performance-problem-while-using-checks.html).
+Second part of the project is to do performance optimization of javadoc parsing to make javadoc validation as desirable as java code validation for each change. Right now activation of any Javadoc Check significantly increases the overall validation time. For example, on Guava project performance degradation is [in 150 times](http://roman-ivanov.blogspot.com/2016/02/performance-problem-while-using-checks.html).
 
 
 **Prove of necessity**: [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [performance issue](https://github.com/checkstyle/checkstyle/issues/1064);  [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
@@ -170,27 +170,27 @@ Second part of project is to do performance optimization of javadoc parsing to m
 
 ### Project Name: Optimization of distance between methods in single Java class
 
-**Skills required**: basic Java , good analytical abilities, good mathematics background.
+**Skills required**: basic Java , good analytical abilities, good background in mathematics.
 
 **Project type**: new feature implementation.
 
-**Project goal**: to make quality practices be automated and publicly available.
+**Project goal**: to make quality practices automated and publicly available.
 
 **Description**:
 
-This tasks is ambitious attempt to improve code read-ability by minimizing user jump/scrolls in source file to look at details of method implementation when user look at method first usage.
+This tasks is ambitious attempt to improve code read-ability by minimizing user jump/scrolls in source file to look at details of method implementation when user looks at method first usage.
 
 It is required to analyse a lot of code and find a model to minimize distance between methods first usage and method declaration in the same file and respect users preferences to keep grouped overloaded and overridden methods together. Some other preferences may appear during investigation of open-source projects.
 
-As first step distance need to be analysed manually to see layout patterns that people do right now and how to change code layout to improve readability . It will be useful to draw pictures of distance graph ([DOT](https://en.wikipedia.org/wiki/DOT_%28graph_description_language%29) file format could be used and as it supported by number of tools to render graph pretty-view picture)
+As a first step distance needs to be analysed manually to see layout patterns that people do right now and how to change code layout to improve readability. It will be useful to draw pictures of distance graph ([DOT](https://en.wikipedia.org/wiki/DOT_%28graph_description_language%29) file format could be used and as it is supported by a number of tools to render graph pretty-view picture)
 
-As second step it is required to make a matrix of distances between methods and optimize it by some empiric algorithm that need to defined in first step.
+As a second step it is required to make a matrix of distances between methods and optimize it by some empiric algorithm that is to be defined in the first step.
 
-Results of project are:
+Results of the project:
 - article with all details of analysis and algorithm details;
 - new Checkstyle's Check with optimization algorithm to share the algorithm with whole java community.
 
-**Prove of necessity**: we have number of PRs and contributors put new methods at any possible place in a class. [Example #1](https://github.com/checkstyle/checkstyle/pull/2845#issuecomment-176775813), [Example #2](https://github.com/checkstyle/checkstyle/pull/1518#issuecomment-137070056), [Example #3](https://github.com/checkstyle/checkstyle/pull/1228#issuecomment-113699926), ....
+**Prove of necessity**: we have a number of PRs where contributors put new methods at any possible place in a class. [Example #1](https://github.com/checkstyle/checkstyle/pull/2845#issuecomment-176775813), [Example #2](https://github.com/checkstyle/checkstyle/pull/1518#issuecomment-137070056), [Example #3](https://github.com/checkstyle/checkstyle/pull/1228#issuecomment-113699926), ....
 
 
 ***
@@ -206,7 +206,7 @@ Results of project are:
 
 **Description**:
 
-Usage of different IDEs in the same team already a serious problem as different IDEs format code base on their own rules and configurations. Unwanted formatting changes happens to code that complicate code-review process. Problem become more acute when project use static analysis tool like Checkstyle that has wide range of code formatting Checks.
+Usage of different IDEs in the same team is already a serious problem as different IDEs format code base on their own rules and configurations. Unwanted formatting changes happens to code that complicate code-review process. Problem become more acute when project use static analysis tool like Checkstyle that has wide range of code formatting Checks.
  
 It is required to make it possible to use the same Checkstyle config to work in IDEs without conflicts with IDEs internal formatters.
 That will help team members be independent on IDE choice but in the same time keep the same format and code style in the team.
