@@ -82,44 +82,10 @@ git add pom.xml && git commit -m "update to 6.4.1-SNAPSHOT" && git push
   : git status
 
 
-* Recheck Sourceforge credentials
-
-- *MANDATORY!!!* Setup a SourceForge shell for deployment of site content
-  : ssh -t romanivanov,checkstyle@shell.sourceforge.net create
-
-
 * Perform release build
 
-- Do a release version change/bump in git repository. It will ask for passphrase.
-  : mvn -Pgpg release:prepare -B -Darguments="-DskipTests -DskipITs -Dpmd.skip=true -Dfindbugs.skip=true -Dcobertura.skip=true -Dcheckstyle.ant.skip=true -Dcheckstyle.skip=true -Dxml.skip=true"
-- Verify all is Okay in web - [[https://github.com/checkstyle/checkstyle/commits/master][https://github.com/checkstyle/checkstyle/commits/master]] .
-- Do "Release Perform". That *will* push the artefacts to the SonaType *staging* repository, new site *will* be on new-site folder at website.
-  : mvn -Pgpg release:perform -Darguments='-Dcheckstyle.ant.skip=true'
-- Recheck that [[http://checkstyle.sourceforge.net/new-site/][http://checkstyle.sourceforge.net/new-site/]] looks ok.
-- Move [[http://checkstyle.sourceforge.net/new-site/][http://checkstyle.sourceforge.net/new-site/]] site area to live area.
-```
-ssh romanivanov,checkstyle@shell.sourceforge.net
-PREV_RELEASE=6.4
-
-#Swap html content
-cd /home/project-web/checkstyle
-mv htdocs/new-site/ .
-mv htdocs htdocs-$PREV_RELEASE
-mv new-site htdocs
-ln -s /home/project-web/checkstyle/reports htdocs/reports
-
-#Archiving
-tar cvfz htdocs-$PREV_RELEASE.tar.gz htdocs-$PREV_RELEASE/
-rm -rf htdocs-$PREV_RELEASE/
-logout
-```
-
-- Generate the distribution files.
-  : git checkout checkstyle-6.5
-  : mvn -Passembly clean package
-- - SourceForge: Upload the distribution files (new binaries) to [[https://sourceforge.net/projects/checkstyle/files/checkstyle/][https://sourceforge.net/projects/checkstyle/files/checkstyle/]]
-- Update work space to master:
-  : git checkout master
+- Run:
+  : .../checkstyle [master|✔] $ ./release.sh-Dcobertura.skip=true -Dcheckstyle.ant.skip=true -Dcheckstyle.skip=true 
 
 - Close previous milestone and create new milestone [[https://github.com/checkstyle/checkstyle/milestones][https://github.com/checkstyle/checkstyle/milestones]]
 
