@@ -101,10 +101,6 @@ update to point to new version of Checkstyle (WE need to recheck why "RELEASE" a
 - [[https://github.com/checkstyle/checkstyle/blob/master/pom.xml#L203]] 
 - [[https://github.com/checkstyle/contribution/blob/master/releasenotes-xdoc-builder/pom.xml#L25]].
 
-* Update for HTML reports
-
-- if [[https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml][Google's config]] is changed or some Check are updated that are referenced in [[http://checkstyle.sourceforge.net/google_style.html][Google Style Guide]] , [[http://checkstyle.sourceforge.net/reports/google-style/guava/][report]] against Guava project need to be regenerated.  Follow [[https://github.com/checkstyle/checkstyle/wiki/How-to-generate-Checkstyle-report-for-Google-Guava-project][instructions]] on how to generate Chekcstyle report for Guava. 
-
 * Final Checks
 
 - MANDATORY!!: Verify that build statuses are green [[https://github.com/sevntu-checkstyle/checkstyle-samples]] , [[https://github.com/sevntu-checkstyle/sevntu.checkstyle]] , [[https://github.com/checkstyle/contribution]]
@@ -114,6 +110,10 @@ update to point to new version of Checkstyle (WE need to recheck why "RELEASE" a
 curl http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/
 curl "http://search.maven.org/solrsearch/select/?q=com.puppycrawl.tools&a=checkstyle&wt=json"
 ```
+
+* Update for HTML reports
+
+- if [[https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml][Google's config]] is changed or some Check are updated that are referenced in [[http://checkstyle.sourceforge.net/google_style.html][Google Style Guide]] , [[http://checkstyle.sourceforge.net/reports/google-style/guava/][report]] against Guava project need to be regenerated.  Follow [[https://github.com/checkstyle/checkstyle/wiki/How-to-generate-Checkstyle-report-for-Google-Guava-project][instructions]] on how to generate Chekcstyle report for Guava. 
 
 * Announcements
 - update Description for release [[https://github.com/checkstyle/checkstyle/releases/][https://github.com/checkstyle/checkstyle/releases/]] , select tag, press "Edit Tag" put a link to release notes.
