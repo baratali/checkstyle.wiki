@@ -98,7 +98,6 @@ update to point to new version of Checkstyle (WE need to recheck why "RELEASE" a
 - [[https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/gradle-project/build.gradle#L15][checkstyle-samples/gradle-project/build.gradle]]
 - [[https://github.com/checkstyle/contribution/blob/master/checkstyle-tester/pom.xml#L15]] 
 - [[https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/master/sevntu-checks/pom.xml#L9]]
-- [[https://github.com/checkstyle/contribution/blob/master/.travis.yml]]
 - [[https://github.com/checkstyle/checkstyle/blob/master/pom.xml#L203]] 
 - [[https://github.com/checkstyle/contribution/blob/master/releasenotes-xdoc-builder/pom.xml#L25]].
 
