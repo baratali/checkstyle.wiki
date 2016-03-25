@@ -105,7 +105,7 @@ update to point to new version of Checkstyle (WE need to recheck why "RELEASE" a
 
 * Final Checks
 
-- MANDATORY!!: Verify that build statuses are green 
+- MANDATORY!!: Verify that build statuses are green (beware that artifact appearance on maven central could take from 10 min to 2 hours) 
 [[https://github.com/sevntu-checkstyle/checkstyle-samples]] , 
 
 [[https://github.com/sevntu-checkstyle/sevntu.checkstyle]] , 
