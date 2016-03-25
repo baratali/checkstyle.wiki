@@ -47,6 +47,8 @@ wget http://checkstyle.sourceforge.net/reports/google-style/guava/css/maven-them
 5) Deploy to http://checkstyle.sourceforge.net/reports/google-style/guava/
 ```
 CS_VERSION="6.12"
+echo "VERSION:"$CS_VERSION
+
 tar cfz guava-report-$CS_VERSION.tar.gz target/site/
 
 echo "exit" | ssh -t romanivanov,checkstyle@shell.sourceforge.net create
