@@ -14,6 +14,8 @@ Open JavaDoc Check: https://github.com/egonw/ojdcheck
 
 Binary code analyzer: https://github.com/policeman-tools/forbidden-apis/
 
+to apply code conventions into your projects: http://walkmod.com/services
+
 Jlint(written in c++, binaries anly for windows):
 http://jlint.sourceforge.net
 
