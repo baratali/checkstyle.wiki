@@ -17,7 +17,7 @@ get from changed files only "*Check.java" and generate checkstyle config.
 
 Launch report generation by chekstyle-tester on master and on PR code.
 
-compare reports by ashm  tool.
+compare reports by patch-diff-report-tool .
 
 put result folder(s) to public location for users to browse.
 
@@ -30,6 +30,7 @@ What we can do:
 - test at least default config (not all Checks have options)
 - keep ready to use configs and test on the set of configs (time consuming)
 - generate config from PR changes :) , crazy idea. But config is specified at UTs - https://github.com/liscju/checkstyle/commit/0b824e0ca62eaf6fe0f0a4f66991cba42b94156f#diff-6dc0e4032af1d856736e0109511b48e6R76
+- if new option is introduced there should be two reports: 1) regression testing for mode as without new option 2) diff report with activated new option
 
 
 **Attention: implementation should be done in such away to allow reuse diff generation on local PC (offline mode), but yes, all argument should be provided by user.**
