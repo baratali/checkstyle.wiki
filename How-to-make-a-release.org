@@ -95,13 +95,14 @@ ATTENTION: update this file to version that you need to release and previous ver
 * Update for test project
 
 update to point to new version of Checkstyle (WE need to recheck why "RELEASE" as version does not help us): 
-- [[https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/ant-project/ivy.xml][checkstyle-samples/ant-project/ivy.xml]]
-- [[https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/maven-project/pom.xml][checkstyle-samples/maven-project/pom.xml]]
-- [[https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/gradle-project/build.gradle#L15][checkstyle-samples/gradle-project/build.gradle]]
-- [[https://github.com/checkstyle/contribution/blob/master/checkstyle-tester/pom.xml#L15]] 
-- [[https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/master/sevntu-checks/pom.xml#L9]]
-- [[https://github.com/checkstyle/checkstyle/blob/master/pom.xml#L203]] 
-- [[https://github.com/checkstyle/contribution/blob/master/releasenotes-xdoc-builder/pom.xml#L25]].
+- [[https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/ant-project/ivy.xml][checkstyle-samples/ant-project/ivy.xml]]
+- [[https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/maven-project/pom.xml][checkstyle-samples/maven-project/pom.xml]]
+- [[https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/gradle-project/build.gradle#L15][checkstyle-samples/gradle-project/build.gradle]]
+- [[https://github.com/checkstyle/contribution/edit/master/checkstyle-tester/pom.xml#L15]] 
+- [[https://github.com/sevntu-checkstyle/sevntu.checkstyle/edit/master/sevntu-checks/pom.xml#L9]]
+- [[https://github.com/checkstyle/checkstyle/edit/master/pom.xml#L203]] 
+- [[https://github.com/checkstyle/contribution/edit/master/releasenotes-xdoc-builder/pom.xml#L25]]
+- [[https://github.com/checkstyle/contribution/edit/master/patch-diff-report-tool/pom.xml#L12]].
 
 * Final Checks
 
