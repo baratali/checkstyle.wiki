@@ -16,7 +16,7 @@ Binary code analyzer: https://github.com/policeman-tools/forbidden-apis/
 
 to apply code conventions into your projects: http://walkmod.com/services
 
-Jlint(written in c++, binaries anly for windows):
+Jlint(written in c++, binaries only for windows):
 http://jlint.sourceforge.net
 
 Lint4j(a lot of plugins but last update 2007 year - dead project):
