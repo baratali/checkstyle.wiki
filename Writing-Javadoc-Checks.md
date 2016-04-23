@@ -1,5 +1,5 @@
 # What is Javadoc comment
-Javadoc comment is multiline comment that starts with ``*`` character and placed under class definition, interface definition, enum definition, method definition or field definition.
+Javadoc comment is multiline comment that starts with ``*`` character and placed under class definition, interface definition, enum definition, method definition or field definition. The comment should be written in XHTML to be correctly processed by Checkstyle. This means that every HTML tag should have matching closed HTML tag or it is self-closed one (singlton tag). The only exceptions are ``<p>``,``<li>``,``<tr>``,``<td>``,``<th>``,``<body>``,``<colgroup>``,``<dd>``,``<dt>``,``<head>``,``<html>``,``<option>``,``<tbody>``,``<thead>``,``<tfoot>`` and Checkstyle won't show error about missing closing tag, however, it leads to broken XHTML structure and, therefore, Abstract Syntax Tree of the Javadoc comment anyway. See examples at "HTML Code In Javadoc Comments" chapter.
  
 # Overview
 To start implementing your own Check create new class and extend AbstractJavadocCheck. It has two abstract methods:
