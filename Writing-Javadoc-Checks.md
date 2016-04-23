@@ -5,10 +5,10 @@ getDefaultJavadocTokens() - return array of token types that your new Check requ
 visitJavadocToken(DetailNode) - it's the place you should put tree nodes proccessing. The argument is Javadoc tree node of type you described before in getDefaultJavadocTokens() method.
 Javadoc parser requires XHTML to be used in Javadoc comments, i.e. if there is some open tag(for example <div>) then there have to be its close tag </div>. This means that if Javadoc comment has incorrect XHTML structure then Javadoc Parser will fail processing the comment, therefore, your new Check can't get its parse tree and process anything from this Javadoc comment. For more details and examples go to "HTML code in Javadoc comments" section.
 
-Difference Between Java Grammar And Javadoc Comments Grammar
+# Difference Between Java Grammar And Javadoc Comments Grammar
 Java grammar parses java file due to language specifications. So, there are singleline comments and multiline/block comments in it. Java compiler doesn't know about Javadoc because it is just a multiline comment. To parse multiline comment as a Javadoc comment, checkstyle has second grammar - Javadoc grammar. So, it's supposed to proccess block comments and parse them to Abstract Syntax Tree. The problem is that Java grammar is old one and uses ANTLR v2, while Javadoc grammar uses ANTLR v4. Because of that, these two grammars and their trees are not compatible. Java AST consists of DetailAST objects, while Javadoc AST consists of DetailNode objects.
 
-Tools To See Javadoc Tree Structure
+# Tools To See Javadoc Tree Structure
 Checkstyle can print Abstract Syntax Tree including Javadoc trees. You need to run checkstyle jar file with -J argument, providing java file.
 
 For example, here is java file:
@@ -123,8 +123,8 @@ JAVADOC ->  * My <b>class</b>.\r\n * @see AbstractClass<EOF> [0:0]
 |       `--CLASS -> AbstractClass [1:8]
 `--EOF -> <EOF> [1:21]
 ```    
-Token Types
-HTML Code In Javadoc Comments
-Checkstyle SDK GUI
-Access Java AST From Javadoc Check
-Integrating New Javadoc Check
+# Token Types
+# HTML Code In Javadoc Comments
+# Checkstyle SDK GUI
+# Access Java AST From Javadoc Check
+# Integrating New Javadoc Check
