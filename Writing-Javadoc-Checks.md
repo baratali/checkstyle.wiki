@@ -1,3 +1,6 @@
+# What is Javadoc comment
+Javadoc comment is multiline comment that starts with ``*`` character and placed under class definition, interface definition, enum definition, method definition or field definition.
+ 
 # Overview
 To start implementing your own Check create new class and extend AbstractJavadocCheck. It has two abstract methods:
 
